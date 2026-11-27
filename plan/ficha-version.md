@@ -34,7 +34,7 @@ Elegimos 4 GB porque nuestro computador cuenta con 16 GB de memoria RAM y esta c
 
 | **Pregunta** | **Respuesta** | **Enlace donde lo comprobamos** |
 |---|---|---|
-| Versión elegida y fecha de lanzamiento |Debian 13.7 (Trixie), publicada el 12 de septiembre de 2026. Su versión inicial, Debian 13.0, fue lanzada el 9 de agosto de 2025.|https://www.debian.org/releases/trixie/|
+| Versión elegida y fecha de lanzamiento |Debian 13.8 (Trixie), publicada el 21 de noviembre de 2026 (octava actualización puntual de la rama estable). Su versión inicial, Debian 13.0, fue lanzada el 9 de agosto de 2025.
 | Hasta cuándo recibe actualizaciones de seguridad |Soporte completo hasta el 9 de agosto de 2028 y soporte LTS hasta el 30 de junio de 2030.|https://www.debian.org/releases/|
 | Requisitos de hardware y si funciona en VirtualBox |Debian 13 ("Trixie") funciona perfectamente en VirtualBox y requiere un mínimo de 1 GB de RAM y 10 GB de disco si incluye entorno gráfico (o 512 MB de RAM y 4 GB de disco en modo servidor sin interfaz).|https://www.youtube.com/watch?v=J-lH150zjc4|
 | ¿El instalador permite particionado manual? |Sí, el instalador de Debian permite seleccionar y configurar las particiones manualmente.|https://www.debian.org/releases/stable/amd64/ |
