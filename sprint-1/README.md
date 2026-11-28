@@ -1,16 +1,25 @@
-# Sprint 1 · Instalación y configuración de las máquinas virtuales
 
-En este sprint se realizó la instalación y configuración de las máquinas virtuales asignadas al Grupo 1, incluyendo particiones manuales, herramientas de trabajo, configuración de red y conexión SSH.
+---
+title: Sprint 1
+---
+
+# Sprint 1 · Instalación y configuración
+
+**Grupo 1 | Universidad del Valle · Sede Yumbo**
+
+En este sprint se realizó la instalación y configuración de las máquinas virtuales Kubuntu y Debian, además de las pruebas de red y conexión SSH.
 
 ## Documentación
 
-- [Configuración de Kubuntu](kubuntu.md)
-- [Configuración de Debian](debian.md)
-- [Configuración de red y SSH](red-ssh.md)
+- [Configuración de Kubuntu](kubuntu)
+- [Configuración de Debian](debian)
+- [Configuración de red y SSH](red-ssh)
 
 ## Evidencias
 
-- [Evidencias de Kubuntu](evidencias/kubuntu/README.md)
-- [Evidencias de Debian](evidencias/debian/README.md)
-- [Evidencias de red](evidencias/red/README.md)
-- [Instantáneas de las máquinas virtuales](evidencias/instantaneas/README.md)
+- [Kubuntu](evidencias/kubuntu/)
+- [Debian](evidencias/debian/)
+- [Red y SSH](evidencias/red/)
+- [Instantáneas](evidencias/instantaneas/)
+
+[Volver al inicio](../)
