@@ -14,7 +14,7 @@ permalink: /sprint-1/debian/
 
 ## Particionamiento manual
 
-Durante la instalación se aplicó particionado manual en el disco de 25 GB para separar los directorios clave del sistema:
+Durante la instalación se aplicó particionado manual en el disco de 26.8 GB para separar los directorios clave del sistema:
 
 | Partición | Tamaño aproximado | Uso y justificacion |
 |---|---:|---|
