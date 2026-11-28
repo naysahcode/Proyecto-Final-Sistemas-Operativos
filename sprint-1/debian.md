@@ -29,15 +29,15 @@ Se instalaron y comprobaron en funcionamiento las herramientas requeridas para e
 
 ## Configuración de red
 
-- Adaptador 1: NAT.
-- Adaptador 2: Host-only.
-- Dirección IP de Debian: `192.168.56.102`.
+- **Adaptador 1 (NAT):** habilita la salida a Internet desde la máquina virtual.
+- **Adaptador 2 (Red solo-anfitrión):** permite la comunicación directa entre `g01-consola` y la VM gráfica.
+- **Dirección IP de Debian:** `192.168.56.102` (en la interfaz *host-only*).
 
-Se comprobó la conexión a Internet mediante ping.
+Se verificaron las interfaces con `ip a` y la conectividad mediante `ping` en ambos sentidos entre las dos máquinas virtuales y hacia Internet, registrando salida con `date`.
 
 ## Servicio SSH
 
-Se instaló y habilitó el servicio OpenSSH Server. Se verificó su funcionamiento y se realizó una conexión remota desde Kubuntu.
+Se instaló y habilitó `OpenSSH Server`, comprobando su estado (`systemctl status ssh`) y realizando la conexión remota por SSH desde la VM gráfica hacia `g01-consola`.
 
 ## Instantánea
 
