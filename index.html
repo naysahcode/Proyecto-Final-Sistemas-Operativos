@@ -1,169 +1,234 @@
 
-<!DOCTYPE html>
-<html lang="es">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Sprint 1 | Sistemas Operativos</title>
 
-<style>
-* { box-sizing: border-box; }
-body {
-    margin: 0;
-    font-family: Arial, sans-serif;
-    background: #f4f7fb;
-    color: #263238;
-}
-header {
-    background: linear-gradient(110deg, #14213d, #0077b6, #00b4d8);
-    color: white;
-    text-align: center;
-    padding: 45px 20px;
-}
-nav {
-    background: #14213d;
-    padding: 15px;
-    text-align: center;
-}
-nav a {
-    color: white;
-    text-decoration: none;
-    margin: 10px;
-    font-weight: bold;
-}
-main {
-    max-width: 1000px;
-    margin: 35px auto;
-    padding: 0 20px;
-}
-section {
-    background: white;
-    padding: 25px;
-    margin-bottom: 22px;
-    border-radius: 12px;
-    box-shadow: 0 3px 12px #0000000d;
-}
-h2, h3 { color: #0077b6; }
-.tarjetas {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
-    gap: 18px;
-}
-.tarjeta {
-    background: #f9fcff;
-    border: 1px solid #dce5ec;
-    padding: 20px;
-    border-radius: 10px;
-}
-.tarjeta a {
-    display: inline-block;
-    background: #0077b6;
-    color: white;
-    padding: 11px 16px;
-    border-radius: 7px;
-    text-decoration: none;
-    margin-top: 10px;
-}
-.volver {
-    display: inline-block;
-    color: white;
-    background: #14213d;
-    padding: 12px 20px;
-    border-radius: 7px;
-    text-decoration: none;
-}
-footer {
-    background: #14213d;
-    color: white;
-    text-align: center;
-    padding: 25px;
-}
+<!DOCTYPE html>  <html lang="es">  
+<head>  
+    <meta charset="UTF-8">  
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">  
+    <title>Proyecto Final | Sistemas Operativos</title>  <style>  
+    * {  
+        box-sizing: border-box;  
+    }  
+
+    body {  
+        margin: 0;  
+        font-family: Arial, sans-serif;  
+        background: #ffffff;  
+        color: #568203;  
+    }  
+
+    header {  
+        background: linear-gradient(110deg, #14213d, #0077b6, #00b4d8);  
+        color: white;  
+        text-align: center;  
+        padding: 65px 20px 80px;  
+    }  
+
+    header h1 {  
+        font-size: 36px;  
+        margin: 20px 0;  
+    }  
+
+    header p {  
+        font-size: 19px;  
+        color: #eeeeee;  
+    }  
+
+    .grupo {  
+        display: inline-block;  
+        border: 2px solid white;  
+        border-radius: 7px;  
+        padding: 13px 30px;  
+        margin: 15px;  
+        font-weight: bold;  
+    }  
+
+    .boton {  
+        display: inline-block;  
+        background: #ffffff;  
+        color: #8b263d;  
+        padding: 14px 25px;  
+        border-radius: 8px;  
+        text-decoration: none;  
+        margin-top: 15px;  
+        font-weight: bold;  
+    }  
+
+    main {  
+        max-width: 1000px;  
+        margin: 40px auto;  
+        padding: 0 25px;  
+    }  
+
+    h2 {  
+        color: #0077b6;  
+        font-weight: normal;  
+        border-bottom: 2px solid #e5e7eb;  
+        padding-bottom: 10px;  
+    }  
+
+    table {  
+        width: 100%;  
+        border-collapse: collapse;  
+        margin: 20px 0;  
+    }  
+
+    th {  
+        background: #14213d;  
+        color: white;  
+    }  
+
+    th, td {  
+        padding: 13px;  
+        border: 1px solid #dddddd;  
+        text-align: left;  
+    }  
+
+    a {  
+        color: #0096c7;  
+    }  
+
+    footer {  
+        background: #14213d;  
+        color: white;  
+        text-align: center;  
+        padding: 25px;  
+        margin-top: 50px;  
+    }  
 </style>
-</head>
 
-<body>
+</head>  <body>  <header>  
+    <h1>Proyecto Final · Sistemas Operativos 750001C</h1>  <p>Universidad del Valle · Tecnología en Desarrollo de Software · Semestre 2026-2</p>  
 
-<header>
-    <h1>Sprint 1</h1>
-    <p>Instalación y configuración de las máquinas virtuales</p>
-    <strong>Grupo 1 · Universidad del Valle · Sede Yumbo</strong>
-</header>
+<div class="grupo">GRUPO 1</div>  
 
-<nav>
-    <a href="index.html">Inicio</a>
-    <a href="#documentacion">Documentación</a>
-    <a href="#evidencias">Evidencias</a>
-</nav>
+<br>  
 
-<main>
+<a class="boton"  
+   href="https://github.com/saharavelascoQ/Proyecto-Final-Sistemas-Operativos"  
+   target="_blank">  
+   Ver repositorio en GitHub  
+</a>
 
-<section id="documentacion">
-    <h2>Documentación del Sprint 1</h2>
+</header>  <main>  <h2>Descripción del proyecto</h2>  
 
-    <div class="tarjetas">
-        <div class="tarjeta">
-            <h3>Kubuntu</h3>
-            <p>Configuración de la máquina virtual gráfica.</p>
-            <a href="sprint-1/kubuntu.md">Consultar</a>
-        </div>
+<p>  
+    Este proyecto consiste en la implementación y configuración de dos  
+    máquinas virtuales con sistemas operativos Linux mediante VirtualBox.  
+    Además, se desarrolla una imagen personalizada utilizando Docker,  
+    se publica en Docker Hub y se realiza su despliegue en Kubernetes.  
+</p>  
 
-        <div class="tarjeta">
-            <h3>Debian</h3>
-            <p>Configuración de la máquina virtual de consola.</p>
-            <a href="sprint-1/debian.md">Consultar</a>
-        </div>
+<h2>Integrantes</h2>  
 
-        <div class="tarjeta">
-            <h3>Red y SSH</h3>
-            <p>Comunicación entre las máquinas virtuales.</p>
-            <a href="sprint-1/red-ssh.md">Consultar</a>
-        </div>
-    </div>
-</section>
+<table>  
+    <tr>  
+        <th>Integrante</th>  
+        <th>Responsabilidad</th>  
+    </tr>  
+    <tr>  
+        <td>Sahara Naylleth Velasco Quiguanas</td>  
+        <td>Coordinación del proyecto y administración del repositorio.</td>  
+    </tr>  
+    <tr>  
+        <td>Stephani Rodriguez</td>  
+        <td>Instalación y configuración de máquinas virtuales y red.</td>  
+    </tr>  
+    <tr>  
+        <td>Jaime Gonzalez</td>  
+        <td>Administración del sistema, servicios y scripts.</td>  
+    </tr>  
+</table>  
 
-<section id="evidencias">
-    <h2>Carpetas de evidencias</h2>
-    <p>Selecciona una carpeta para consultar sus evidencias.</p>
+<h2>Distribuciones utilizadas</h2>  
 
-    <div class="tarjetas">
+<table>  
+    <tr>  
+        <th>Entorno</th>  
+        <th>Distribución</th>  
+    </tr>  
+    <tr>  
+        <td>Máquina virtual gráfica</td>  
+        <td>Kubuntu</td>  
+    </tr>  
+    <tr>  
+        <td>Máquina virtual de consola</td>  
+        <td>Debian</td>  
+    </tr>  
+    <tr>  
+        <td>Imagen base de Docker</td>  
+        <td>Ubuntu</td>  
+    </tr>  
+</table>  
 
-        <div class="tarjeta">
-            <h3>📁 Kubuntu</h3>
-            <p>Capturas de instalación y configuración.</p>
-            <a href="sprint-1/evidencias/kubuntu/README.md">Abrir carpeta</a>
-        </div>
+<h2>Desarrollo del proyecto</h2>  
 
-        <div class="tarjeta">
-            <h3>📁 Debian</h3>
-            <p>Capturas de instalación y herramientas.</p>
-            <a href="sprint-1/evidencias/debian/README.md">Abrir carpeta</a>
-        </div>
+<ul>  
+    <li>  
+        <a href="sprint-0.html">  
+            Sprint 0 · Organización y planificación  
+        </a>  
+    </li>  
 
-        <div class="tarjeta">
-            <h3>📁 Red y SSH</h3>
-            <p>Pruebas de conexión y acceso remoto.</p>
-            <a href="sprint-1/evidencias/red/README.md">Abrir carpeta</a>
-        </div>
+    <li>  
+        <a href="sprint-1.md">  
+            Sprint 1 · Instalación y configuración  
+        </a>  
+    </li>  
 
-        <div class="tarjeta">
-            <h3>📁 Instantáneas</h3>
-            <p>Capturas de las instantáneas de las máquinas virtuales.</p>
-            <a href="sprint-1/evidencias/instantaneas/README.md">Abrir carpeta</a>
-        </div>
+    <li>  
+        <a href="sprint-2/README.md">  
+            Sprint 2 · Administración y servicios  
+        </a>  
+    </li>  
 
-    </div>
-</section>
+    <li>  
+        <a href="sprint-3.md">  
+            Sprint 3 · Docker y Kubernetes  
+        </a>  
+    </li>  
+</ul>  
 
-<section>
-    <a class="volver" href="index.html">← Volver al inicio</a>
-</section>
+<h2>Documentación</h2>  
 
-</main>
+<ul>  
+    <li>  
+        <a href="plan/ficha-version.md">  
+            Ficha de verificación de versiones  
+        </a>  
+    </li>  
 
-<footer>
-    Universidad del Valle · Sede Yumbo<br>
-    Sistemas Operativos 750001C · 2026-2
-</footer>
+    <li>  
+        <a href="plan/plan-de-trabajo.md">  
+            Plan de trabajo  
+        </a>  
+    </li>  
 
-</body>
+    <li>  
+        <a href="glosario.md">  
+            Glosario  
+        </a>  
+    </li>  
+</ul>  
+
+<h2>Conclusiones</h2>  
+
+<p>  
+    Durante el desarrollo del proyecto se busca aplicar los conocimientos  
+    adquiridos en Sistemas Operativos, fortaleciendo el trabajo en equipo,  
+    la administración de sistemas Linux y el uso de herramientas como  
+    VirtualBox, Docker y Kubernetes.  
+</p>  
+
+<h2>Uso de inteligencia artificial</h2>  
+
+<p>  
+    Durante el desarrollo del proyecto se utilizó ChatGPT como herramienta  
+    de apoyo para consultar conceptos, comprender comandos y resolver  
+    dudas técnicas.  
+</p>
+
+</main>  <footer>  
+    Universidad del Valle · Sede Yumbo<br>  
+    Sistemas Operativos 750001C · 2026  
+</footer>  </body>  
 </html>
