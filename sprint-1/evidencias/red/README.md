@@ -1,3 +1,7 @@
+---
+title: Evidencias de Red y SSH
+permalink: /sprint-1/evidencias/red/
+---
 # Evidencias de Red y SSH
 
 En esta carpeta se encuentran las capturas que demuestran la comunicación entre las dos máquinas virtuales y la conexión SSH.
