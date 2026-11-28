@@ -9,7 +9,7 @@
 |----------|----------------------------|------------------------------------------------------------------------------------------|
 | Stephani | Coordinación y repositorio | Organiza el proyecto, administra GitHub y participa en la creación del sitio web.        |
 | Sahara| Máquinas virtuales y red   | Se encarga de la instalación de Kubuntu, la configuración de red y SSH.                  |
-| Jaime    | Sistemas y servicios       | Se encarga de la instalación de Debian, usuarios, seguridad y configuración de servicios. |
+| Jaime    | Sistemas y servicios       | Administración del sistema, servicios y scripts.. |
 
 ## Distribuciones asignadas
 
