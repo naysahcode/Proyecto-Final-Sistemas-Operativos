@@ -1,3 +1,7 @@
+---
+title: Evidencias de Debian
+permalink: /sprint-1/evidencias/debian/
+---
 # Evidencias de Debian
 
 En esta carpeta se encuentran las capturas de instalación, particiones, configuración del sistema y herramientas instaladas en la máquina virtual de consola.
