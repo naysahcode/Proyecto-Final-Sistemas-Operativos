@@ -1,3 +1,7 @@
+---
+title: Red y SSH
+permalink: /sprint-1/red-ssh/
+---
 # Configuración de red y conexión SSH
 
 ## Configuración de adaptadores
