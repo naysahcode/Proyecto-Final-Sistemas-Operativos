@@ -3,51 +3,37 @@ title: "Glosario"
 permalink: /glosario/
 ---
 
-# Glosario técnico – Proyecto Final de Sistemas Operativos
+# Glosario técnico – Sprints 0 y 1
 
-## Virtualización y máquinas virtuales
-* **Hipervisor (VirtualBox):** software que crea y ejecuta máquinas virtuales, asignándoles recursos físicos del equipo anfitrión como CPU, memoria RAM, almacenamiento y adaptadores de red.
-* **Equipo anfitrión (*host*):** computador físico sobre el cual se ejecuta el hipervisor y se alojan las máquinas virtuales.
-* **Máquina virtual (*guest*):** entorno computacional emulado por software que ejecuta su propio sistema operativo de forma aislada respecto al anfitrión.
-* **VM gráfica (`g01-grafica`):** máquina virtual equipada con entorno de escritorio (Kubuntu) para operar mediante interfaz gráfica, navegadores y editores.
-* **VM consola (`g01-consola`):** máquina virtual configurada únicamente en modo terminal (Debian) para administrar servicios, scripts, contenedores y clústeres.
-* **Instantánea (*snapshot*):** estado guardado de una máquina virtual en un instante específico (por ejemplo, `instalacion-limpia`) que permite revertir cambios del sistema.
+## Planificación y verificación inicial (Sprint 0)
+* **Plan de trabajo:** documento que organiza los roles, responsabilidades, entregables y fechas de cierre de cada integrante del grupo a lo largo del proyecto.
+* **Ficha de versión:** registro técnico que verifica la versión estable elegida de cada distribución Linux, su fecha de lanzamiento, soporte de seguridad, requisitos de hardware y compatibilidad con virtualización y particionado manual.
+* **Distribución LTS (*Long Term Support*):** versión de un sistema operativo con soporte extendido de actualizaciones y parches de seguridad durante varios años.
+* **Imagen ISO:** archivo digital que contiene la copia exacta de un disco de instalación de un sistema operativo para arrancar e instalar en una máquina virtual.
 
-## Almacenamiento y sistemas de archivos
-* **Particionado manual:** división personalizada del disco virtual en particiones y puntos de montaje definidos por el administrador durante la instalación.
-* **Punto de montaje:** directorio del árbol de archivos de Linux donde se integra el contenido de una partición o dispositivo de almacenamiento.
-* **`/` (raíz):** directorio superior de la jerarquía de archivos de Linux del cual dependen todos los demás directorios del sistema.
-* **`/var`:** directorio destinado a archivos que cambian continuamente durante la operación del sistema, como registros (*logs*), caché de paquetes y volúmenes de contenedores.
-* **`/home`:** directorio que contiene las carpetas personales, archivos y configuraciones de cada usuario del sistema.
-* **`swap`:** partición o espacio en disco utilizado como memoria virtual de intercambio cuando se agota o satura la memoria RAM disponible.
-* **`ext4`:** sistema de archivos con registro por diario (*journaling*) usado por defecto en múltiples distribuciones Linux por su estabilidad y rendimiento.
-* **`/etc/fstab`:** archivo de configuración del sistema que define las particiones y sistemas de archivos que se montan automáticamente durante el arranque.
+## Virtualización y máquinas virtuales (Sprint 1)
+* **Hipervisor (VirtualBox):** software que permite crear, configurar y ejecutar máquinas virtuales sobre un computador físico, asignándoles CPU, memoria RAM, disco y red.
+* **Equipo anfitrión (*host*):** computador físico donde se instala el hipervisor y se alojan las máquinas virtuales.
+* **Máquina virtual (*guest*):** entorno virtualizado que ejecuta su propio sistema operativo de manera aislada dentro del equipo anfitrión.
+* **VM gráfica (`g01-grafica`):** máquina virtual instalada con entorno de escritorio (Kubuntu) para trabajar mediante interfaz gráfica, navegadores y editores.
+* **VM consola (`g01-consola`):** máquina virtual instalada únicamente en modo terminal (Debian) sin entorno gráfico, orientada a la administración por línea de comandos.
+* **Instantánea (*snapshot*):** captura del estado completo de una máquina virtual en un momento específico (como `instalacion-limpia`, tomada con la VM apagada) que permite restaurarla ante fallos.
 
-## Redes y conectividad
-* **NAT (*Network Address Translation*):** modo de red que permite a una máquina virtual salir a Internet compartiendo la dirección IP del equipo anfitrión.
-* **Red solo-anfitrión (*Host-only*):** red virtual privada entre el anfitrión y las máquinas virtuales que permite comunicación directa entre ellas sin acceso externo.
-* **Dirección IP:** identificador numérico asignado a cada interfaz de red para permitir el enrutamiento y la comunicación entre dispositivos.
-* **ICMP / `ping`:** protocolo y herramienta de diagnóstico que verifica si existe conectividad de red y mide el tiempo de respuesta entre dos nodos.
-* **SSH (*Secure Shell*):** protocolo de administración remota cifrada que permite iniciar sesión y ejecutar comandos en otra máquina a través de la red.
+## Almacenamiento y sistemas de archivos (Sprint 1)
+* **Particionado manual:** división personalizada del disco virtual en particiones y puntos de montaje definidos durante la instalación, en lugar de usar el particionado automático.
+* **Punto de montaje:** directorio dentro de la estructura de archivos de Linux donde se integra el contenido de una partición o volumen de almacenamiento.
+* **`/` (raíz):** directorio principal del sistema de archivos de Linux del cual parten todos los demás directorios del sistema.
+* **`/var`:** directorio destinado a archivos de tamaño variable durante la operación del sistema, como registros (*logs*) y caché de paquetes.
+* **`/home`:** directorio donde se almacenan los archivos personales y configuraciones de cada usuario del sistema.
+* **`swap`:** partición o espacio en disco utilizado como memoria virtual de intercambio cuando la memoria RAM física necesita respaldo.
+* **`ext4`:** sistema de archivos con registro por diario (*journaling*) utilizado en distribuciones Linux para garantizar estabilidad e integridad de los datos.
+* **`/etc/fstab`:** archivo de configuración del sistema que indica qué particiones y sistemas de archivos se montan automáticamente al iniciar Linux.
+* **`lsblk`, `df -h` y `cat`:** comandos de terminal empleados para listar dispositivos de bloques y particiones (`lsblk`), consultar el espacio usado y disponible (`df -h`) y visualizar el contenido de archivos de texto como `/etc/fstab` (`cat`).
 
-## Usuarios, permisos y procesos
-* **Usuario `root`:** cuenta de superusuario en Linux con privilegios totales sobre todos los archivos, procesos y configuraciones del sistema.
-* **`sudo`:** utilidad que permite a usuarios autorizados ejecutar comandos con privilegios administrativos de forma controlada.
-* **Permisos de archivo (`rwx`):** reglas que definen quién puede leer (`r`), escribir (`w`) o ejecutar (`x`) un archivo o directorio según propietario, grupo y otros usuarios (`chmod` y `chown`).
-* **Cortafuegos (*firewall*):** mecanismo de seguridad que filtra el tráfico de red entrante y saliente según puertos y reglas definidas.
-* **Demonio / Servicio (`systemd`):** programa que se ejecuta en segundo plano y es gestionado por el sistema de inicio (`systemctl`) para proveer funciones como SSH o Docker.
-* **Proceso y PID:** instancia de un programa en ejecución identificada por un número único llamado *Process ID* (PID).
-* **Proceso zombi (`Z`):** proceso que ya finalizó su ejecución pero conserva una entrada en la tabla de procesos porque su proceso padre aún no ha leído su estado de salida.
-* **Script en Bash:** archivo de texto con una secuencia de comandos e instrucciones ejecutables por el intérprete de comandos de Linux.
-
-## Contenedores y orquestación
-* **Contenedor:** unidad ligera y aislada que empaqueta una aplicación junto con sus dependencias y librerías utilizando el núcleo del sistema operativo anfitrión.
-* **Imagen de contenedor:** plantilla inmutable de solo lectura construida en capas a partir de la cual se crean y ejecutan contenedores.
-* **`Dockerfile`:** archivo de texto con instrucciones paso a paso para automatizar la construcción de una imagen de contenedor personalizada.
-* **Docker Engine:** motor en tiempo de ejecución encargado de construir, gestionar y ejecutar imágenes y contenedores en el sistema Linux.
-* **Registro de imágenes (Docker Hub):** servicio de almacenamiento y distribución donde se publican y descargan imágenes de contenedores.
-* **Kubernetes:** plataforma de orquestación que automatiza el despliegue, escalado y recuperación de aplicaciones en contenedores.
-* **Minikube:** herramienta que ejecuta un clúster local de Kubernetes de un solo nodo dentro de una máquina virtual para pruebas y desarrollo.
-* **Pod:** unidad mínima desplegable en Kubernetes que encapsula uno o más contenedores con red y almacenamiento compartidos.
-* **Deployment:** recurso de Kubernetes que gestiona el estado deseado de un conjunto de pods, permitiendo escalar réplicas y recrear pods eliminados automáticamente.
-* **Manifiesto YAML:** archivo declarativo utilizado en Kubernetes para definir la configuración deseada de objetos como *Deployments* y réplicas.
+## Redes, acceso remoto y utilidades base (Sprint 1)
+* **NAT (*Network Address Translation*):** modo de adaptador de red en VirtualBox que permite a una máquina virtual acceder a Internet compartiendo la conexión del equipo anfitrión.
+* **Red solo-anfitrión (*Host-only*):** red virtual privada entre el equipo anfitrión y las máquinas virtuales que permite la comunicación directa entre `g01-grafica` y `g01-consola`.
+* **Dirección IP y `ip a`:** identificador numérico asignado a cada interfaz de red y comando utilizado en Linux para consultar las interfaces activas y sus direcciones IP.
+* **ICMP / `ping`:** protocolo y herramienta de diagnóstico usados para comprobar la conectividad de red en ambos sentidos entre dos máquinas virtuales.
+* **SSH (*Secure Shell*):** protocolo de comunicación cifrada que permite iniciar sesión y administrar de forma remota la VM de consola desde la VM gráfica.
+* **`make`, `rsync`, `curl`, `git` y `wget`:** conjunto de herramientas base instaladas en la VM de consola para automatizar tareas (`make`), sincronizar archivos (`rsync`), transferir datos o descargar recursos por red (`curl` y `wget`) y gestionar control de versiones (`git`).
