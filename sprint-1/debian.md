@@ -20,18 +20,12 @@ Durante la instalación se aplicó particionado manual en el disco de 25 GB para
 |---|---:|---|
 | `/` | 5 GB | Sistema raíz: aloja el sistema base y binarios esenciales |
 | `/var` | 10 GB | Archivos variables, registros y datos de servicios/contenedores |
-| `swap` | 9 GB | Área de intercambio como respaldo de memoria en la VM |
-| `/home` | 1 GB | Directorios y archivos de usuarios |
+| `swap` | 1 GB | Área de intercambio como respaldo de memoria en la VM |
+| `/home` | 10.8 GB | Directorios y archivos de usuarios |
 
 ## Herramientas instaladas
 
-Se instalaron y verificaron las siguientes herramientas:
-
-- make
-- rsync
-- curl
-- git
-- wget
+Se instalaron y comprobaron en funcionamiento las herramientas requeridas para el Sprint 1: `make`, `rsync`, `curl`, `git` y `wget`.
 
 ## Configuración de red
 
