@@ -1,3 +1,7 @@
+---
+title: Sprint 0
+permalink: /sprint-0/
+---
 # Sprint 0 – Planificación del proyecto
 
 ## Objetivo
