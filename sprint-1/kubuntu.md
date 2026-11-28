@@ -1,3 +1,7 @@
+---
+title: Kubuntu
+permalink: /sprint-1/kubuntu/
+---
 # Configuración de Kubuntu – Máquina virtual gráfica
 
 ## 1. Información general
