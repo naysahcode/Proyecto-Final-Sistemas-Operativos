@@ -6,12 +6,12 @@ permalink: /sprint-1/kubuntu/
 
 ## 1. Información general
 
-- Nombre de la máquina virtual: `g01-grafica`
-- Sistema operativo: Kubuntu 26.04
-- Memoria RAM: 4 GB
-- Procesadores: 2
-- Disco virtual: 25 GB
-- Plataforma de virtualización: VirtualBox
+- **Máquina virtual:** `g01-grafica`
+- **Sistema operativo:** Kubuntu (entorno gráfico)
+- **Memoria RAM:** 4 GB
+- **Procesadores:** 2 vCPU
+- **Disco virtual:** 25 GB
+- **Red:** Adaptador 1 en NAT y Adaptador 2 en red solo-anfitrión (*Host-only*)
 
 ## 2. Configuración de red
 
@@ -24,13 +24,13 @@ Dirección IP de Host-only: `192.168.56.101`.
 
 ## 3. Particionamiento manual
 
-Durante la instalación se realizó la distribución manual del disco:
+Durante la instalación se aplicó particionado manual del disco de 25 GB (sin usar particionado automático) para separar el sistema, el intercambio y los datos de usuario:
 
-| Partición | Tamaño | Sistema de archivos |
-|---|---:|---|
-| `/` | 15 GB | ext4 |
-| `swap` | 2 GB | Área de intercambio |
-| `/home` | 8 GB | ext4 |
+| Partición | Tamaño aproximado | Uso y justificación del tamaño |
+| :--- | :--- | :--- |
+| `/` | [ 15 GB ] | **Sistema raíz:** aloja el sistema base de Kubuntu, el entorno KDE Plasma y las aplicaciones instaladas con margen suficiente para actualizaciones. |
+| `swap` | [ 2 GB ] | **Memoria de intercambio:** brinda respaldo de memoria virtual para evitar bloqueos cuando se abren aplicaciones gráficas o navegadores. |
+| `/home` | [ 8 GB ] | **Archivos del usuario:** almacena configuraciones de escritorio, descargas y archivos personales, aprovechando el espacio asignado al usuario. |
 
 ## 4. Programas instalados
 
