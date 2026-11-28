@@ -14,14 +14,14 @@ permalink: /sprint-1/debian/
 
 ## Particionamiento manual
 
-Durante la instalación se realizó el particionamiento manual del disco.
+Durante la instalación se aplicó particionado manual en el disco de 25 GB para separar los directorios clave del sistema:
 
-| Partición | Tamaño aproximado | Uso |
+| Partición | Tamaño aproximado | Uso y justificacion |
 |---|---:|---|
-| `/` | 4.7 GB | Sistema raíz |
-| `/var` | 9.7 GB | Archivos variables |
-| `swap` | 954 MB | Memoria de intercambio |
-| `/home` | 10.1 GB | Archivos del usuario |
+| `/` | 5 GB | Sistema raíz: aloja el sistema base y binarios esenciales |
+| `/var` | 10 GB | Archivos variables, registros y datos de servicios/contenedores |
+| `swap` | 9 GB | Área de intercambio como respaldo de memoria en la VM |
+| `/home` | 1 GB | Directorios y archivos de usuarios |
 
 ## Herramientas instaladas
 
