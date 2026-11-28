@@ -6,12 +6,13 @@ permalink: /sprint-1/debian/
 
 ## Información general
 
-- Máquina virtual: `g01-consola`
-- Sistema operativo: Debian 13.8
-- Memoria RAM: 2 GB
-- Procesadores: 2
-- Disco virtual: 25 GB
-- Red: NAT y Host-only
+## Información general
+- **Máquina virtual:** `g01-consola`
+- **Sistema operativo:** Debian 13.8 (modo consola)
+- **Memoria RAM:** 2 GB
+- **Procesadores:** 2 vCPU
+- **Disco virtual:** 25 GB
+- **Red:** Adaptador 1 en NAT y Adaptador 2 en red solo-anfitrión (*Host-only*)
 
 ## Particionamiento manual
 
