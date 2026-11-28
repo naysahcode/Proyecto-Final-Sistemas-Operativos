@@ -5,8 +5,6 @@ permalink: /sprint-1/debian/
 # Configuración de Debian – VM de consola
 
 ## Información general
-
-## Información general
 - **Máquina virtual:** `g01-consola`
 - **Sistema operativo:** Debian 13.8 (modo consola)
 - **Memoria RAM:** 2 GB
