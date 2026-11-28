@@ -11,15 +11,15 @@ En este sprint se realizó la instalación y configuración de las máquinas vir
 
 ## Documentación
 
-- [Configuración de Kubuntu](kubuntu)
-- [Configuración de Debian](debian)
-- [Configuración de red y SSH](red-ssh)
+- [Configuración de Kubuntu]({{ '/sprint-1/kubuntu/' | relative_url }})
+- [Configuración de Debian]({{ '/sprint-1/debian/' | relative_url }})
+- [Configuración de red y SSH]({{ '/sprint-1/red-ssh/' | relative_url }})
 
 ## Evidencias
 
-- [Kubuntu](evidencias/kubuntu/)
-- [Debian](evidencias/debian/)
-- [Red y SSH](evidencias/red/)
-- [Instantáneas](evidencias/instantaneas/)
+- [Kubuntu]({{ '/sprint-1/evidencias/kubuntu/' | relative_url }})
+- [Debian]({{ '/sprint-1/evidencias/debian/' | relative_url }})
+- [Red y SSH]({{ '/sprint-1/evidencias/red/' | relative_url }})
+- [Instantáneas]({{ '/sprint-1/evidencias/instantaneas/' | relative_url }})
 
 [Volver al inicio](../)
