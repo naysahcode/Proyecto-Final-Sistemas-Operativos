@@ -3,7 +3,7 @@ title: "Glosario"
 permalink: /glosario/
 ---
 
-# Glosario técnico – Sprints 0 y 1
+# Glosario técnico 
 
 ## Planificación y verificación inicial (Sprint 0)
 * **Plan de trabajo:** documento que organiza los roles, responsabilidades, entregables y fechas de cierre de cada integrante del grupo a lo largo del proyecto.
