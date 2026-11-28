@@ -29,7 +29,6 @@ permalink: /glosario/
 * **Dirección IP:** identificador numérico asignado a cada interfaz de red para permitir el enrutamiento y la comunicación entre dispositivos.
 * **ICMP / `ping`:** protocolo y herramienta de diagnóstico que verifica si existe conectividad de red y mide el tiempo de respuesta entre dos nodos.
 * **SSH (*Secure Shell*):** protocolo de administración remota cifrada que permite iniciar sesión y ejecutar comandos en otra máquina a través de la red.
-* **Par de llaves SSH:** método de autenticación basado en una llave privada (en el cliente) y una llave pública (en el servidor) para ingresar sin contraseña.
 
 ## Usuarios, permisos y procesos
 * **Usuario `root`:** cuenta de superusuario en Linux con privilegios totales sobre todos los archivos, procesos y configuraciones del sistema.
