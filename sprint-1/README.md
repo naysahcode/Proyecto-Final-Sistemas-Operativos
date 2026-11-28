@@ -1,4 +1,4 @@
-<img width="149" height="209" alt="logo" src="https://github.com/user-attachments/assets/9a62f737-df73-4b5b-9c5a-abe8585c6924" />
+
 
 ---
 title: Sprint 1
