@@ -6,7 +6,6 @@ permalink: /glosario/
 # Glosario técnico 
 
 ## Planificación y verificación inicial (Sprint 0)
-* **Plan de trabajo:** documento que organiza los roles, responsabilidades, entregables y fechas de cierre de cada integrante del grupo a lo largo del proyecto.
 * **Ficha de versión:** registro técnico que verifica la versión estable elegida de cada distribución Linux, su fecha de lanzamiento, soporte de seguridad, requisitos de hardware y compatibilidad con virtualización y particionado manual.
 * **Distribución LTS (*Long Term Support*):** versión de un sistema operativo con soporte extendido de actualizaciones y parches de seguridad durante varios años.
 * **Imagen ISO:** archivo digital que contiene la copia exacta de un disco de instalación de un sistema operativo para arrancar e instalar en una máquina virtual.
