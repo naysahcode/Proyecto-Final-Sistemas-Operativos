@@ -1,3 +1,7 @@
+---
+title: Evidencias de Kubuntu
+permalink: /sprint-1/evidencias/kubuntu/
+---
 # Evidencias de Kubuntu
 
 En esta carpeta se encuentran las capturas de instalación, particiones, programas y configuración de la máquina virtual gráfica.
