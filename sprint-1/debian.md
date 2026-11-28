@@ -1,3 +1,7 @@
+---
+title: Debian
+permalink: /sprint-1/debian/
+---
 # Configuración de Debian – VM de consola
 
 ## Información general
