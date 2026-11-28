@@ -2,407 +2,167 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Proyecto Final | Sistemas Operativos</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sprint 1 | Sistemas Operativos</title>
 
-    <style>
-        * {
-            box-sizing: border-box;
-            scroll-behavior: smooth;
-        }
-
-        body {
-            margin: 0;
-            font-family: Arial, sans-serif;
-            background: #f4f7fb;
-            color: #263238;
-        }
-
-        header {
-            background: linear-gradient(110deg, #14213d, #0077b6, #00b4d8);
-            color: white;
-            text-align: center;
-            padding: 65px 20px;
-        }
-
-        header h1 {
-            font-size: 34px;
-            margin: 15px 0;
-        }
-
-        header p {
-            font-size: 18px;
-        }
-
-        .grupo {
-            display: inline-block;
-            border: 2px solid white;
-            border-radius: 7px;
-            padding: 12px 28px;
-            margin: 15px;
-            font-weight: bold;
-        }
-
-        nav {
-            background: #14213d;
-            padding: 16px;
-            text-align: center;
-            position: sticky;
-            top: 0;
-            z-index: 10;
-        }
-
-        nav a {
-            color: white;
-            text-decoration: none;
-            margin: 8px 12px;
-            font-weight: bold;
-        }
-
-        nav a:hover {
-            color: #00b4d8;
-        }
-
-        .boton {
-            display: inline-block;
-            background: white;
-            color: #0077b6;
-            padding: 13px 24px;
-            border-radius: 8px;
-            text-decoration: none;
-            margin-top: 15px;
-            font-weight: bold;
-        }
-
-        main {
-            max-width: 1050px;
-            margin: 35px auto;
-            padding: 0 22px;
-        }
-
-        section {
-            background: white;
-            padding: 25px;
-            margin-bottom: 25px;
-            border-radius: 12px;
-            box-shadow: 0 3px 12px #0000000d;
-        }
-
-        h2 {
-            color: #0077b6;
-            border-bottom: 2px solid #e5e7eb;
-            padding-bottom: 10px;
-        }
-
-        h3 {
-            color: #14213d;
-        }
-
-        table {
-            width: 100%;
-            border-collapse: collapse;
-            margin: 20px 0;
-        }
-
-        th {
-            background: #14213d;
-            color: white;
-        }
-
-        th, td {
-            padding: 13px;
-            border: 1px solid #dddddd;
-            text-align: left;
-        }
-
-        a {
-            color: #0086b3;
-        }
-
-        .tarjetas {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-            gap: 18px;
-        }
-
-        .tarjeta {
-            border: 1px solid #dce5ec;
-            border-radius: 10px;
-            padding: 18px;
-            background: #f9fcff;
-        }
-
-        .tarjeta h3 {
-            margin-top: 0;
-        }
-
-        .tarjeta a {
-            display: inline-block;
-            margin-top: 8px;
-            font-weight: bold;
-            text-decoration: none;
-        }
-
-        .carpetas {
-            list-style: none;
-            padding-left: 15px;
-        }
-
-        .carpetas li {
-            padding: 9px;
-            border-bottom: 1px solid #e5e7eb;
-        }
-
-        footer {
-            background: #14213d;
-            color: white;
-            text-align: center;
-            padding: 25px;
-            margin-top: 40px;
-        }
-
-        @media (max-width: 600px) {
-            header h1 {
-                font-size: 26px;
-            }
-
-            nav a {
-                display: inline-block;
-            }
-
-            table {
-                font-size: 13px;
-            }
-        }
-    </style>
+<style>
+* { box-sizing: border-box; }
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f4f7fb;
+    color: #263238;
+}
+header {
+    background: linear-gradient(110deg, #14213d, #0077b6, #00b4d8);
+    color: white;
+    text-align: center;
+    padding: 45px 20px;
+}
+nav {
+    background: #14213d;
+    padding: 15px;
+    text-align: center;
+}
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+    font-weight: bold;
+}
+main {
+    max-width: 1000px;
+    margin: 35px auto;
+    padding: 0 20px;
+}
+section {
+    background: white;
+    padding: 25px;
+    margin-bottom: 22px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px #0000000d;
+}
+h2, h3 { color: #0077b6; }
+.tarjetas {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 18px;
+}
+.tarjeta {
+    background: #f9fcff;
+    border: 1px solid #dce5ec;
+    padding: 20px;
+    border-radius: 10px;
+}
+.tarjeta a {
+    display: inline-block;
+    background: #0077b6;
+    color: white;
+    padding: 11px 16px;
+    border-radius: 7px;
+    text-decoration: none;
+    margin-top: 10px;
+}
+.volver {
+    display: inline-block;
+    color: white;
+    background: #14213d;
+    padding: 12px 20px;
+    border-radius: 7px;
+    text-decoration: none;
+}
+footer {
+    background: #14213d;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+</style>
 </head>
 
 <body>
 
 <header>
-    <h1>Proyecto Final · Sistemas Operativos 750001C</h1>
-    <p>Universidad del Valle · Tecnología en Desarrollo de Software</p>
-    <p>Semestre 2026-2 · Sede Yumbo</p>
-
-    <div class="grupo">GRUPO 1</div>
-    <br>
-
-    <a class="boton"
-       href="https://github.com/saharavelascoQ/Proyecto-Final-Sistemas-Operativos"
-       target="_blank">
-       Ver repositorio en GitHub
-    </a>
+    <h1>Sprint 1</h1>
+    <p>Instalación y configuración de las máquinas virtuales</p>
+    <strong>Grupo 1 · Universidad del Valle · Sede Yumbo</strong>
 </header>
 
 <nav>
-    <a href="#inicio">Inicio</a>
-    <a href="#integrantes">Integrantes</a>
-    <a href="#distribuciones">Distribuciones</a>
-    <a href="#sprints">Sprints</a>
-    <a href="#evidencias">Evidencias</a>
+    <a href="index.html">Inicio</a>
     <a href="#documentacion">Documentación</a>
+    <a href="#evidencias">Evidencias</a>
 </nav>
 
 <main>
 
-    <section id="inicio">
-        <h2>Descripción del proyecto</h2>
+<section id="documentacion">
+    <h2>Documentación del Sprint 1</h2>
 
-        <p>
-            Este proyecto consiste en implementar y configurar dos máquinas
-            virtuales con sistemas operativos Linux mediante VirtualBox.
-            También contempla la creación de una imagen personalizada con
-            Docker, su publicación en Docker Hub y su despliegue en Kubernetes.
-        </p>
-
-        <p>
-            El objetivo es aplicar los conocimientos de Sistemas Operativos,
-            administración Linux, virtualización, automatización y
-            contenedores.
-        </p>
-    </section>
-
-    <section id="integrantes">
-        <h2>Integrantes del Grupo 1</h2>
-
-        <table>
-            <tr>
-                <th>Integrante</th>
-                <th>Responsabilidad</th>
-            </tr>
-            <tr>
-                <td>Sahara Naylleth Velasco Quiguanas</td>
-                <td>Coordinación del proyecto y administración del repositorio.</td>
-            </tr>
-            <tr>
-                <td>Stephani Rodriguez</td>
-                <td>Instalación y configuración de máquinas virtuales y red.</td>
-            </tr>
-            <tr>
-                <td>Jaime Gonzalez</td>
-                <td>Administración del sistema, servicios y scripts.</td>
-            </tr>
-        </table>
-    </section>
-
-    <section id="distribuciones">
-        <h2>Distribuciones utilizadas</h2>
-
-        <table>
-            <tr>
-                <th>Entorno</th>
-                <th>Distribución</th>
-            </tr>
-            <tr>
-                <td>Máquina virtual gráfica</td>
-                <td>Kubuntu</td>
-            </tr>
-            <tr>
-                <td>Máquina virtual de consola</td>
-                <td>Debian</td>
-            </tr>
-            <tr>
-                <td>Imagen base de Docker</td>
-                <td>Ubuntu</td>
-            </tr>
-        </table>
-    </section>
-
-    <section id="sprints">
-        <h2>Desarrollo del proyecto</h2>
-
-        <div class="tarjetas">
-
-            <div class="tarjeta">
-                <h3>Sprint 0</h3>
-                <p>Organización, planificación y selección de distribuciones.</p>
-                <a href="https://github.com/saharavelascoQ/Proyecto-Final-Sistemas-Operativos/tree/main/sprint-0">
-                    Entrar al Sprint 0 →
-                </a>
-            </div>
-
-            <div class="tarjeta">
-                <h3>Sprint 1</h3>
-                <p>Instalación y configuración de las máquinas virtuales.</p>
-                <a href="https://github.com/saharavelascoQ/Proyecto-Final-Sistemas-Operativos/tree/main/sprint-1">
-                    Entrar al Sprint 1 →
-                </a>
-            </div>
-
-            <div class="tarjeta">
-                <h3>Sprint 2</h3>
-                <p>Administración de usuarios, seguridad y servicios.</p>
-                <span>En construcción</span>
-            </div>
-
-            <div class="tarjeta">
-                <h3>Sprint 3</h3>
-                <p>Docker, publicación de imagen y despliegue en Kubernetes.</p>
-                <span>En construcción</span>
-            </div>
-
+    <div class="tarjetas">
+        <div class="tarjeta">
+            <h3>Kubuntu</h3>
+            <p>Configuración de la máquina virtual gráfica.</p>
+            <a href="sprint-1/kubuntu.md">Consultar</a>
         </div>
-    </section>
 
-    <section id="evidencias">
-        <h2>Evidencias del Sprint 1</h2>
-
-        <p>
-            Selecciona una carpeta para consultar las evidencias de cada
-            actividad realizada.
-        </p>
-
-        <div class="tarjetas">
-
-            <div class="tarjeta">
-                <h3>📁 Kubuntu</h3>
-                <p>Instalación, particiones, programas y configuración gráfica.</p>
-                <a href="https://github.com/saharavelascoQ/Proyecto-Final-Sistemas-Operativos/tree/main/sprint-1/evidencias/kubuntu">
-                    Abrir carpeta →
-                </a>
-            </div>
-
-            <div class="tarjeta">
-                <h3>📁 Debian</h3>
-                <p>Instalación, particiones, herramientas y configuración.</p>
-                <a href="https://github.com/saharavelascoQ/Proyecto-Final-Sistemas-Operativos/tree/main/sprint-1/evidencias/debian">
-                    Abrir carpeta →
-                </a>
-            </div>
-
-            <div class="tarjeta">
-                <h3>📁 Red y SSH</h3>
-                <p>Direcciones IP, pruebas de conexión y acceso SSH.</p>
-                <a href="https://github.com/saharavelascoQ/Proyecto-Final-Sistemas-Operativos/tree/main/sprint-1/evidencias/red">
-                    Abrir carpeta →
-                </a>
-            </div>
-
-            <div class="tarjeta">
-                <h3>📁 Instantáneas</h3>
-                <p>Capturas de las instantáneas de las máquinas virtuales.</p>
-                <a href="https://github.com/saharavelascoQ/Proyecto-Final-Sistemas-Operativos/tree/main/sprint-1/evidencias/instantaneas">
-                    Abrir carpeta →
-                </a>
-            </div>
-
+        <div class="tarjeta">
+            <h3>Debian</h3>
+            <p>Configuración de la máquina virtual de consola.</p>
+            <a href="sprint-1/debian.md">Consultar</a>
         </div>
-    </section>
 
-    <section id="documentacion">
-        <h2>Documentación general</h2>
+        <div class="tarjeta">
+            <h3>Red y SSH</h3>
+            <p>Comunicación entre las máquinas virtuales.</p>
+            <a href="sprint-1/red-ssh.md">Consultar</a>
+        </div>
+    </div>
+</section>
 
-        <ul class="carpetas">
-            <li>
-                <a href="https://github.com/saharavelascoQ/Proyecto-Final-Sistemas-Operativos/blob/main/plan/plan-de-trabajo.md">
-                    Plan de trabajo
-                </a>
-            </li>
-            <li>
-                <a href="https://github.com/saharavelascoQ/Proyecto-Final-Sistemas-Operativos/blob/main/plan/ficha-version.md">
-                    Ficha de verificación de versiones
-                </a>
-            </li>
-            <li>
-                <a href="https://github.com/saharavelascoQ/Proyecto-Final-Sistemas-Operativos">
-                    Repositorio completo del proyecto
-                </a>
-            </li>
-        </ul>
-    </section>
+<section id="evidencias">
+    <h2>Carpetas de evidencias</h2>
+    <p>Selecciona una carpeta para consultar sus evidencias.</p>
 
-    <section>
-        <h2>Conclusiones</h2>
+    <div class="tarjetas">
 
-        <p>
-            El desarrollo del proyecto permite fortalecer los conocimientos
-            sobre sistemas operativos Linux, virtualización, administración
-            de servicios y herramientas de contenedores. Además, fomenta el
-            trabajo colaborativo y la documentación técnica.
-        </p>
-    </section>
+        <div class="tarjeta">
+            <h3>📁 Kubuntu</h3>
+            <p>Capturas de instalación y configuración.</p>
+            <a href="sprint-1/evidencias/kubuntu/README.md">Abrir carpeta</a>
+        </div>
 
-    <section>
-        <h2>Uso de inteligencia artificial</h2>
+        <div class="tarjeta">
+            <h3>📁 Debian</h3>
+            <p>Capturas de instalación y herramientas.</p>
+            <a href="sprint-1/evidencias/debian/README.md">Abrir carpeta</a>
+        </div>
 
-        <p>
-            Se utilizó ChatGPT como herramienta de apoyo para consultar
-            conceptos, comprender comandos y resolver dudas técnicas durante
-            el desarrollo del proyecto.
-        </p>
-        <p>
-            Las actividades y configuraciones se verifican mediante las
-            pruebas y evidencias realizadas por los integrantes.
-        </p>
-    </section>
+        <div class="tarjeta">
+            <h3>📁 Red y SSH</h3>
+            <p>Pruebas de conexión y acceso remoto.</p>
+            <a href="sprint-1/evidencias/red/README.md">Abrir carpeta</a>
+        </div>
+
+        <div class="tarjeta">
+            <h3>📁 Instantáneas</h3>
+            <p>Capturas de las instantáneas de las máquinas virtuales.</p>
+            <a href="sprint-1/evidencias/instantaneas/README.md">Abrir carpeta</a>
+        </div>
+
+    </div>
+</section>
+
+<section>
+    <a class="volver" href="index.html">← Volver al inicio</a>
+</section>
 
 </main>
 
 <footer>
     Universidad del Valle · Sede Yumbo<br>
-    Sistemas Operativos 750001C · 2026-2<br>
-    Grupo 1
+    Sistemas Operativos 750001C · 2026-2
 </footer>
 
 </body>
