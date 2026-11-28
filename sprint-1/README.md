@@ -7,7 +7,7 @@ title: Sprint 1
 
 **Grupo 1 | Universidad del Valle · Sede Yumbo**
 
-En este sprint se realizó la instalación y configuración de las máquinas virtuales Kubuntu y Debian, además de las pruebas de red y conexión SSH.
+Durante el Sprint 1 (Montaje) se realizó la instalación y configuración inicial en VirtualBox de las dos máquinas virtuales asignadas al grupo: Kubuntu como entorno gráfico (g01-grafica) y Debian en modo consola (g01-consola), dejando ambas listas como base para los siguientes sprints. Asimismo, se configuró la red para permitir la comunicación entre ambas máquinas virtuales y se comprobó el acceso por SSH desde la máquina gráfica hacia la máquina de consola, tomando las instantáneas correspondientes (instalacion-limpia) y registrando los comandos, capturas y evidencias en el sitio web vinculado al repositorio de GitHub.   
 
 ## Documentación
 
