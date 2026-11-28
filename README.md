@@ -16,8 +16,8 @@ Implementar un entorno de trabajo basado en sistemas operativos Linux, utilizand
 
 | Integrante | Responsabilidad |
 |---|---|
-| Sahara Naylleth Velasco | Coordinación del proyecto y administración del repositorio. |
-| Stephani Rodríguez Gómez | Instalación y configuración de máquinas virtuales y red. |
+| Stephani Rodríguez | Coordinación del proyecto y administración del repositorio. |
+| Sahara Velasco | Instalación y configuración de máquinas virtuales y red. |
 | Jaime Andrés González | Administración del sistema, servicios y scripts. |
 
 ## Distribuciones utilizadas
