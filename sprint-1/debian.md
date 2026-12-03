@@ -2,43 +2,82 @@
 title: Debian
 permalink: /sprint-1/debian/
 ---
-# Configuración de Debian – VM de consola
 
-## Información general
+# Configuración de Debian – Máquina virtual de consola
+
+## 1. Información general
+
 - **Máquina virtual:** `g01-consola`
 - **Sistema operativo:** Debian 13.8 (modo consola)
 - **Memoria RAM:** 2 GB
 - **Procesadores:** 2 vCPU
-- **Disco virtual:** 25 GB
+- **Disco virtual:** 25 GB (aproximadamente 26.8 GB según la unidad mostrada por el instalador)
 - **Red:** Adaptador 1 en NAT y Adaptador 2 en red solo-anfitrión (*Host-only*)
 
-## Particionamiento manual
+## 2. Particionamiento manual
 
-Durante la instalación se aplicó particionado manual en el disco de 26.8 GB para separar los directorios clave del sistema:
+Durante la instalación se realizó el particionamiento manual del disco, separando el sistema, los archivos variables, el intercambio y los directorios de usuario.
 
-| Partición | Tamaño aproximado | Uso y justificacion |
+| Partición | Tamaño aproximado | Uso |
 |---|---:|---|
-| `/` | 5 GB | Sistema raíz: aloja el sistema base y binarios esenciales |
-| `/var` | 10 GB | Archivos variables, registros y datos de servicios/contenedores |
-| `swap` | 1 GB | Área de intercambio como respaldo de memoria en la VM |
-| `/home` | 10.8 GB | Directorios y archivos de usuarios |
+| `/` | 5 GB | Contiene el sistema operativo y los archivos esenciales. |
+| `/var` | 10 GB | Almacena archivos variables, registros y datos de servicios. |
+| `swap` | 1 GB | Espacio de intercambio utilizado como apoyo a la memoria RAM. |
+| `/home` | 10.8 GB | Almacena los directorios y archivos de los usuarios. |
 
-## Herramientas instaladas
+## 3. Herramientas instaladas
 
-Se instalaron y comprobaron en funcionamiento las herramientas requeridas para el Sprint 1: `make`, `rsync`, `curl`, `git` y `wget`.
+Se instalaron las herramientas requeridas para el Sprint 1:
 
-## Configuración de red
+- `make`
+- `rsync`
+- `curl`
+- `git`
+- `wget`
 
-- **Adaptador 1 (NAT):** habilita la salida a Internet desde la máquina virtual.
-- **Adaptador 2 (Red solo-anfitrión):** permite la comunicación directa entre `g01-consola` y la VM gráfica.
-- **Dirección IP de Debian:** `192.168.56.102` (en la interfaz *host-only*).
+Se comprobó su disponibilidad mediante los comandos de versión correspondientes.
 
-Se verificaron las interfaces con `ip a` y la conectividad mediante `ping` en ambos sentidos entre las dos máquinas virtuales y hacia Internet, registrando salida con `date`.
+## 4. Verificación del sistema
 
-## Servicio SSH
+Se utilizaron comandos para comprobar la configuración y el funcionamiento de Debian:
 
-Se instaló y habilitó `OpenSSH Server`, comprobando su estado (`systemctl status ssh`) y realizando la conexión remota por SSH desde la VM gráfica hacia `g01-consola`.
+- `date`: consultar la fecha y hora.
+- `hostname`: verificar el nombre de la máquina.
+- `whoami`: identificar el usuario.
+- `ip a`: consultar las interfaces y direcciones IP.
+- `lsblk`: revisar los discos y las particiones.
+- `df -h`: consultar el espacio disponible.
+- `cat /etc/fstab`: comprobar la configuración de montaje de las particiones.
 
-## Instantánea
+## 5. Configuración de red
 
-Se creó la instantánea `instalacion-limpia` en VirtualBox.
+Se configuraron dos adaptadores de red:
+
+- **Adaptador 1 (NAT):** permite el acceso a Internet.
+- **Adaptador 2 (Host-only):** permite la comunicación directa con la máquina virtual gráfica Kubuntu.
+
+**Dirección IP de Debian:** `192.168.56.102`.
+
+Se verificaron las interfaces de red mediante `ip a` y se realizaron pruebas de conectividad con `ping` en ambos sentidos entre Debian y Kubuntu.
+
+## 6. Servicio SSH
+
+Se instaló y habilitó el servicio **OpenSSH Server** en Debian.
+
+Se comprobó su estado mediante:
+
+`systemctl status ssh`
+
+También se realizó una conexión remota desde la máquina virtual gráfica Kubuntu hacia Debian, utilizando SSH.
+
+## 7. Instantánea
+
+Se creó en VirtualBox la instantánea con el nombre:
+
+`instalacion-limpia`
+
+Esta instantánea permite conservar el estado de la máquina virtual después de su instalación y configuración inicial.
+
+## 8. Conclusión
+
+La máquina virtual Debian quedó instalada y configurada en modo consola. Se realizó el particionamiento manual, se instalaron las herramientas requeridas y se verificaron los recursos del sistema. Además, se configuró la red Host-only, se comprobó la comunicación con Kubuntu y se realizó una conexión remota mediante SSH.
