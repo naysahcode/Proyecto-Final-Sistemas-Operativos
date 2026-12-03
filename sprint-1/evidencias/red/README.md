@@ -1,22 +1,35 @@
+
 # Evidencias de conexión de red
 
-En esta sección se presentan las pruebas de comunicación entre las máquinas virtuales del Grupo 1, utilizando las configuraciones de red de Kubuntu y Debian.
+En esta sección se presentan las pruebas de configuración y comunicación de red entre las máquinas virtuales del Grupo 1.
 
-## 1. Prueba de conexión desde Debian
+## 1. Dirección IP de Debian
 
-Se incluye la captura de la prueba de comunicación realizada desde la máquina virtual Debian.
+Captura del comando `ip a` ejecutado en la máquina virtual Debian.
+
+![Dirección IP de Debian](ip%20a%20deebian.png)
+
+## 2. Dirección IP de Kubuntu
+
+Captura del comando `ip a` ejecutado en la máquina virtual Kubuntu.
+
+![Dirección IP de Kubuntu](ip%20a%20kubuntu.png)
+
+## 3. Prueba de conexión desde Debian
+
+Captura de la prueba de comunicación desde Debian hacia Kubuntu.
 
 ![Ping desde Debian](debian%20ping.png)
 
-## 2. Prueba de conexión desde Kubuntu
+## 4. Prueba de conexión desde Kubuntu
 
-Se incluye la captura de la prueba de comunicación realizada desde la máquina virtual Kubuntu.
+Captura de la prueba de comunicación desde Kubuntu hacia Debian.
 
 ![Ping desde Kubuntu](kubuntu%20ping.png)
 
 ## Resultado
 
-Se documentan las pruebas de comunicación entre las dos máquinas virtuales.
+Se documentan las direcciones IP y las pruebas de comunicación de las dos máquinas virtuales.
 
 [⬅ Volver a Evidencias](../README.md)
 
