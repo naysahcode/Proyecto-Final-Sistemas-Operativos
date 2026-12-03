@@ -67,6 +67,10 @@ Se creó en VirtualBox la instantánea con el nombre:
 
 `instalacion-limpia`
 
-## 8. Conclusión
+## 8. Evidencias
+
+Las capturas del proceso de instalación, comandos, programas y código del Sprint 1 están disponibles en la [galería de evidencias de Kubuntu]({{ '/sprint-1/evidencias/kubuntu/' | relative_url }}).
+
+## 9. Conclusión
 
 La máquina virtual Kubuntu quedó instalada y configurada. Se verificaron sus particiones, los programas instalados y la conexión a Internet. También se comprobó la comunicación con Debian mediante la red Host-only y el acceso remoto por SSH.
