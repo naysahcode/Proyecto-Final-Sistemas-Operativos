@@ -2,41 +2,59 @@
 title: Red y SSH
 permalink: /sprint-1/red-ssh/
 ---
+
 # Configuración de red y conexión SSH
 
-## Configuración de adaptadores
+## 1. Configuración de adaptadores
 
 Las dos máquinas virtuales se configuraron con dos adaptadores de red:
 
-- Adaptador 1: NAT, para acceder a Internet.
-- Adaptador 2: Host-only, para permitir la comunicación entre las máquinas virtuales.
+- **Adaptador 1 (NAT):** permite el acceso a Internet.
+- **Adaptador 2 (Host-only):** permite la comunicación directa entre las máquinas virtuales.
 
-## Direcciones IP
+Esta configuración permite que ambas máquinas tengan conexión a Internet y puedan comunicarse entre sí mediante una red privada.
+
+## 2. Direcciones IP
+
+Se verificaron las direcciones IP de las interfaces de red mediante el comando `ip a`.
 
 | Máquina virtual | Dirección IP |
 |---|---|
 | Kubuntu (`g01-grafica`) | `192.168.56.101` |
 | Debian (`g01-consola`) | `192.168.56.102` |
 
-## Pruebas de conectividad
+## 3. Pruebas de conectividad
 
-Se realizaron pruebas de comunicación mediante el comando `ping`:
+Se realizaron pruebas de comunicación utilizando el comando `ping -c 4`.
 
-- Desde Kubuntu hacia Debian: 4 paquetes enviados y 4 recibidos.
-- Desde Debian hacia Kubuntu: 4 paquetes enviados y 4 recibidos.
+- **Desde Kubuntu hacia Debian:**
 
-Los resultados confirmaron la comunicación entre ambas máquinas.
+  `ping -c 4 192.168.56.102`
 
-## Conexión SSH
+- **Desde Debian hacia Kubuntu:**
 
-Se instaló y habilitó OpenSSH Server en Debian.
+  `ping -c 4 192.168.56.101`
 
-Desde Kubuntu se realizó la conexión con:
+En ambas pruebas se enviaron cuatro paquetes y se recibieron correctamente, sin pérdida de paquetes. Esto confirmó la comunicación entre las dos máquinas virtuales.
+
+## 4. Conexión SSH
+
+Se instaló y habilitó el servicio OpenSSH Server en Debian.
+
+Desde la máquina virtual Kubuntu se realizó la conexión remota mediante el comando:
 
 `ssh sahara@192.168.56.102`
 
-La conexión fue exitosa y se verificó el nombre del equipo remoto mediante el comando `hostname`, que mostró `g01-consola`.
+La conexión fue exitosa. Para comprobar que se había ingresado a la máquina correcta, se ejecutó el comando:
 
-## Conclusión
+`hostname`
 
-La configuración de red permitió que las dos máquinas virtuales tuvieran acceso a Internet y se comunicaran entre sí. También se comprobó el acceso remoto mediante SSH.
+El resultado mostró `g01-consola`, confirmando que la sesión SSH estaba conectada a Debian.
+
+## 5. Evidencias
+
+Las capturas de pantalla de las direcciones IP, las pruebas de conectividad y la conexión SSH se encuentran organizadas en la carpeta de evidencias del Sprint 1.
+
+## 6. Conclusión
+
+La configuración de los adaptadores NAT y Host-only permitió que las dos máquinas virtuales tuvieran acceso a Internet y se comunicaran entre sí. Las pruebas de `ping` confirmaron la conectividad en ambos sentidos y la conexión SSH permitió acceder remotamente desde Kubuntu hacia Debian.
