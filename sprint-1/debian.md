@@ -78,6 +78,10 @@ Se creó en VirtualBox la instantánea con el nombre:
 
 Esta instantánea permite conservar el estado de la máquina virtual después de su instalación y configuración inicial.
 
-## 8. Conclusión
+## 8. Evidencias
+
+Las capturas del proceso de instalación, las cinco herramientas, el código del Sprint 1 y la conexión SSH están disponibles en la [galería de evidencias de Debian]({{ '/sprint-1/evidencias/debian/' | relative_url }}).
+
+## 9. Conclusión
 
 La máquina virtual Debian quedó instalada y configurada en modo consola. Se realizó el particionamiento manual, se instalaron las herramientas requeridas y se verificaron los recursos del sistema. Además, se configuró la red Host-only, se comprobó la comunicación con Kubuntu y se realizó una conexión remota mediante SSH.
