@@ -53,7 +53,7 @@ El resultado mostró `g01-consola`, confirmando que la sesión SSH estaba conect
 
 ## 5. Evidencias
 
-Las capturas de pantalla de las direcciones IP, las pruebas de conectividad y la conexión SSH se encuentran organizadas en la carpeta de evidencias del Sprint 1.
+Las capturas de las direcciones IP y las pruebas de conectividad están disponibles en la [galería de evidencias de red]({{ '/sprint-1/evidencias/red/' | relative_url }}). La captura de la sesión SSH también está en la [galería de evidencias de Debian]({{ '/sprint-1/evidencias/debian/' | relative_url }}).
 
 ## 6. Conclusión
 
