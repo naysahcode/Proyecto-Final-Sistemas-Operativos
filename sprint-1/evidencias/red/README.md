@@ -1,4 +1,3 @@
-
 ---
 title: Evidencias de conexión de red
 permalink: /sprint-1/evidencias/red/
@@ -25,22 +24,20 @@ Captura del comando `ip a` ejecutado en la máquina virtual Kubuntu.
 
 ## 3. Prueba de conexión desde Debian hacia Kubuntu
 
-Se realizó una prueba de comunicación desde Debian (`g01-consola`) hacia Kubuntu (`g01-grafica`) mediante el comando `ping`. La captura muestra la fecha y hora de la prueba.
+Se realizó una prueba de comunicación desde Debian (`g01-consola`) hacia Kubuntu (`g01-grafica`) mediante el comando `ping`. La evidencia debe mostrar el comando `date` y el resultado de la prueba.
 
 ![Ping desde Debian hacia Kubuntu](debian%20ping.png)
 
 ## 4. Prueba de conexión desde Kubuntu hacia Debian
 
-Se realizó una prueba de comunicación desde Kubuntu (`g01-grafica`) hacia Debian (`g01-consola`) mediante el comando `ping`. La captura muestra la fecha y hora de la prueba.
+Se realizó una prueba de comunicación desde Kubuntu (`g01-grafica`) hacia Debian (`g01-consola`) mediante el comando `ping`. La evidencia debe mostrar el comando `date` y el resultado de la prueba.
 
 ![Ping desde Kubuntu hacia Debian](kubuntu%20ping.png)
 
 ## 5. Resultado
 
-Las evidencias permiten comprobar las direcciones IP y la comunicación en ambos sentidos entre las máquinas virtuales mediante las pruebas de `ping`.
+Las evidencias documentan las direcciones IP y las pruebas de comunicación en ambos sentidos entre las máquinas virtuales.
 
-[⬅ Volver a evidencias](../README.md)
-
-[⬅ Volver al Sprint 1](../../)
+[⬅ Volver a todas las evidencias](../README.md)
 
 [⬅ Volver al Sprint 1](../../README.md)
