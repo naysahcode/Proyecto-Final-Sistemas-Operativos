@@ -1,13 +1,19 @@
+---
+title: Evidencias de Debian
+permalink: /sprint-1/evidencias/debian/
+---
+
 # Evidencias de Debian – Máquina virtual de consola
 
-En esta sección se presenta el proceso de creación, instalación y configuración de Debian para la máquina virtual de consola del Grupo 1 de la Universidad del Valle, Sede Yumbo.
+En esta sección se presentan las evidencias del proceso de creación, instalación y configuración de Debian para la máquina virtual de consola del Grupo 1 de la Universidad del Valle, Sede Yumbo.
 
-**Nombre de la máquina virtual:** `g01-consola`  
-**Sistema operativo:** Debian
+- **Máquina virtual:** `g01-consola`
+- **Sistema operativo:** Debian
+- **Tipo de máquina:** Consola
 
 ## 1. Proceso de creación e instalación
 
-A continuación, se muestran las capturas en el orden en que se realizó el proceso de creación de la máquina virtual y la instalación de Debian.
+A continuación, se muestran las capturas del proceso de creación de la máquina virtual y la instalación de Debian.
 
 ![Debian paso 1](debian%201.png)
 
@@ -39,22 +45,46 @@ A continuación, se muestran las capturas en el orden en que se realizó el proc
 
 ![Debian paso 15](debian%2015.png)
 
-## 2. Código del Sprint 1
+## 2. Verificación de herramientas
 
-Se incluye la evidencia de consulta del archivo correspondiente al código del Sprint 1 desde la máquina virtual Debian.
+Se muestran las evidencias de las herramientas instaladas y su funcionamiento mediante el parámetro `--version`.
 
-![Código Debian](codigo%20debian.png)
+### Make
 
-## 3. Evidencia de conexión SSH
+![Verificación de make](make%20version.png)
 
-Se presenta la captura relacionada con la conexión SSH entre las máquinas virtuales.
+### Rsync
 
-![Conexión SSH](debian%20ssh.png)
+![Verificación de rsync](rsync%20version.png)
 
-## 4. Resultado
+### Curl
 
-Estas capturas documentan el proceso de creación e instalación de Debian y las evidencias adicionales relacionadas con el código del Sprint 1 y la conexión SSH.
+![Verificación de curl](curl%20version.png)
 
-[⬅ Volver a las evidencias](../README.md)
+### Git
 
-[⬅ Volver al Sprint 1](../../README.md)
+![Verificación de git](git%20version.png)
+
+### Wget
+
+![Verificación de wget](wget%20version.png)
+
+## 3. Código del Sprint 1
+
+Se presenta la evidencia de consulta del archivo `codigo_sprint1.txt` desde la máquina virtual Debian mediante el comando `cat`.
+
+![Código del Sprint 1 en Debian](codigo%20debian.png)
+
+## 4. Conexión SSH
+
+Se muestra la conexión SSH desde la máquina virtual gráfica Kubuntu hacia la máquina virtual Debian.
+
+![Conexión SSH desde Kubuntu a Debian](debian%20ssh.png)
+
+## 5. Resultado
+
+Estas evidencias documentan la creación e instalación de Debian, la verificación de las herramientas solicitadas, la consulta del código del Sprint 1 y la conexión SSH.
+
+[⬅ Volver a las evidencias](../)
+
+[⬅ Volver al Sprint 1](../../)
