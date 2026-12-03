@@ -16,7 +16,7 @@ Se conserva la instantánea con el nombre `instalacion-limpia`, correspondiente 
 
 Se conserva la instantánea con el nombre `instalacion-limpia`, correspondiente a la máquina virtual de consola.
 
-![Instantánea de Debian](debian%20intantanea.png)
+![Instantánea de Debian](debian%20instantanea.png)
 
 ## Resultado
 
