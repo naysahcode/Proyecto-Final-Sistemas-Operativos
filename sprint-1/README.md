@@ -1,5 +1,3 @@
-
-
 ---
 title: Sprint 1
 ---
@@ -8,19 +6,20 @@ title: Sprint 1
 
 **Grupo 1 | Universidad del Valle · Sede Yumbo**
 
-Durante el Sprint 1 (Montaje) se realizó la instalación y configuración inicial en VirtualBox de las dos máquinas virtuales asignadas al grupo: Kubuntu como entorno gráfico (g01-grafica) y Debian en modo consola (g01-consola), dejando ambas listas como base para los siguientes sprints. Asimismo, se configuró la red para permitir la comunicación entre ambas máquinas virtuales y se comprobó el acceso por SSH desde la máquina gráfica hacia la máquina de consola, tomando las instantáneas correspondientes (instalacion-limpia) y registrando los comandos, capturas y evidencias en el sitio web vinculado al repositorio de GitHub.   
+Durante el Sprint 1 (Montaje) se realizó la instalación y configuración inicial en VirtualBox de las dos máquinas virtuales asignadas al grupo: Kubuntu como entorno gráfico (`g01-grafica`) y Debian en modo consola (`g01-consola`). También se configuró la red para permitir la comunicación entre ambas máquinas y se comprobó el acceso por SSH desde Kubuntu hacia Debian. Finalmente, se crearon las instantáneas correspondientes (`instalacion-limpia`) y se organizaron los comandos, capturas y evidencias en este sitio web.
 
 ## Documentación
 
-- [Configuración de Kubuntu]({{ '/sprint-1/kubuntu/' | relative_url }})
-- [Configuración de Debian]({{ '/sprint-1/debian/' | relative_url }})
-- [Configuración de red y SSH]({{ '/sprint-1/red-ssh/' | relative_url }})
+- [Configuración de Kubuntu](kubuntu.md)
+- [Configuración de Debian](debian.md)
+- [Configuración de red y SSH](red-ssh.md)
 
 ## Evidencias
 
-- [Kubuntu]({{ '/sprint-1/evidencias/kubuntu/' | relative_url }})
-- [Debian]({{ '/sprint-1/evidencias/debian/' | relative_url }})
-- [Red y SSH]({{ '/sprint-1/evidencias/red/' | relative_url }})
-- [Instantáneas]({{ '/sprint-1/evidencias/instantaneas/' | relative_url }})
+- [Evidencias de Kubuntu](evidencias/kubuntu/)
+- [Evidencias de Debian](evidencias/debian/)
+- [Evidencias de red](evidencias/red/)
+- [Instantáneas de las máquinas virtuales](evidencias/instantaneas/)
 
 [Volver al inicio](../)
+
