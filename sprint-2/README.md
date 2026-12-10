@@ -12,7 +12,7 @@ Se crearon usuarios individuales para los integrantes del proyecto y un grupo ll
 
 También se creó el directorio `/srv/proyecto`, asignando los permisos correspondientes para que los integrantes del grupo puedan acceder y modificar su contenido, mientras que los demás usuarios no tengan acceso.
 
-**Evidencia:** [Ver evidencia 1 – Usuarios y grupos](evidencias/01-usuarios.png)
+**Evidencia:** [Ver evidencia 1 – Usuarios y grupos](sprint-2/evidencias/01-usuarios.png)
 
 ---
 
