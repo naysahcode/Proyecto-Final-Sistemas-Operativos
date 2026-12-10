@@ -9,3 +9,6 @@ También se realizaron pruebas utilizando el puerto 8080. Inicialmente se verifi
 ## Evidencias
 
 En esta carpeta se encuentran las capturas del estado del firewall y las pruebas de conexión realizadas antes y después de habilitar el puerto 8080.
+
+
+[⬅ Volver a evidencias del Sprint 2](../README.md)
