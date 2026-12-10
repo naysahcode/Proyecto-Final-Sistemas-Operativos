@@ -9,3 +9,6 @@ Además, se configuraron códigos de salida para diferenciar una ejecución exit
 ## Evidencias
 
 En esta carpeta se encuentran las capturas del código desarrollado y las pruebas realizadas, incluyendo un caso de ejecución correcta y otro en el que se presenta un error.
+
+
+[⬅ Volver a evidencias del Sprint 2](../README.md)
