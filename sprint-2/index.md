@@ -73,15 +73,6 @@ Se realizó la instalación y configuración de Docker Engine, verificando el es
 
 **[Ver evidencias de Docker](evidencias/08-docker/)**
 
----
-
-## Video de presentación
-
-En este apartado se incluirá el video donde los integrantes explican las actividades realizadas y muestran el funcionamiento de las configuraciones implementadas durante el Sprint 2.
-
-**Enlace al video:** Pendiente.
-
-
 
 ---
 
