@@ -1,6 +1,6 @@
-##  Sprint 2.
+##  Sprint 2
 
-# Administración del sistema y configuración de servicios
+# Sprint 2. Administración del sistema y configuración de servicios
 
 ## Introducción
 
