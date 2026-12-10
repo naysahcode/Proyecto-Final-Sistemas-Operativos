@@ -10,5 +10,12 @@ También se realizaron pruebas utilizando el puerto 8080. Inicialmente se verifi
 
 En esta carpeta se encuentran las capturas del estado del firewall y las pruebas de conexión realizadas antes y después de habilitar el puerto 8080.
 
+---
 
-[⬅ Volver a evidencias del Sprint 2](../README.md)
+## Navegación
+
+[⬅ Volver al índice de evidencias](../README.md)
+
+[⬅ Anterior: Permisos y privilegios sudo](../02%20permisos%20y%20privilegios%20sudo/README.md)
+
+[➡ Siguiente: Conexión SSH y actualización del sistema](../04%20configuraci%C3%B3n%20de%20conexi%C3%B3n%20SSH%20y%20actualizaci%C3%B3n%20del%20sistema/README.md)
