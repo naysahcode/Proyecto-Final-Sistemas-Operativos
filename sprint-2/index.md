@@ -1,6 +1,4 @@
 
-# Sprint 2. Administración del sistema y configuración de servicios
-
 ## Introducción
 
 En este segundo sprint se desarrollaron diferentes actividades enfocadas en la administración de sistemas operativos Linux, mediante el uso de comandos, configuración de servicios y ejecución de scripts desde la terminal.
