@@ -8,4 +8,10 @@ Además, se creó la carpeta `/srv/proyecto` y se configuraron sus permisos para
 
 En esta carpeta se encuentran las capturas que muestran la información de los usuarios, la creación del grupo, los permisos de la carpeta y las pruebas de acceso permitido y denegado.
 
-[⬅ Volver a evidencias del Sprint 2](../README.md)                [➡ Siguiente: Permisos y privilegios sudo](../02%20permisos%20y%20privilegios%20sudo/README.md)
+---
+
+## Navegación
+
+[⬅ Volver al índice de evidencias](../README.md)
+
+[➡ Siguiente: Permisos y privilegios sudo](../02%20permisos%20y%20privilegios%20sudo/README.md)
