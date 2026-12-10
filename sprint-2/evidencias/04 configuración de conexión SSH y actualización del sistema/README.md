@@ -9,3 +9,6 @@ Adicionalmente, se realizó la actualización de los paquetes del sistema para m
 ## Evidencias
 
 En esta carpeta se encuentran las capturas de la generación y configuración de las llaves SSH, el ingreso remoto sin contraseña y la actualización del sistema.
+
+
+[⬅ Volver a evidencias del Sprint 2](../README.md)
