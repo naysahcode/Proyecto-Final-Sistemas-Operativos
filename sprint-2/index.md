@@ -43,13 +43,6 @@ Se trabajó con la administración y supervisión de procesos del sistema Linux,
 
 Se realizó el proceso de instalación y configuración de Docker Engine, como herramienta para la gestión de contenedores.
 
----
-
-## Evidencias del desarrollo
-
-Las capturas de pantalla, registros y documentación de las actividades realizadas se encuentran organizadas en carpetas individuales.
-
-[📂 Consultar todas las evidencias del Sprint 2](evidencias/README.md)
 
 ---
 
