@@ -9,3 +9,5 @@ También se realizaron pruebas con los comandos `chmod` y `chown`, que permiten 
 ## Evidencias
 
 En esta carpeta se encuentran las capturas de las pruebas realizadas con sudo, la validación de los permisos de los usuarios y los cambios aplicados mediante chmod y chown.
+
+[⬅ Volver a evidencias del Sprint 2](../README.md)
