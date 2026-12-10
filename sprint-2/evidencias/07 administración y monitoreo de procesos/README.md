@@ -11,3 +11,6 @@ Finalmente, se identificaron los diferentes estados de los procesos: ejecución 
 ## Evidencias
 
 En esta carpeta se encuentran las capturas de los comandos utilizados para consultar, monitorear y administrar los procesos, así como las pruebas de identificación de sus diferentes estados.
+
+
+[⬅ Volver a evidencias del Sprint 2](../README.md)
