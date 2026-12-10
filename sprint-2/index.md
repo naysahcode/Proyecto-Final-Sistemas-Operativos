@@ -29,7 +29,7 @@ A continuación, se presentan los ocho puntos desarrollados durante este sprint.
 
 Se realizó la creación de usuarios correspondientes a los integrantes del grupo, la configuración del grupo `proyecto` y la asignación de permisos sobre la carpeta `/srv/proyecto`.
 
-**[Ver evidencias de usuarios y grupos](evidencias/01-usuarios-y-grupos/)**
+**[Ver evidencias de usuarios y grupos](./01%20usuarios%20y%20grupos/)**
 
 ### 2. Administración de permisos y privilegios sudo
 
