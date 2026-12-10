@@ -19,59 +19,40 @@ También se configuró el acceso remoto mediante SSH utilizando llaves públicas
 
 Finalmente, se llevaron a cabo actividades de monitoreo y administración de procesos, junto con la instalación y configuración de Docker Engine para comprobar su funcionamiento.
 
----
-
-## Evidencias del Sprint 2
-
-A continuación, se presentan los ocho puntos desarrollados durante este sprint. En cada apartado se puede consultar la explicación del procedimiento y las capturas de pantalla correspondientes.
+## Desarrollo de los puntos
 
 ### 1. Gestión de usuarios y grupos
 
-Se realizó la creación de usuarios correspondientes a los integrantes del grupo, la configuración del grupo `proyecto` y la asignación de permisos sobre la carpeta `/srv/proyecto`.
-
-[Ver evidencias de usuarios y grupos](evidencias/01%20usuarios%20y%20grupos/)
+En este punto se realiza la creación y administración de usuarios y grupos en el sistema operativo Linux. También se configura el grupo `proyecto` y se asignan los permisos correspondientes sobre el directorio `/srv/proyecto`, permitiendo que sus integrantes puedan acceder y trabajar en él de acuerdo con los permisos establecidos.
 
 ### 2. Administración de permisos y privilegios sudo
 
-Se configuraron los privilegios de administración de los usuarios y se realizaron pruebas con los comandos `sudo`, `chmod` y `chown` para comprobar los permisos y propietarios de archivos y directorios.
-
-[Ver evidencias de permisos y sudo](evidencias/02%20permisos%20y%20privilegios%20sudo/)
+Se trabaja con la asignación y administración de permisos y privilegios de los usuarios. Para ello, se utilizan comandos como `sudo`, `chmod` y `chown`, con el propósito de controlar las acciones que pueden realizar los usuarios y establecer quién puede acceder, modificar o administrar archivos y directorios.
 
 ### 3. Configuración del firewall
 
-Se activó y configuró el firewall para permitir las conexiones SSH y controlar las conexiones entrantes. También se realizaron pruebas de comunicación utilizando el puerto 8080.
-
-[Ver evidencias del firewall](evidencias/03%20configuración%20del%20firewall/)
+En este punto se configura el firewall de Linux para controlar las conexiones entrantes al sistema. Se establece la autorización del servicio SSH y se aplican reglas para restringir el acceso a otros puertos. Además, se realizan pruebas de comunicación con el puerto 8080 para comprobar el funcionamiento de las reglas configuradas.
 
 ### 4. Configuración de conexión SSH y actualización del sistema
 
-Se generó un par de llaves SSH desde la máquina virtual gráfica y se configuró el acceso remoto a la máquina de consola sin necesidad de ingresar una contraseña. También se realizó la actualización del sistema.
-
-[Ver evidencias de conexión SSH](evidencias/04%20configuración%20de%20conexión%20...)
+Se configura una conexión remota entre la máquina virtual gráfica y la máquina virtual de consola mediante el servicio SSH. Para ello, se generan y configuran llaves de autenticación que permiten acceder sin tener que introducir una contraseña en cada conexión. También se realiza la actualización del sistema operativo.
 
 ### 5. Creación de script Bash con acceso gráfico
 
-Se desarrolló un script en Bash para automatizar una tarea relacionada con el manejo de archivos. Se utilizaron funciones, condiciones y ciclos. Además, se creó un lanzador `.desktop` para ejecutar el script desde el entorno gráfico.
-
-[Ver evidencias del script gráfico](evidencias/05%20creación%20de%20script%20Bash%20...)
+Se desarrolla un script utilizando el lenguaje Bash, incorporando funciones, condiciones y ciclos para automatizar una tarea relacionada con el manejo de archivos. Adicionalmente, se crea un lanzador con extensión `.desktop` que permite ejecutar el script desde el entorno gráfico de Linux.
 
 ### 6. Creación de script Bash para la consola
 
-Se desarrolló un script en Bash para ejecutarse desde la terminal, utilizando argumentos, validaciones y mensajes para identificar si la ejecución se realizó correctamente o presentó algún error.
-
-[Ver evidencias del script de consola](evidencias/06%20creación%20de%20script%20Bash%20...)
+Se desarrolla un segundo script en Bash para ejecutarse desde la terminal. Este debe recibir un argumento, realizar las validaciones necesarias y mostrar mensajes que permitan identificar si la operación se ejecutó correctamente o si se presentó algún error.
 
 ### 7. Administración y monitoreo de procesos
 
-Se utilizaron diferentes comandos de Linux para consultar, supervisar y administrar los procesos del sistema. También se identificaron sus diferentes estados y se realizaron pruebas de modificación de prioridades.
-
-[Ver evidencias de procesos](evidencias/07%20administración%20y%20monitoreo.../)
+Se utilizan diferentes herramientas y comandos de Linux para consultar, supervisar y administrar los procesos que se encuentran en ejecución. Se identifican sus estados, se realizan pruebas para modificar sus prioridades y se utilizan comandos como `ps`, `top`, `pstree`, `pgrep`, `kill` y `renice`.
 
 ### 8. Instalación y configuración de Docker Engine
 
-Se realizó la instalación y configuración de Docker Engine, verificando el estado del servicio, los permisos del usuario y el funcionamiento mediante la ejecución del contenedor de prueba `hello-world`.
+En este último punto se realiza la instalación y configuración de Docker Engine en el sistema operativo Linux. Se verifica el funcionamiento del servicio, se configura el acceso del usuario y se ejecuta el contenedor de prueba `hello-world` para comprobar que Docker se encuentra instalado y funcionando correctamente.
 
-[Ver evidencias de Docker](evidencias/08%20docker/)
 
 ---
 
