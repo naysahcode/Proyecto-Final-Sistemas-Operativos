@@ -22,4 +22,8 @@ Durante el Sprint 1 (Montaje) se realizó la instalación y configuración inici
 - [Evidencias de red](evidencias/red/)
 - [Instantáneas de las máquinas virtuales](evidencias/instantaneas/)
 
-[Volver al inicio](../)
+---
+
+## Navegación
+
+[⬅ Volver al inicio del proyecto](../index.html)
