@@ -20,4 +20,4 @@ Las capturas de pantalla correspondientes a las actividades realizadas se encuen
 
 **[Consultar evidencias del Sprint 2](evidencias/README.md)**
 
---
+
