@@ -11,4 +11,12 @@ Adicionalmente, se realizó la actualización de los paquetes del sistema para m
 En esta carpeta se encuentran las capturas de la generación y configuración de las llaves SSH, el ingreso remoto sin contraseña y la actualización del sistema.
 
 
-[⬅ Volver a evidencias del Sprint 2](../README.md)
+---
+
+## Navegación
+
+[⬅ Volver al índice de evidencias](../README.md)
+
+[⬅ Anterior: Configuración del firewall](../03%20configuraci%C3%B3n%20del%20firewall/README.md)
+
+[➡ Siguiente: Script Bash con acceso gráfico](../05%20creaci%C3%B3n%20de%20script%20Bash%20con%20acceso%20gr%C3%A1fico/README.md)
