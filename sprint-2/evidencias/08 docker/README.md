@@ -9,3 +9,11 @@ Finalmente, se ejecutó el contenedor de prueba `hello-world` para comprobar que
 ## Evidencias
 
 En esta carpeta se encuentran las capturas del proceso de instalación, la configuración del servicio, los permisos del usuario, la ejecución del contenedor hello-world y la ubicación de almacenamiento de Docker.
+
+---
+
+## Navegación
+
+[⬅ Volver al índice de evidencias](../README.md)
+
+[⬅ Anterior: Administración y monitoreo de procesos](../07%20administraci%C3%B3n%20y%20monitoreo%20de%20procesos/README.md)
