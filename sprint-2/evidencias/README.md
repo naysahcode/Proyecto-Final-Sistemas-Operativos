@@ -6,7 +6,7 @@ Las evidencias están clasificadas en carpetas para facilitar su consulta y perm
 
 ## 1. Gestión de usuarios y grupos
 
-**[Ver evidencias de usuarios y grupos](01-usuarios-y-grupos/)**
+**[Ver evidencias de usuarios y grupos](./01%20usuarios%20y%20grupos/)**
 
 ## 2. Administración de permisos y privilegios sudo
  
