@@ -10,28 +10,28 @@ Las evidencias están clasificadas en carpetas para facilitar su consulta y perm
 
 ## 2. Administración de permisos y privilegios sudo
  
-**[Ver evidencias de permisos y sudo](02-permisos-y-privilegios-sudo/)** 
+**[Ver evidencias de permisos y sudo](./02%20permisos%20y%20privilegios%20sudo/)**
 
 ## 3. Configuración del firewall
 
-**[Ver evidencias del firewall](03-firewall/)**
+**[Ver evidencias del firewall](./03%20firewall/)**
 
 ## 4. Configuración de conexión SSH y actualización del sistema
 
-**[Ver evidencias de conexión SSH](04-conexion-ssh/)**
+**[Ver evidencias de conexión SSH](./04%20conexion%20ssh/)**
 
 ## 5. Creación de script Bash con acceso gráfico
 
-**[Ver evidencias del script gráfico](05-script-grafico/)**
+**[Ver evidencias del script gráfico](./05%20script%20grafico/)**
 
 ## 6. Creación de script Bash para la consola
 
-**[Ver evidencias del script de consola](06-script-consola/)**
+**[Ver evidencias del script de consola](./06%20script%20consola/)**
 
 ## 7. Administración y monitoreo de procesos
 
-**[Ver evidencias de procesos](07-procesos/)**
+**[Ver evidencias de procesos](./07%20procesos/)**
 
 ## 8. Instalación y configuración de Docker Engine
 
-**[Ver evidencias de Docker](08-docker/)**
+**[Ver evidencias de Docker](./08%20docker/)**
