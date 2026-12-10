@@ -13,8 +13,6 @@ En esta carpeta se encuentran las capturas del código desarrollado y las prueba
 
 ---
 
----
-
 ## Navegación
 
 [⬅ Volver al índice de evidencias](../README.md)
