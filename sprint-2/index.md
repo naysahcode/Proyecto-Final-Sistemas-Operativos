@@ -57,4 +57,3 @@ Las capturas de pantalla, registros y documentación de las actividades realizad
 
 [⬅ Volver al inicio del proyecto](../index.html)
 
-[➡ Consultar las evidencias del Sprint 2](evidencias/README.md)
