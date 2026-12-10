@@ -10,7 +10,12 @@ También se realizaron pruebas con los comandos `chmod` y `chown`, que permiten 
 
 En esta carpeta se encuentran las capturas de las pruebas realizadas con sudo, la validación de los permisos de los usuarios y los cambios aplicados mediante chmod y chown.
 
-[⬅ Volver a evidencias del Sprint 2](../README.md) 
+---
+
+## Navegación
+
+[⬅ Volver al índice de evidencias](../README.md)
+
 [⬅ Anterior: Usuarios y grupos](../01%20usuarios%20y%20grupos/README.md)
 
 [➡ Siguiente: Configuración del firewall](../03%20configuraci%C3%B3n%20del%20firewall/README.md)
