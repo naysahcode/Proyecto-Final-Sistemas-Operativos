@@ -29,50 +29,49 @@ A continuación, se presentan los ocho puntos desarrollados durante este sprint.
 
 Se realizó la creación de usuarios correspondientes a los integrantes del grupo, la configuración del grupo `proyecto` y la asignación de permisos sobre la carpeta `/srv/proyecto`.
 
-**[Ver evidencias de usuarios y grupos](./01%20usuarios%20y%20grupos/)**
+[Ver evidencias de usuarios y grupos](evidencias/01%20usuarios%20y%20grupos/)
 
 ### 2. Administración de permisos y privilegios sudo
 
 Se configuraron los privilegios de administración de los usuarios y se realizaron pruebas con los comandos `sudo`, `chmod` y `chown` para comprobar los permisos y propietarios de archivos y directorios.
 
-**[Ver evidencias de permisos y sudo](evidencias/02-permisos-y-sudo/)**
+[Ver evidencias de permisos y sudo](evidencias/02%20permisos%20y%20privilegios%20sudo/)
 
 ### 3. Configuración del firewall
 
 Se activó y configuró el firewall para permitir las conexiones SSH y controlar las conexiones entrantes. También se realizaron pruebas de comunicación utilizando el puerto 8080.
 
-**[Ver evidencias del firewall](evidencias/03-firewall/)**
+[Ver evidencias del firewall](evidencias/03%20configuración%20del%20firewall/)
 
 ### 4. Configuración de conexión SSH y actualización del sistema
 
 Se generó un par de llaves SSH desde la máquina virtual gráfica y se configuró el acceso remoto a la máquina de consola sin necesidad de ingresar una contraseña. También se realizó la actualización del sistema.
 
-**[Ver evidencias de conexión SSH](evidencias/04-conexion-ssh/)**
+[Ver evidencias de conexión SSH](evidencias/04%20configuración%20de%20conexión%20...)
 
 ### 5. Creación de script Bash con acceso gráfico
 
 Se desarrolló un script en Bash para automatizar una tarea relacionada con el manejo de archivos. Se utilizaron funciones, condiciones y ciclos. Además, se creó un lanzador `.desktop` para ejecutar el script desde el entorno gráfico.
 
-**[Ver evidencias del script gráfico](evidencias/05-script-grafico/)**
+[Ver evidencias del script gráfico](evidencias/05%20creación%20de%20script%20Bash%20...)
 
 ### 6. Creación de script Bash para la consola
 
 Se desarrolló un script en Bash para ejecutarse desde la terminal, utilizando argumentos, validaciones y mensajes para identificar si la ejecución se realizó correctamente o presentó algún error.
 
-**[Ver evidencias del script de consola](evidencias/06-script-consola/)**
+[Ver evidencias del script de consola](evidencias/06%20creación%20de%20script%20Bash%20...)
 
 ### 7. Administración y monitoreo de procesos
 
 Se utilizaron diferentes comandos de Linux para consultar, supervisar y administrar los procesos del sistema. También se identificaron sus diferentes estados y se realizaron pruebas de modificación de prioridades.
 
-**[Ver evidencias de procesos](evidencias/07-procesos/)**
+[Ver evidencias de procesos](evidencias/07%20administración%20y%20monitoreo.../)
 
 ### 8. Instalación y configuración de Docker Engine
 
 Se realizó la instalación y configuración de Docker Engine, verificando el estado del servicio, los permisos del usuario y el funcionamiento mediante la ejecución del contenedor de prueba `hello-world`.
 
-**[Ver evidencias de Docker](evidencias/08-docker/)**
-
+[Ver evidencias de Docker](evidencias/08%20docker/)
 
 ---
 
