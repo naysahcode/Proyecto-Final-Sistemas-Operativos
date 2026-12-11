@@ -1,21 +1,43 @@
 # 2. Administración de permisos y privilegios sudo
 
-En este punto se trabajó con la administración de permisos y privilegios de los usuarios en el sistema Linux.
+En esta sección se documenta la administración de usuarios, permisos y privilegios en la máquina virtual Debian (`g01-consola`).
 
-Se configuró un usuario con permisos de administración mediante sudo y otro usuario sin estos privilegios, para comprobar las diferencias al ejecutar comandos administrativos.
+Se configuró el acceso mediante `sudo` para comprobar las diferencias entre un usuario con privilegios administrativos y otro sin ellos. También se trabajó con los comandos `chmod` y `chown` para administrar los permisos y la propiedad de directorios y archivos.
 
-También se realizaron pruebas con los comandos `chmod` y `chown`, que permiten modificar los permisos y cambiar el propietario de archivos o directorios. Finalmente, se identificó el grupo utilizado por la distribución para administrar los privilegios del sistema.
+## 1. Directorio del proyecto
 
-## Evidencias
+Se presenta la evidencia del directorio creado para el proyecto y su configuración.
 
-En esta carpeta se encuentran las capturas de las pruebas realizadas con sudo, la validación de los permisos de los usuarios y los cambios aplicados mediante chmod y chown.
+![Directorio del proyecto](02-directorio%20proyecto.png)
 
----
+## 2. Configuración de privilegios sudo
 
-## Navegación
+Se muestra la configuración realizada para asignar privilegios administrativos mediante `sudo`.
 
-[⬅ Volver al índice de evidencias](../README.md)
+![Configuración de sudo](03-configurar%20sudo.png)
 
-[⬅ Anterior: Usuarios y grupos](../01%20usuarios%20y%20grupos/README.md)
+## 3. Verificación de sesión sudo
 
-[➡ Siguiente: Configuración del firewall](../03%20configuraci%C3%B3n%20del%20firewall/README.md)
+Se presenta la evidencia de la sesión del usuario Stephani y la comprobación de los privilegios administrativos.
+
+![Sesión sudo de Stephani](04-sesion-sudo-stephani.png)
+
+## 4. Administración de permisos
+
+Se muestran las pruebas realizadas para verificar y modificar los permisos de archivos y directorios mediante los comandos `chmod` y `chown`.
+
+![Administración de permisos](05-permisos.png)
+
+## Conclusión
+
+Se realizaron pruebas de administración de usuarios, privilegios y permisos en Linux, comprobando el uso de `sudo` y de los comandos `chmod` y `chown` para gestionar el acceso a los recursos del sistema.
+
+## Volver a las evidencias
+
+[⬅️ Volver al índice de evidencias](../README.md)
+
+[⬅️ Anterior: Usuarios y grupos](../01%20usuarios%20y%20grupos/README.md)
+
+[➡️ Siguiente: Configuración del firewall](../03%20configuraci%C3%B3n%20del%20firewall/README.md)
+
+[🏠 Volver al proyecto principal](../../README.md)
