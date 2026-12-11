@@ -1,30 +1,28 @@
-# Evidencias – Sprint 2
+# Evidencias del Sprint 2
 
+En esta sección se encuentran organizadas las evidencias correspondientes a los ocho puntos desarrollados durante el Sprint 2 del Proyecto Final de Sistemas Operativos.
 
-En esta sección se encuentran organizadas las evidencias del Sprint 2, separadas en carpetas para facilitar la consulta de las actividades realizadas por cada integrante del grupo.
+Cada carpeta contiene las capturas, archivos y registros que permiten comprobar el desarrollo de las actividades.
 
-## Evidencias por integrante
+## Evidencias de las actividades
 
-### 1. Sahara Naylleth Velasco Quiguanas
+| N.º | Actividad | Evidencias |
+|---|---|---|
+| 01 | Usuarios y grupos | [📂 Ver evidencias](01%20usuarios%20y%20grupos/) |
+| 02 | Permisos y privilegios sudo | [📂 Ver evidencias](02%20permisos%20y%20privilegios%20sudo/) |
+| 03 | Configuración del firewall | [📂 Ver evidencias](03%20configuraci%C3%B3n%20del%20firewall/) |
+| 04 | Configuración de conexión SSH y actualización del sistema | [📂 Ver evidencias](04%20configuraci%C3%B3n%20de%20conexi%C3%B3n%20SSH%20y%20actualizaci%C3%B3n%20del%20sistema/) |
+| 05 | Creación de script Bash con acceso gráfico | [📂 Ver evidencias](05%20creaci%C3%B3n%20de%20script%20Bash%20con%20acceso%20gr%C3%A1fico/) |
+| 06 | Creación de script Bash para la consola | [📂 Ver evidencias](06%20creaci%C3%B3n%20de%20script%20Bash%20para%20la%20consola/) |
+| 07 | Administración y monitoreo de procesos | [📂 Ver evidencias](07%20administraci%C3%B3n%20y%20monitoreo%20de%20procesos/) |
+| 08 | Docker | [📂 Ver evidencias](08%20docker/) |
 
-Actividades relacionadas con la configuración del firewall, conexión SSH, actualización del sistema y creación de scripts Bash con acceso gráfico.
+## Organización de las evidencias
 
-**[📂 Ver evidencias de Sahara](sahara/)**
-
-### 2. Jaime Andrés González
-
-Actividades relacionadas con la creación de scripts Bash para consola, administración y monitoreo de procesos e instalación y configuración de Docker Engine.
-
-**[📂 Ver evidencias de Jaime](jaime/)**
-
-### 3. Stephani Rodríguez Gómez
-
-Actividades relacionadas con la creación y gestión de usuarios y grupos, administración de permisos y configuración de privilegios sudo.
-
-**[📂 Ver evidencias de Stephani](stephani/)**
+Las carpetas se mantienen organizadas según cada punto del Sprint 2 para facilitar la consulta y revisión del trabajo realizado.
 
 ---
 
-## Organización
+[⬅️ Volver al Sprint 2](../README.md)
 
-Cada carpeta contiene las capturas de pantalla correspondientes a las actividades desarrolladas por cada integrante durante el Sprint 2.
+[🏠 Volver al proyecto principal](../../README.md)
