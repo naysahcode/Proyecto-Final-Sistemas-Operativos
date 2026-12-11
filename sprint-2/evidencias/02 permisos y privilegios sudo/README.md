@@ -34,10 +34,6 @@ Se realizaron pruebas de administración de usuarios, privilegios y permisos en 
 
 ## Volver a las evidencias
 
-[⬅️ Volver al índice de evidencias](../README.md)
-
-[⬅️ Anterior: Usuarios y grupos](../01%20usuarios%20y%20grupos/README.md)
-
-[➡️ Siguiente: Configuración del firewall](../03%20configuraci%C3%B3n%20del%20firewall/README.md)
+[ Volver al índice de evidencias](../README.md)
 
 [🏠 Volver al proyecto principal](../../README.md)
