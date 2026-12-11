@@ -18,6 +18,4 @@ Se realizó la configuración de usuarios y grupos, estableciendo los permisos d
 
 [ Volver al índice de evidencias](../README.md)
 
-[ Siguiente: Permisos y privilegios sudo](../02%20permisos%20y%20privilegios%20sudo/README.md)
-
 [ Volver al proyecto principal](../../README.md)
