@@ -45,6 +45,7 @@ La versión elegida y su verificación están en la [ficha de versión](plan/fic
 - [Sprint 0 · Organización y planificación](sprint-0/README.md)
 - [Sprint 1 · Instalación y configuración de las máquinas virtuales](sprint-1/README.md)
 - [Sprint 2 · Administración de usuarios, seguridad y servicios](sprint-2/README.md)
+- [Ver evidencias del Sprint 2](sprint-2/evidencias/README.md)
 - [Sprint 3 · Docker y despliegue en Kubernetes](sprint-3/README.md)
 
 ## Documentación
