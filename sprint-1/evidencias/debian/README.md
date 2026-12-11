@@ -1,118 +1,111 @@
----
-title: Evidencias de Sahara
-permalink: /sprint-2/evidencias/sahara/
----
+# Evidencias de Debian – Máquina virtual de consola
 
-# Evidencias de Sahara – Sprint 2
+En esta sección se documenta el proceso de descarga, instalación y configuración de Debian para la máquina virtual de consola del Grupo 1 de la Universidad del Valle, Sede Yumbo.
 
-En esta sección se presentan las evidencias de las actividades desarrolladas por Sahara Velasco durante el Sprint 2 del Proyecto Final de Sistemas Operativos.
+**Nombre de la máquina virtual:** `g01-consola`  
+**Sistema operativo:** Debian
 
-**Responsable:** Sahara Velasco  
-**Máquina gráfica:** g01-grafica (Kubuntu)  
-**Máquina de consola:** g01-consola (Debian)
+## 1. Proceso de instalación
 
----
+A continuación, se presentan las capturas de los pasos realizados durante la instalación y configuración inicial de Debian.
 
-## 1. Configuración del firewall en Debian
+### Paso 1. Instalación de Debian
 
-Se realizó la instalación y configuración del firewall UFW en la máquina virtual Debian, estableciendo reglas para permitir las conexiones SSH y el acceso al puerto 8080.
+![Debian paso 1](debian%201.png)
 
-### 1.1 Instalación del firewall
+### Paso 2. Configuración inicial
 
-![Instalación del firewall UFW](firewall-instalacion%201.png)
+![Debian paso 2](debian%202.png)
 
-### 1.2 Configuración de reglas del firewall
+### Paso 3. Instalación del sistema
 
-![Reglas configuradas en UFW](firewall-reglas%202.png)
+![Debian paso 3](debian%203.png)
 
----
+### Paso 4. Configuración del sistema
 
-## 2. Prueba de acceso al puerto 8080
+![Debian paso 4](debian%204.png)
 
-Se realizó una prueba de comunicación desde Kubuntu hacia Debian utilizando el puerto 8080, verificando que el servicio estuviera accesible a través de la red interna.
+### Paso 5. Continuación de la instalación
 
-![Prueba de conexión al puerto 8080](prueba-puerto-8080%203.png)
+![Debian paso 5](debian%205.png)
 
----
+### Paso 6. Configuración de componentes
 
-## 3. Configuración de conexión SSH entre Kubuntu y Debian
+![Debian paso 6](debian%206.png)
 
-Se configuró la autenticación mediante claves SSH para permitir la conexión desde la máquina gráfica Kubuntu hacia la máquina de consola Debian.
+### Paso 7. Instalación de paquetes
 
-![Conexión SSH entre Kubuntu y Debian](conexion-ssh-kubuntu-debian%204.png)
+![Debian paso 7](debian%207.png)
 
----
+### Paso 8. Finalización de la instalación
 
-## 4. Actualización del sistema Debian mediante SSH
+![Debian paso 8](debian%208.png)
 
-Se ejecutaron los comandos de actualización del sistema Debian de forma remota mediante la conexión SSH.
+### Paso 9. Inicio del sistema
 
-### 4.1 Actualización de paquetes en Debian
+![Debian paso 9](debian%209.png)
 
-![Actualización de Debian mediante SSH](actualizacion-debian-ssh%205.png)
+### Paso 10. Acceso al sistema Debian
 
-### 4.2 Verificación del proceso de actualización
+![Debian paso 10](debian%2010.png)
 
-![Verificación de actualización de Debian](actualizacion-debian-ssh%205.1.png)
+### Paso 11. Verificación del sistema
 
----
+![Debian paso 11](debian%2011.png)
 
-## 5. Actualización del sistema Kubuntu
+### Paso 12. Configuración adicional
 
-Se realizó la actualización de los paquetes del sistema operativo Kubuntu y posteriormente se verificó su estado.
+![Debian paso 12](debian%2012.png)
 
-### 5.1 Actualización de paquetes
+### Paso 13. Comprobaciones del sistema
 
-![Actualización de Kubuntu](actualizacion-kubuntu%206.png)
+![Debian paso 13](debian%2013.png)
 
-### 5.2 Verificación de actualizaciones
+### Paso 14. Verificación de configuración
 
-![Verificación de actualizaciones en Kubuntu](verificacion-actualizaciones-kubuntu%207.png)
+![Debian paso 14](debian%2014.png)
 
----
+### Paso 15. Sistema Debian configurado
 
-## 6. Administración y revisión de recursos en Kubuntu
+![Debian paso 15](debian%2015.png)
 
-Se realizaron comprobaciones del espacio disponible en el disco, la memoria RAM y la información del usuario y equipo.
+## 2. Verificación de herramientas y versiones
 
-### 6.1 Verificación del espacio en disco
+Se verificó la instalación y disponibilidad de las herramientas necesarias para trabajar en la máquina virtual de consola.
 
-![Verificación del espacio en disco de Kubuntu](espacio-disco-kubuntu%209.png)
+### 2.1 Verificación de Git
 
-### 6.2 Verificación de memoria RAM
+![Versión de Git](git%20version.png)
 
-![Verificación de memoria RAM de Kubuntu](memoria-ram-kubuntu%2010.png)
+### 2.2 Verificación de Make
 
-### 6.3 Identificación del usuario y equipo
+![Versión de Make](make%20version.png)
 
-![Usuario y nombre del equipo Kubuntu](usuario-equipo-kubuntu%2011.png)
+### 2.3 Verificación de Rsync
 
----
+![Versión de Rsync](rsync%20version.png)
 
-## 7. Creación de un script Bash con acceso gráfico
+### 2.4 Verificación de Wget
 
-Se desarrolló un script Bash en Kubuntu y se verificó su creación y disponibilidad desde el entorno gráfico.
+![Versión de Wget](wget%20version.png)
 
-### 7.1 Opción de acceso desde el menú
+### 2.5 Verificación de Curl
 
-![Opción del menú de Kubuntu](opcion-menu-kubuntu%208.png)
+![Versión de Curl](curl%20version.png)
 
-### 7.2 Script creado en Kubuntu
+## 3. Configuración de conexión SSH
 
-![Script Bash creado en Kubuntu](script-creado-kubuntu%2013.png)
+Se realizó la configuración de SSH para permitir la comunicación remota entre la máquina virtual gráfica Kubuntu y la máquina virtual de consola Debian.
 
----
+![Conexión SSH Debian](debian%20ssh.png)
 
-## 8. Creación y ejecución del lanzador gráfico
+## 4. Código y comandos utilizados
 
-Se creó un lanzador gráfico para facilitar la ejecución del script desde el escritorio de Kubuntu.
+Se presenta la evidencia del código y los comandos utilizados durante la configuración de Debian.
 
-### 8.1 Ejecución del lanzador
-
-![Lanzador gráfico funcionando en Kubuntu](lanzador-funcionando-kubuntu%2012.png)
-
----
+![Código Debian](codigo%20debian.png)
 
 ## Conclusión
 
-Las actividades realizadas permitieron configurar el firewall, comprobar la comunicación mediante el puerto 8080, establecer una conexión SSH entre las máquinas virtuales y actualizar los sistemas operativos. También se realizaron verificaciones de recursos y se trabajó en la creación y ejecución de herramientas Bash desde el entorno gráfico de Kubuntu.
+La instalación y configuración de Debian permitió preparar la máquina virtual de consola para el desarrollo de las actividades del proyecto. También se verificaron las herramientas necesarias y se configuró la conexión SSH para facilitar la comunicación con la máquina gráfica.
+[⬅ Volver a las evidencias](../README.md)
