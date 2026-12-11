@@ -1,25 +1,19 @@
 ---
-title: Sprint 1
+title: Evidencias del Sprint 1
+permalink: /sprint-1/evidencias/
 ---
 
-# Sprint 1 · Instalación y configuración
+# Evidencias del Sprint 1
 
-**Grupo 1 | Universidad del Valle · Sede Yumbo**
+En esta sección se agrupan las capturas y registros de las dos máquinas virtuales y de las pruebas realizadas durante el Sprint 1.
 
-Durante el Sprint 1 (Montaje) se realizó la instalación y configuración inicial en VirtualBox de las dos máquinas virtuales asignadas al grupo: Kubuntu como entorno gráfico (`g01-grafica`) y Debian en modo consola (`g01-consola`). También se configuró la red para permitir la comunicación entre ambas máquinas y se comprobó el acceso por SSH desde Kubuntu hacia Debian. Finalmente, se crearon las instantáneas correspondientes (`instalacion-limpia`) y se organizaron los comandos, capturas y evidencias en este sitio web.
+## Evidencias disponibles
 
-## Documentación
+- [Evidencias de Kubuntu](kubuntu/)
+- [Evidencias de Debian](debian/)
+- [Evidencias de red y SSH](red/)
+- [Evidencias de instantáneas](instantaneas/)
 
-- [Configuración de Kubuntu](kubuntu.md)
-- [Configuración de Debian](debian.md)
-- [Configuración de red y SSH](red-ssh.md)
+## Navegación
 
-## Evidencias
-
-- [Evidencias de Kubuntu](evidencias/kubuntu/)
-- [Evidencias de Debian](evidencias/debian/)
-- [Evidencias de red](evidencias/red/)
-- [Instantáneas de las máquinas virtuales](evidencias/instantaneas/)
-
-[Volver al inicio](../)
-
+[⬅ Volver al Sprint 1](../index.html)
