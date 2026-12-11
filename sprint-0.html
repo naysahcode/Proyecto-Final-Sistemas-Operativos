@@ -1,0 +1,316 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Sprint 0</title><link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    :root{color-scheme:light;--bg:#eef2f6;--panel:#fff;--ink:#17263a;--azul:#0f4c81;--linea:#c5d3e2;--hero:#0b2a4a;--verde:#7fd6b4}
+    @media (prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#0f1a29;--panel:#17263a;--ink:#e6edf5;--azul:#8cc4f2;--linea:#32465f;--hero:#081c33}}
+    *{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth;scroll-padding-top:70px}
+    body{font:18px/1.6 'Source Sans 3',Arial,sans-serif;background:var(--bg);color:var(--ink)}
+    h1,h2,h3{font-family:'Bricolage Grotesque',Arial,sans-serif;line-height:1.15}
+    a{color:var(--azul);font-weight:600}
+    a:focus-visible{outline:3px solid var(--verde);outline-offset:3px}
+    header{background:var(--hero);color:#fff;padding:56px max(20px,calc(50% - 480px))}
+    h1{font-size:clamp(2rem,6vw,3.5rem);max-width:16ch;margin-bottom:12px}
+    header .github-button{display:inline-block;margin-top:18px;padding:10px 20px;border-radius:6px;background:#fff;color:#0b2a4a;text-decoration:none}
+    .red{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:34px}
+    .vm{border:2px solid var(--verde);border-radius:8px;padding:10px 16px}
+    .vm strong{display:block}
+    .cable{flex:1;min-width:60px;text-align:center;border-bottom:2px dashed var(--verde);color:var(--verde)}
+    nav{position:sticky;top:0;z-index:10;background:var(--panel);border-bottom:1px solid var(--linea);display:flex;flex-wrap:wrap;justify-content:center;gap:4px 22px;padding:12px}
+    nav a{text-decoration:none;font-size:16px}
+    nav a:hover{text-decoration:underline}
+    main{max-width:1000px;margin:auto;padding:0 20px}
+    section{padding:40px 0;border-bottom:1px solid var(--linea);overflow-x:auto}
+    h2{font-size:1.8rem;color:var(--azul);margin-bottom:16px}
+    p{max-width:70ch;margin-bottom:12px}
+    ul{padding-left:22px}
+    table{width:100%;border-collapse:collapse;background:var(--panel)}
+    th,td{border-bottom:1px solid var(--linea);padding:12px;text-align:left}
+    th{border-bottom:3px solid var(--azul)}
+    .sprints{border-left:3px solid var(--azul);margin:24px 0 0 10px}
+    .sprint-card{position:relative;padding:0 0 28px 26px}
+    .sprint-card::before{content:"";position:absolute;left:-10px;top:4px;width:17px;height:17px;border-radius:50%;background:var(--azul)}
+    .sprint-card:last-child::before{background:var(--bg);border:3px solid var(--azul)}
+    .sprint-card p{margin:4px 0}
+    .status{font-style:italic;opacity:.8}
+    .nota{margin-top:16px;padding:14px;background:var(--panel);border-radius:8px}
+    footer{background:var(--hero);color:#fff;text-align:center;padding:28px 15px;margin-top:30px}
+    footer p{margin:auto}
+  </style><style>section img{max-width:100%;height:auto;display:block;margin:12px 0;border:1px solid var(--linea)}pre{overflow-x:auto;background:var(--panel);padding:14px;border-radius:8px;margin:12px 0;font-size:15px}code{overflow-wrap:anywhere}h3,h4{margin:22px 0 8px}td,th{border:1px solid var(--linea)}</style></head><body><header><h1>Sprint 0</h1><a class="github-button" href="index.html">Volver al inicio</a></header><nav><a href="index.html">Inicio</a><a href="sprint-0.html">Sprint 0</a><a href="sprint-1.html">Sprint 1</a><a href="sprint-2.html">Sprint 2</a></nav><main><section><h2>Contenido</h2><ul><li><a href="#sprint-0-README-md">Sprint 0 – Planificación del proyecto</a></li><li><a href="#plan-ficha-version-md">Ficha de verificación de versión · Grupo 1</a></li><li><a href="#plan-plan-de-trabajo-md">Plan de trabajo · Grupo 1</a></li></ul></section><section id="sprint-0-README-md"><h2>Sprint 0 – Planificación del proyecto</h2>
+<h3>Objetivo</h3>
+<p>Organizar el proyecto final de Sistemas Operativos y verificar las distribuciones Linux asignadas al Grupo 1.</p>
+<h3>Actividades realizadas</h3>
+<ul>
+<li>Organización del equipo de trabajo.</li>
+<li>Asignación de responsabilidades.</li>
+<li>Elaboración del plan de trabajo.</li>
+<li>Verificación de las distribuciones Linux.</li>
+<li>Consulta de versiones, requisitos y soporte.</li>
+<li>Preparación del entorno de trabajo.</li>
+</ul>
+<h3>Distribuciones asignadas</h3>
+<ul>
+<li>Máquina virtual gráfica: Kubuntu.</li>
+<li>Máquina virtual de consola: Debian.</li>
+<li>Imagen base para Docker: Ubuntu.</li>
+</ul>
+<h3>Documentos</h3>
+<ul>
+<li><a href="#plan-plan-de-trabajo-md">Plan de trabajo</a></li>
+<li><a href="#plan-ficha-version-md">Ficha de versiones</a></li>
+</ul></section><section id="plan-ficha-version-md"><h2>Ficha de verificación de versión · Grupo 1</h2>
+<h3>¿Qué es esta ficha?</h3>
+<p>Esta ficha sirve para comprobar que las versiones de las distribuciones Linux elegidas cumplen los requisitos técnicos del proyecto. La información se consulta en documentación oficial y cada respuesta incluye el enlace de la fuente para que pueda verificarse.</p>
+<p><strong>Fecha de consulta:</strong> 20/11/2026</p>
+<h3>Distribuciones del Grupo 1</h3>
+<ul>
+<li>Kubuntu (máquina virtual gráfica).</li>
+<li>Debian (máquina virtual de consola).</li>
+<li>Ubuntu (imagen base del Dockerfile).</li>
+</ul>
+<h3>1. Kubuntu (VM gráfica)</h3>
+<table>
+<thead>
+<tr>
+<th><strong>Pregunta</strong></th>
+<th><strong>Respuesta</strong></th>
+<th><strong>Enlace donde lo comprobamos</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Versión elegida y fecha de lanzamiento</td>
+<td>Kubuntu 26.04 LTS, lanzada el 23 de abril de 2026.</td>
+<td><a href="https://kubuntu.org/news/kubuntu-26-04-release-notes/">Notas de lanzamiento</a></td>
+</tr>
+<tr>
+<td>Hasta cuándo recibe actualizaciones de seguridad</td>
+<td>Hasta abril de 2029.</td>
+<td><a href="https://kubuntu.org/es/download/">Kubuntu</a></td>
+</tr>
+<tr>
+<td>Requisitos de hardware y si funciona en VirtualBox</td>
+<td>Se recomienda un procesador de doble núcleo a 2 GHz (64 bits), 6 GB de RAM y 25 GB de espacio en disco. Puede instalarse en una máquina virtual de VirtualBox.</td>
+<td><a href="https://kfocus.org/wf/reinstall.html">Requisitos</a></td>
+</tr>
+<tr>
+<td>¿El instalador permite particionado manual?</td>
+<td>Sí, permite realizar el particionado manual durante la instalación.</td>
+<td><a href="https://kfocus.org/wf/reinstall.html">Guía de instalación</a></td>
+</tr>
+<tr>
+<td>Guía oficial para instalar Docker Engine en esa familia</td>
+<td>Para instalar Docker Engine en Kubuntu 26.04 LTS se utiliza la guía oficial de Docker para Ubuntu, debido a que Kubuntu está basado en Ubuntu y utiliza su sistema de paquetes APT.</td>
+<td><a href="https://docs.docker.com/engine/install/ubuntu/">Docker para Ubuntu</a></td>
+</tr>
+<tr>
+<td>Imagen base del Dockerfile para esa versión</td>
+<td>No aplica. La imagen base elegida para el proyecto será Ubuntu 26.04.</td>
+<td><a href="https://hub.docker.com/_/ubuntu">Ubuntu en Docker Hub</a></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Memoria RAM asignada a la VM:</strong> 4 GB (4096 MB).</p>
+<p><strong>¿Por qué elegimos esa cantidad de RAM?</strong></p>
+<p>Elegimos 4 GB porque nuestro computador cuenta con 16 GB de memoria RAM. Esta cantidad permite que Kubuntu funcione con su entorno gráfico y podamos realizar las actividades del proyecto.</p>
+<h3>2. Debian (VM de consola)</h3>
+<table>
+<thead>
+<tr>
+<th><strong>Pregunta</strong></th>
+<th><strong>Respuesta</strong></th>
+<th><strong>Enlace donde lo comprobamos</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Versión elegida y fecha de lanzamiento</td>
+<td>Debian 13.8 (Trixie), publicada el 21 de noviembre de 2026. Es la octava actualización puntual de Debian 13, cuya versión inicial fue lanzada el 9 de agosto de 2025.</td>
+<td><a href="https://www.debian.org/releases/trixie/index.es.html">Debian 13</a></td>
+</tr>
+<tr>
+<td>Hasta cuándo recibe actualizaciones de seguridad</td>
+<td>Soporte completo hasta el 9 de agosto de 2028 y soporte LTS hasta el 30 de junio de 2030.</td>
+<td><a href="https://www.debian.org/releases/">Versiones de Debian</a></td>
+</tr>
+<tr>
+<td>Requisitos de hardware y si funciona en VirtualBox</td>
+<td>Debian 13 funciona en VirtualBox. Para nuestro proyecto se asignan 2 GB de RAM, 2 procesadores y 25 GB de disco, utilizando instalación en modo consola y sin entorno gráfico.</td>
+<td><a href="https://www.youtube.com/watch?v=J-lH150zjc4">Documentación de Debian</a></td>
+</tr>
+<tr>
+<td>¿El instalador permite particionado manual?</td>
+<td>Sí, el instalador de Debian permite seleccionar y configurar las particiones manualmente, asignando sus respectivos puntos de montaje.</td>
+<td><a href="https://www.debian.org/releases/stable/amd64/">Guía de instalación</a></td>
+</tr>
+<tr>
+<td>Guía oficial para instalar Docker Engine en esa familia</td>
+<td>Docker cuenta con instrucciones oficiales para instalar Docker Engine en Debian 13.</td>
+<td><a href="https://docs.docker.com/engine/install/debian/">Docker para Debian</a></td>
+</tr>
+<tr>
+<td>Imagen base del Dockerfile para esa versión</td>
+<td>La imagen oficial de Debian en Docker Hub incluye las etiquetas <code>debian:13</code> y <code>debian:trixie</code>. Sin embargo, la imagen base seleccionada para el proyecto será Ubuntu 26.04.</td>
+<td><a href="https://hub.docker.com/_/debian">Debian en Docker Hub</a></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Archivo ISO seleccionado para la instalación:</strong> <code>debian-13.8.0-amd64-netinst.iso</code>.</p>
+<p><strong>Memoria RAM asignada a la VM:</strong> 2 GB (2048 MB).</p>
+<p><strong>¿Por qué elegimos esa cantidad de RAM?</strong></p>
+<p>Elegimos 2 GB porque Debian se utilizará principalmente mediante consola, sin entorno gráfico, por lo que necesita menos recursos que una distribución de escritorio. Esta configuración permite realizar las actividades del proyecto y aprovechar mejor la memoria del computador.</p>
+<h3>3. Ubuntu (imagen base del Dockerfile)</h3>
+<table>
+<thead>
+<tr>
+<th><strong>Pregunta</strong></th>
+<th><strong>Respuesta</strong></th>
+<th><strong>Enlace donde lo comprobamos</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Versión elegida y fecha de lanzamiento</td>
+<td>Ubuntu 26.04 LTS (Resolute Raccoon), lanzada el 23 de abril de 2026.</td>
+<td><a href="https://documentation.ubuntu.com/release-notes/26.04/">Notas de lanzamiento</a></td>
+</tr>
+<tr>
+<td>Hasta cuándo recibe actualizaciones de seguridad</td>
+<td>Hasta abril de 2031 mediante el soporte estándar de cinco años y hasta abril de 2036 con Ubuntu Pro (ESM).</td>
+<td><a href="https://ubuntu.com/about/release-cycle">Ciclo de versiones</a></td>
+</tr>
+<tr>
+<td>Requisitos de hardware y si funciona en VirtualBox</td>
+<td>Ubuntu Desktop requiere más recursos que Ubuntu Server. Ubuntu Server puede funcionar con menos recursos. Puede ejecutarse en VirtualBox utilizando la arquitectura de 64 bits.</td>
+<td><a href="https://ubuntu.com/server/docs/reference/installation/system-requirements/">Requisitos de Ubuntu Server</a></td>
+</tr>
+<tr>
+<td>¿El instalador permite particionado manual?</td>
+<td>Sí, mediante la opción de particionado manual, que permite configurar las particiones y sus puntos de montaje.</td>
+<td><a href="https://ubuntu.com/desktop/docs/en/latest/tutorial/install-ubuntu-desktop/">Guía de instalación</a></td>
+</tr>
+<tr>
+<td>Guía oficial para instalar Docker Engine en esa familia</td>
+<td>Docker ofrece la instalación desde su repositorio oficial APT para Ubuntu.</td>
+<td><a href="https://docs.docker.com/engine/install/ubuntu/">Docker para Ubuntu</a></td>
+</tr>
+<tr>
+<td>Imagen base del Dockerfile para esa versión</td>
+<td>Se utilizará la imagen oficial de Ubuntu 26.04 mediante la instrucción <code>FROM ubuntu:26.04</code>.</td>
+<td><a href="https://hub.docker.com/_/ubuntu">Ubuntu en Docker Hub</a></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Etiqueta de la imagen en Docker Hub:</strong> <code>26.04</code>.</p>
+<p><strong>Gestor de paquetes que utilizaremos:</strong> APT (Advanced Package Tool).</p>
+<p><strong>Gestor de paquetes que utilizaremos:</strong> APT (Advanced Package Tool).</p></section><section id="plan-plan-de-trabajo-md"><h2>Plan de trabajo · Grupo 1</h2>
+<h3>Integrantes y responsabilidades</h3>
+<p>| Integrante | Rol | Qué hace |</p>
+<table>
+<thead>
+<tr>
+<th>Nombre</th>
+<th>Responsabilidad</th>
+<th>Actividades</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Stephani</td>
+<td>Coordinación y repositorio</td>
+<td>Organiza el proyecto, administra GitHub y participa en la creación del sitio web.</td>
+</tr>
+<tr>
+<td>Sahara</td>
+<td>Máquinas virtuales y red</td>
+<td>Se encarga de la instalación de Kubuntu, la configuración de red y SSH.</td>
+</tr>
+<tr>
+<td>Jaime</td>
+<td>Sistemas y servicios</td>
+<td>Administración del sistema, servicios y scripts..</td>
+</tr>
+</tbody>
+</table>
+<h3>Distribuciones asignadas</h3>
+<ul>
+<li>Linux gráfico: Kubuntu.</li>
+<li>Linux de consola: Debian.</li>
+<li>Imagen base del Dockerfile: Ubuntu.</li>
+</ul>
+<h3>Distribución del trabajo por etapas</h3>
+<table>
+<thead>
+<tr>
+<th>Sprint</th>
+<th>Actividad</th>
+<th>Fecha de cierre</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Sprint 0</td>
+<td>Crear el repositorio, organizar el equipo, elaborar el plan de trabajo y verificar las versiones de las distribuciones.</td>
+<td>20 de noviembre de 2026</td>
+</tr>
+<tr>
+<td>Sprint 1</td>
+<td>Instalar las máquinas virtuales Kubuntu y Debian, configurar sus recursos, realizar el particionado y establecer la conexión de red.</td>
+<td>27 de noviembre de 2026</td>
+</tr>
+<tr>
+<td>Sprint 2</td>
+<td>Configurar usuarios, permisos, seguridad, firewall, servicios y scripts. Instalar Docker.</td>
+<td>11 de diciembre de 2026</td>
+</tr>
+<tr>
+<td>Sprint 3</td>
+<td>Crear la imagen personalizada, publicarla en Docker Hub, realizar el despliegue en Kubernetes y completar el sitio web.</td>
+<td>18 de diciembre de 2026</td>
+</tr>
+<tr>
+<td>Sustentación</td>
+<td>Presentación final</td>
+<td>19 de diciembre de 2026</td>
+</tr>
+</tbody>
+</table>
+<h3>Fechas de los sprints</h3>
+<table>
+<thead>
+<tr>
+<th>Sprint</th>
+<th>Actividad</th>
+<th>Fecha de cierre</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Sprint 0</td>
+<td>Arranque</td>
+<td>20 de noviembre de 2026</td>
+</tr>
+<tr>
+<td>Sprint 1</td>
+<td>Montaje</td>
+<td>27 de noviembre de 2026</td>
+</tr>
+<tr>
+<td>Sprint 2</td>
+<td>Servicios</td>
+<td>11 de diciembre de 2026</td>
+</tr>
+<tr>
+<td>Sprint 3</td>
+<td>Cierre</td>
+<td>18 de diciembre de 2026</td>
+</tr>
+<tr>
+<td>Sustentación</td>
+<td>Presentación final</td>
+<td>19 de diciembre de 2026</td>
+</tr>
+</tbody>
+</table>
+<h3>Organización y seguimiento</h3>
+<p>El equipo hará seguimiento al avance del proyecto a través del repositorio de GitHub. Cada integrante desarrollará y documentará las tareas que tenga asignadas, registrará sus aportes en el repositorio y participará en las entregas de cada sprint. Así habrá trazabilidad del trabajo y se podrá verificar la contribución de cada miembro.</p></section></main></body></html>
