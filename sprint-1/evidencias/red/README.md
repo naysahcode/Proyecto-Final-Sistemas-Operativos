@@ -24,13 +24,13 @@ Captura del comando `ip a` ejecutado en la máquina virtual Kubuntu.
 
 ## 3. Prueba de conexión desde Debian hacia Kubuntu
 
-Se realizó una prueba de comunicación desde Debian (`g01-consola`) hacia Kubuntu (`g01-grafica`) mediante el comando `ping`. La evidencia debe mostrar el comando `date` y el resultado de la prueba.
+Se realizó una prueba de comunicación desde Debian (`g01-consola`) hacia Kubuntu (`g01-grafica`) mediante el comando `ping`.
 
 ![Ping desde Debian hacia Kubuntu](debian%20ping.png)
 
 ## 4. Prueba de conexión desde Kubuntu hacia Debian
 
-Se realizó una prueba de comunicación desde Kubuntu (`g01-grafica`) hacia Debian (`g01-consola`) mediante el comando `ping`. La evidencia debe mostrar el comando `date` y el resultado de la prueba.
+Se realizó una prueba de comunicación desde Kubuntu (`g01-grafica`) hacia Debian (`g01-consola`) mediante el comando `ping`.
 
 ![Ping desde Kubuntu hacia Debian](kubuntu%20ping.png)
 
@@ -38,6 +38,8 @@ Se realizó una prueba de comunicación desde Kubuntu (`g01-grafica`) hacia Debi
 
 Las evidencias documentan las direcciones IP y las pruebas de comunicación en ambos sentidos entre las máquinas virtuales.
 
-[⬅ Volver a todas las evidencias](../README.md)
+## Navegación
 
-[⬅ Volver al Sprint 1](../../README.md)
+[⬅ Volver al índice de evidencias](../index.html)
+
+[⬅ Volver al Sprint 1](../../index.html)
