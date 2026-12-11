@@ -1,17 +1,23 @@
 # 1. Gestión de usuarios y grupos
 
-En este punto se realizó la creación y configuración de los usuarios correspondientes a los integrantes del grupo. También se creó el grupo llamado `proyecto`, al cual se agregaron los usuarios.
+En esta sección se documenta la creación y configuración de los usuarios correspondientes a los integrantes del grupo, así como la creación del grupo `proyecto`.
 
-Además, se creó la carpeta `/srv/proyecto` y se configuraron sus permisos para que los integrantes pertenecientes al grupo pudieran acceder y trabajar en ella, mientras que los usuarios que no pertenecen al grupo no tuvieran acceso.
+También se creó la carpeta `/srv/proyecto` y se configuraron sus permisos para permitir el acceso a los integrantes del grupo y restringirlo a los usuarios que no pertenecen a él.
 
-## Evidencias
+## 1. Evidencia de creación de usuarios y grupos
 
-En esta carpeta se encuentran las capturas que muestran la información de los usuarios, la creación del grupo, los permisos de la carpeta y las pruebas de acceso permitido y denegado.
+Se presenta la captura correspondiente a la configuración de usuarios y grupos del sistema.
 
----
+![Creación de usuarios y grupos](01-usuarios.png)
 
-## Navegación
+## Conclusión
 
-[⬅ Volver al índice de evidencias](../README.md)
+Se realizó la configuración de usuarios y grupos, estableciendo los permisos de acceso a la carpeta compartida del proyecto.
 
-[➡ Siguiente: Permisos y privilegios sudo](../02%20permisos%20y%20privilegios%20sudo/README.md)
+## Volver a las evidencias
+
+[ Volver al índice de evidencias](../README.md)
+
+[ Siguiente: Permisos y privilegios sudo](../02%20permisos%20y%20privilegios%20sudo/README.md)
+
+[ Volver al proyecto principal](../../README.md)
