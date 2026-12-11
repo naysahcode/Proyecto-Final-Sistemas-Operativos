@@ -1,3 +1,8 @@
+---
+title: Evidencias de las instantáneas
+permalink: /sprint-1/evidencias/instantaneas/
+---
+
 # Evidencias de las instantáneas
 
 En esta sección se presentan las instantáneas creadas en VirtualBox después de finalizar la instalación y configuración inicial de las dos máquinas virtuales del Grupo 1.
@@ -21,3 +26,9 @@ Se conserva la instantánea con el nombre `instalacion-limpia`, correspondiente 
 ## Resultado
 
 Las dos máquinas virtuales cuentan con su respectiva instantánea, lo que permite conservar el estado de instalación inicial del sistema.
+
+## Navegación
+
+[⬅ Volver al índice de evidencias](../index.html)
+
+[⬅ Volver al Sprint 1](../../index.html)
