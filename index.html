@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="es">
 <head>
@@ -6,216 +5,44 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Proyecto Final | Sistemas Operativos</title>
 
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
   <style>
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
-    html {
-      scroll-behavior: smooth;
-    }
-
-    body {
-      font-family: Arial, Helvetica, sans-serif;
-      line-height: 1.6;
-      color: #263445;
-      background: #f4f7fb;
-    }
-
-    header {
-      background: linear-gradient(135deg, #123b70, #2478bd);
-      color: white;
-      text-align: center;
-      padding: 55px 20px;
-    }
-
-    header h1 {
-      font-size: 34px;
-      margin-bottom: 12px;
-    }
-
-    header p {
-      margin: 5px 0;
-    }
-
-    .github-button {
-      display: inline-block;
-      margin-top: 20px;
-      padding: 11px 22px;
-      color: #123b70;
-      background: white;
-      text-decoration: none;
-      border-radius: 7px;
-      font-weight: bold;
-    }
-
-    nav {
-      background: #102f55;
-      padding: 13px;
-      text-align: center;
-      position: sticky;
-      top: 0;
-      z-index: 10;
-    }
-
-    nav a {
-      color: white;
-      text-decoration: none;
-      margin: 0 12px;
-      font-weight: bold;
-      font-size: 14px;
-    }
-
-    nav a:hover {
-      color: #a9d9ff;
-    }
-
-    main {
-      max-width: 1100px;
-      margin: auto;
-      padding: 25px 20px;
-    }
-
-    section {
-      background: white;
-      margin: 25px 0;
-      padding: 28px;
-      border-radius: 12px;
-      box-shadow: 0 3px 12px rgba(0,0,0,0.07);
-    }
-
-    h2 {
-      color: #164b82;
-      margin-bottom: 18px;
-      border-bottom: 2px solid #d8e8f7;
-      padding-bottom: 9px;
-    }
-
-    h3 {
-      color: #2478bd;
-      margin-bottom: 10px;
-    }
-
-    p {
-      margin-bottom: 12px;
-    }
-
-    ul {
-      padding-left: 22px;
-    }
-
-    li {
-      margin-bottom: 7px;
-    }
-
-    table {
-      width: 100%;
-      border-collapse: collapse;
-      margin-top: 15px;
-    }
-
-    th, td {
-      border: 1px solid #d7e0e9;
-      padding: 12px;
-      text-align: left;
-    }
-
-    th {
-      background: #164b82;
-      color: white;
-    }
-
-    tr:nth-child(even) {
-      background: #f0f5fa;
-    }
-
-    .sprints {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-      gap: 18px;
-      margin-top: 20px;
-    }
-
-    .sprint-card {
-      border: 1px solid #d5e2ef;
-      border-radius: 10px;
-      padding: 22px;
-      background: #f8fbff;
-    }
-
-    .sprint-card h3 {
-      color: #164b82;
-    }
-
-    .sprint-card a {
-      display: inline-block;
-      margin-top: 12px;
-      background: #2478bd;
-      color: white;
-      padding: 9px 16px;
-      border-radius: 6px;
-      text-decoration: none;
-      font-weight: bold;
-    }
-
-    .sprint-card a:hover {
-      background: #164b82;
-    }
-
-    .status {
-      color: #66788a;
-      font-size: 14px;
-      font-style: italic;
-      margin-top: 12px;
-    }
-
-    .nota {
-      background: #eaf4fc;
-      border-left: 4px solid #2478bd;
-      padding: 14px;
-      margin-top: 15px;
-      border-radius: 5px;
-    }
-
-    .documentacion-link {
-      color: #164b82;
-      font-weight: bold;
-      text-decoration: none;
-    }
-
-    .documentacion-link:hover {
-      text-decoration: underline;
-    }
-
-    footer {
-      background: #102f55;
-      color: white;
-      text-align: center;
-      padding: 25px 15px;
-      margin-top: 35px;
-    }
-
-    @media (max-width: 650px) {
-      header h1 {
-        font-size: 26px;
-      }
-
-      nav a {
-        display: inline-block;
-        margin: 5px;
-      }
-
-      section {
-        padding: 20px;
-        overflow-x: auto;
-      }
-
-      table {
-        min-width: 500px;
-      }
-    }
+    :root{color-scheme:light;--bg:#eef2f6;--panel:#fff;--ink:#17263a;--azul:#0f4c81;--linea:#c5d3e2;--hero:#0b2a4a;--verde:#7fd6b4}
+    @media (prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#0f1a29;--panel:#17263a;--ink:#e6edf5;--azul:#8cc4f2;--linea:#32465f;--hero:#081c33}}
+    *{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth;scroll-padding-top:70px}
+    body{font:18px/1.6 'Source Sans 3',Arial,sans-serif;background:var(--bg);color:var(--ink)}
+    h1,h2,h3{font-family:'Bricolage Grotesque',Arial,sans-serif;line-height:1.15}
+    a{color:var(--azul);font-weight:600}
+    a:focus-visible{outline:3px solid var(--verde);outline-offset:3px}
+    header{background:var(--hero);color:#fff;padding:56px max(20px,calc(50% - 480px))}
+    h1{font-size:clamp(2rem,6vw,3.5rem);max-width:16ch;margin-bottom:12px}
+    header .github-button{display:inline-block;margin-top:18px;padding:10px 20px;border-radius:6px;background:#fff;color:#0b2a4a;text-decoration:none}
+    .red{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:34px}
+    .vm{border:2px solid var(--verde);border-radius:8px;padding:10px 16px}
+    .vm strong{display:block}
+    .cable{flex:1;min-width:60px;text-align:center;border-bottom:2px dashed var(--verde);color:var(--verde)}
+    nav{position:sticky;top:0;z-index:10;background:var(--panel);border-bottom:1px solid var(--linea);display:flex;flex-wrap:wrap;justify-content:center;gap:4px 22px;padding:12px}
+    nav a{text-decoration:none;font-size:16px}
+    nav a:hover{text-decoration:underline}
+    main{max-width:1000px;margin:auto;padding:0 20px}
+    section{padding:40px 0;border-bottom:1px solid var(--linea);overflow-x:auto}
+    h2{font-size:1.8rem;color:var(--azul);margin-bottom:16px}
+    p{max-width:70ch;margin-bottom:12px}
+    ul{padding-left:22px}
+    table{width:100%;border-collapse:collapse;background:var(--panel)}
+    th,td{border-bottom:1px solid var(--linea);padding:12px;text-align:left}
+    th{border-bottom:3px solid var(--azul)}
+    .sprints{border-left:3px solid var(--azul);margin:24px 0 0 10px}
+    .sprint-card{position:relative;padding:0 0 28px 26px}
+    .sprint-card::before{content:"";position:absolute;left:-10px;top:4px;width:17px;height:17px;border-radius:50%;background:var(--azul)}
+    .sprint-card:last-child::before{background:var(--bg);border:3px solid var(--azul)}
+    .sprint-card p{margin:4px 0}
+    .status{font-style:italic;opacity:.8}
+    .nota{margin-top:16px;padding:14px;background:var(--panel);border-radius:8px}
+    footer{background:var(--hero);color:#fff;text-align:center;padding:28px 15px;margin-top:30px}
+    footer p{margin:auto}
   </style>
 </head>
 
@@ -232,6 +59,12 @@
        target="_blank" rel="noopener noreferrer">
       Ver repositorio en GitHub
     </a>
+  
+    <div class="red" aria-label="Red del proyecto: Kubuntu se conecta por SSH con Debian">
+      <div class="vm"><strong>g01-grafica</strong>Kubuntu</div>
+      <div class="cable">SSH</div>
+      <div class="vm"><strong>g01-consola</strong>Debian</div>
+    </div>
   </header>
 
   <nav>
@@ -344,12 +177,14 @@
 
         <div class="sprint-card">
           <h3>Sprint 0</h3>
+          <p><small>Cierre: 20 de noviembre de 2026</small></p>
           <p>Organización y planificación del proyecto.</p>
           <a href="sprint-0/">Ver Sprint 0</a>
         </div>
 
         <div class="sprint-card">
           <h3>Sprint 1</h3>
+          <p><small>Cierre: 27 de noviembre de 2026</small></p>
           <p>
             Instalación y configuración de las máquinas virtuales,
             particiones y conexión de red.
@@ -359,6 +194,7 @@
 
         <div class="sprint-card">
           <h3>Sprint 2</h3>
+          <p><small>Cierre: 11 de diciembre de 2026</small></p>
           <p>
             Administración de usuarios, permisos, firewall, SSH,
             scripts, procesos y Docker.
@@ -368,6 +204,7 @@
 
         <div class="sprint-card">
           <h3>Sprint 3</h3>
+          <p><small>Cierre: 18 de diciembre de 2026</small></p>
           <p>Docker, Docker Hub y despliegue en Kubernetes.</p>
           <p class="status">Contenido pendiente de publicación.</p>
         </div>
