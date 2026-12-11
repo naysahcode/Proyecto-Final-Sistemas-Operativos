@@ -7,9 +7,15 @@
   <title>Proyecto Final | Sistemas Operativos</title>
 
   <style>
-    * { box-sizing: border-box; margin: 0; padding: 0; }
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
 
-    html { scroll-behavior: smooth; }
+    html {
+      scroll-behavior: smooth;
+    }
 
     body {
       font-family: Arial, Helvetica, sans-serif;
@@ -25,8 +31,14 @@
       padding: 55px 20px;
     }
 
-    header h1 { font-size: 34px; margin-bottom: 12px; }
-    header p { margin: 5px 0; }
+    header h1 {
+      font-size: 34px;
+      margin-bottom: 12px;
+    }
+
+    header p {
+      margin: 5px 0;
+    }
 
     .github-button {
       display: inline-block;
@@ -56,7 +68,9 @@
       font-size: 14px;
     }
 
-    nav a:hover { color: #a9d9ff; }
+    nav a:hover {
+      color: #a9d9ff;
+    }
 
     main {
       max-width: 1100px;
@@ -79,10 +93,22 @@
       padding-bottom: 9px;
     }
 
-    h3 { color: #2478bd; margin-bottom: 10px; }
-    p { margin-bottom: 12px; }
-    ul { padding-left: 22px; }
-    li { margin-bottom: 7px; }
+    h3 {
+      color: #2478bd;
+      margin-bottom: 10px;
+    }
+
+    p {
+      margin-bottom: 12px;
+    }
+
+    ul {
+      padding-left: 22px;
+    }
+
+    li {
+      margin-bottom: 7px;
+    }
 
     table {
       width: 100%;
@@ -96,8 +122,14 @@
       text-align: left;
     }
 
-    th { background: #164b82; color: white; }
-    tr:nth-child(even) { background: #f0f5fa; }
+    th {
+      background: #164b82;
+      color: white;
+    }
+
+    tr:nth-child(even) {
+      background: #f0f5fa;
+    }
 
     .sprints {
       display: grid;
@@ -113,7 +145,9 @@
       background: #f8fbff;
     }
 
-    .sprint-card h3 { color: #164b82; }
+    .sprint-card h3 {
+      color: #164b82;
+    }
 
     .sprint-card a {
       display: inline-block;
@@ -126,7 +160,9 @@
       font-weight: bold;
     }
 
-    .sprint-card a:hover { background: #164b82; }
+    .sprint-card a:hover {
+      background: #164b82;
+    }
 
     .status {
       color: #66788a;
@@ -143,6 +179,16 @@
       border-radius: 5px;
     }
 
+    .documentacion-link {
+      color: #164b82;
+      font-weight: bold;
+      text-decoration: none;
+    }
+
+    .documentacion-link:hover {
+      text-decoration: underline;
+    }
+
     footer {
       background: #102f55;
       color: white;
@@ -152,7 +198,9 @@
     }
 
     @media (max-width: 650px) {
-      header h1 { font-size: 26px; }
+      header h1 {
+        font-size: 26px;
+      }
 
       nav a {
         display: inline-block;
@@ -164,7 +212,9 @@
         overflow-x: auto;
       }
 
-      table { min-width: 500px; }
+      table {
+        min-width: 500px;
+      }
     }
   </style>
 </head>
@@ -285,8 +335,9 @@
       <h2>Desarrollo por sprints</h2>
 
       <p>
-        El proyecto se organiza en cuatro sprints, cada uno con
-        actividades, documentación y evidencias correspondientes.
+        El proyecto se organiza en cuatro sprints. Cada uno contiene
+        sus actividades, documentación, procedimientos y evidencias
+        del trabajo realizado.
       </p>
 
       <div class="sprints">
@@ -299,13 +350,19 @@
 
         <div class="sprint-card">
           <h3>Sprint 1</h3>
-          <p>Instalación y configuración de las máquinas virtuales.</p>
+          <p>
+            Instalación y configuración de las máquinas virtuales,
+            particiones y conexión de red.
+          </p>
           <a href="sprint-1/">Ver Sprint 1</a>
         </div>
 
         <div class="sprint-card">
           <h3>Sprint 2</h3>
-          <p>Administración del sistema y configuración de servicios.</p>
+          <p>
+            Administración de usuarios, permisos, firewall, SSH,
+            scripts, procesos y Docker.
+          </p>
           <a href="sprint-2/">Ver Sprint 2</a>
         </div>
 
@@ -329,33 +386,38 @@
 
       <ul>
         <li>
-          <a href="https://github.com/naysahcode/Proyecto-Final-Sistemas-Operativos/tree/main/plan">
+          <a class="documentacion-link"
+             href="https://github.com/naysahcode/Proyecto-Final-Sistemas-Operativos/tree/main/plan"
+             target="_blank" rel="noopener noreferrer">
             Planificación y fichas técnicas
           </a>
         </li>
 
         <li>
-          <a href="sprint-1/">
+          <a class="documentacion-link" href="sprint-1/">
             Documentación y evidencias del Sprint 1
           </a>
         </li>
 
         <li>
-          <a href="sprint-2/">
+          <a class="documentacion-link" href="sprint-2/">
             Documentación y desarrollo del Sprint 2
           </a>
         </li>
 
         <li>
-          <a href="sprint-2/evidencias/README.html">
-            Consultar las ocho actividades y sus evidencias del Sprint 2
+          <a class="documentacion-link"
+             href="sprint-2/evidencias/README.html">
+            Consultar el índice de las ocho actividades y sus evidencias
+            del Sprint 2
           </a>
         </li>
       </ul>
 
       <div class="nota">
-        Las evidencias del Sprint 2 están organizadas por actividades
-        para facilitar su consulta.
+        Las evidencias del Sprint 2 están organizadas por actividades.
+        Al ingresar a cada actividad se puede consultar su desarrollo,
+        explicación y capturas correspondientes.
       </div>
     </section>
 
