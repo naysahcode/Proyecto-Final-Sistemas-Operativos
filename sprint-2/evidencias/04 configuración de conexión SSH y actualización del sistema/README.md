@@ -1,22 +1,58 @@
 # 4. Configuración de conexión SSH y actualización del sistema
 
-En este punto se configuró el acceso remoto mediante SSH entre las dos máquinas virtuales del proyecto.
+En esta sección se documenta la configuración de la conexión SSH entre las máquinas virtuales Kubuntu y Debian, además de la actualización de los sistemas operativos del proyecto.
 
-Desde la máquina virtual gráfica se generó un par de llaves SSH, compuesto por una llave pública y una privada. Posteriormente, se copió la llave pública a la máquina virtual de consola para permitir el acceso remoto sin necesidad de ingresar la contraseña cada vez que se establece la conexión.
+**Máquina gráfica:** `g01-grafica` (Kubuntu)  
+**Máquina de consola:** `g01-consola` (Debian)
 
-Adicionalmente, se realizó la actualización de los paquetes del sistema para mantener la máquina virtual al día.
+## 1. Configuración de conexión SSH
 
-## Evidencias
+Se configuró el acceso remoto mediante SSH desde la máquina gráfica Kubuntu hacia la máquina de consola Debian.
 
-En esta carpeta se encuentran las capturas de la generación y configuración de las llaves SSH, el ingreso remoto sin contraseña y la actualización del sistema.
+### 1.1 Conexión SSH entre Kubuntu y Debian
 
+![Conexión SSH entre Kubuntu y Debian](conexion-ssh-kubuntu-debian%204.png)
 
----
+### 1.2 Configuración de la llave pública
 
-## Navegación
+Se configuró la autenticación mediante llaves SSH para permitir el acceso remoto.
 
-[⬅ Volver al índice de evidencias](../README.md)
+![Configuración de llave pública](conexion-ssh-llave-publica%204.1.png)
 
-[⬅ Anterior: Configuración del firewall](../03%20configuraci%C3%B3n%20del%20firewall/README.md)
+## 2. Actualización del sistema Debian
 
-[➡ Siguiente: Script Bash con acceso gráfico](../05%20creaci%C3%B3n%20de%20script%20Bash%20con%20acceso%20gr%C3%A1fico/README.md)
+Se realizó la actualización de los paquetes del sistema Debian mediante la conexión SSH.
+
+### 2.1 Actualización de Debian
+
+![Actualización de Debian](actualizacion-debian-ssh%205.png)
+
+### 2.2 Verificación de la actualización de Debian
+
+![Verificación de actualización de Debian](actualizacion-debian-ssh%205.1.png)
+
+## 3. Actualización del sistema Kubuntu
+
+Se actualizaron los paquetes del sistema operativo Kubuntu y se verificó el proceso.
+
+### 3.1 Actualización de Kubuntu
+
+![Actualización de Kubuntu](actualizacion-kubuntu%20ssh%206.png)
+
+### 3.2 Verificación de actualización de Kubuntu
+
+![Verificación de actualización de Kubuntu](actualizacion-kubuntu%20ssh6.1.png)
+
+### 3.3 Verificación de actualizaciones
+
+![Verificación de actualizaciones](verificacion-actualizaciones-kubuntu%207.png)
+
+## Conclusión
+
+Se configuró la conexión SSH entre las máquinas virtuales y se realizaron las actualizaciones de Debian y Kubuntu, comprobando el funcionamiento del acceso remoto y el mantenimiento de ambos sistemas.
+
+## Volver a las evidencias
+
+[⬅️ Volver al índice de evidencias](../README.md)
+
+[🏠 Volver al proyecto principal](../../README.md)
