@@ -1,9 +1,18 @@
+
 ---
 title: Sprint 2
 ---
 
 # Sprint 2. Administración del sistema y configuración de servicios
 
+**Proyecto Final · Sistemas Operativos 750001C**
+
+**Universidad del Valle – Sede Yumbo**  
+**Tecnología en Desarrollo de Software**  
+**Semestre 2026-2**  
+**Grupo 1**
+
+---
 
 ## Objetivo
 
@@ -19,51 +28,70 @@ También se configuró el acceso remoto mediante SSH utilizando llaves públicas
 
 Finalmente, se llevaron a cabo actividades de monitoreo y administración de procesos, junto con la instalación y configuración de Docker Engine para comprobar su funcionamiento.
 
-## Desarrollo de los puntos
+---
+
+## Desarrollo de las actividades
 
 ### 1. Gestión de usuarios y grupos
 
 En este punto se realiza la creación y administración de usuarios y grupos en el sistema operativo Linux. También se configura el grupo `proyecto` y se asignan los permisos correspondientes sobre el directorio `/srv/proyecto`, permitiendo que sus integrantes puedan acceder y trabajar en él de acuerdo con los permisos establecidos.
 
+[Consultar evidencias de usuarios y grupos](evidencias/01%20usuarios%20y%20grupos/)
+
 ### 2. Administración de permisos y privilegios sudo
 
 Se trabaja con la asignación y administración de permisos y privilegios de los usuarios. Para ello, se utilizan comandos como `sudo`, `chmod` y `chown`, con el propósito de controlar las acciones que pueden realizar los usuarios y establecer quién puede acceder, modificar o administrar archivos y directorios.
+
+[Consultar evidencias de permisos y privilegios sudo](evidencias/02%20permisos%20y%20privilegios%20sudo/)
 
 ### 3. Configuración del firewall
 
 En este punto se configura el firewall de Linux para controlar las conexiones entrantes al sistema. Se establece la autorización del servicio SSH y se aplican reglas para restringir el acceso a otros puertos. Además, se realizan pruebas de comunicación con el puerto 8080 para comprobar el funcionamiento de las reglas configuradas.
 
+[Consultar evidencias de configuración del firewall](evidencias/03%20configuraci%C3%B3n%20del%20firewall/)
+
 ### 4. Configuración de conexión SSH y actualización del sistema
 
 Se configura una conexión remota entre la máquina virtual gráfica y la máquina virtual de consola mediante el servicio SSH. Para ello, se generan y configuran llaves de autenticación que permiten acceder sin tener que introducir una contraseña en cada conexión. También se realiza la actualización del sistema operativo.
+
+[Consultar evidencias de conexión SSH y actualización](evidencias/04%20configuraci%C3%B3n%20de%20conexi%C3%B3n%20SSH%20y%20actualizaci%C3%B3n%20del%20sistema/)
 
 ### 5. Creación de script Bash con acceso gráfico
 
 Se desarrolla un script utilizando el lenguaje Bash, incorporando funciones, condiciones y ciclos para automatizar una tarea relacionada con el manejo de archivos. Adicionalmente, se crea un lanzador con extensión `.desktop` que permite ejecutar el script desde el entorno gráfico de Linux.
 
+[Consultar evidencias del script Bash gráfico](evidencias/05%20creaci%C3%B3n%20de%20script%20Bash%20con%20acceso%20gr%C3%A1fico/)
+
 ### 6. Creación de script Bash para la consola
 
 Se desarrolla un segundo script en Bash para ejecutarse desde la terminal. Este debe recibir un argumento, realizar las validaciones necesarias y mostrar mensajes que permitan identificar si la operación se ejecutó correctamente o si se presentó algún error.
+
+[Consultar evidencias del script Bash para consola](evidencias/06%20creaci%C3%B3n%20de%20script%20Bash%20para%20la%20consola/)
 
 ### 7. Administración y monitoreo de procesos
 
 Se utilizan diferentes herramientas y comandos de Linux para consultar, supervisar y administrar los procesos que se encuentran en ejecución. Se identifican sus estados, se realizan pruebas para modificar sus prioridades y se utilizan comandos como `ps`, `top`, `pstree`, `pgrep`, `kill` y `renice`.
 
+[Consultar evidencias de administración y monitoreo de procesos](evidencias/07%20administraci%C3%B3n%20y%20monitoreo%20de%20procesos/)
+
 ### 8. Instalación y configuración de Docker Engine
 
 En este último punto se realiza la instalación y configuración de Docker Engine en el sistema operativo Linux. Se verifica el funcionamiento del servicio, se configura el acceso del usuario y se ejecuta el contenedor de prueba `hello-world` para comprobar que Docker se encuentra instalado y funcionando correctamente.
 
+[Consultar evidencias de Docker](evidencias/08%20docker/)
 
 ---
-## Evidencias del Sprint 2
 
-Las capturas de pantalla de las actividades realizadas se encuentran organizadas por integrante.
+## Evidencias generales del Sprint 2
 
-**[📂 Consultar evidencias del Sprint 2](evidencias/)**
+Las capturas de pantalla, archivos y registros de las actividades se encuentran organizados en sus respectivas carpetas.
+
+**[Consultar el índice general de evidencias del Sprint 2](evidencias/README.html)**
+
+---
 
 ## Navegación
 
 [⬅ Volver al inicio del proyecto](../)
 
-[⬅ Volver al inicio del proyecto](../index.html)
-
+[📂 Volver al índice de evidencias](evidencias/README.html)
