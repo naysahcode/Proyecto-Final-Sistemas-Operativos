@@ -55,8 +55,15 @@ En este último punto se realiza la instalación y configuración de Docker Engi
 
 
 ---
+## Evidencias del Sprint 2
+
+Las capturas de pantalla de las actividades realizadas se encuentran organizadas por integrante.
+
+**[📂 Consultar evidencias del Sprint 2](evidencias/)**
 
 ## Navegación
+
+[⬅ Volver al inicio del proyecto](../)
 
 [⬅ Volver al inicio del proyecto](../index.html)
 
