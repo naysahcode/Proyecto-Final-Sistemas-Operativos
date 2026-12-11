@@ -1,9 +1,14 @@
-# Evidencias de Debian – Máquina virtual de consola
+---
+title: Evidencias de Debian
+permalink: /sprint-1/evidencias/debian/
+---
 
-En esta sección se documenta el proceso de descarga, instalación y configuración de Debian para la máquina virtual de consola del Grupo 1 de la Universidad del Valle, Sede Yumbo.
+# Evidencias de Debian – Máquina virtual de consola
 
 **Nombre de la máquina virtual:** `g01-consola`  
 **Sistema operativo:** Debian
+
+En esta sección se documenta el proceso de descarga, instalación y configuración de Debian para la máquina virtual de consola del Grupo 1 de la Universidad del Valle, Sede Yumbo.
 
 ## 1. Proceso de instalación
 
@@ -109,8 +114,8 @@ Se presenta la evidencia del código y los comandos utilizados durante la config
 
 La instalación y configuración de Debian permitió preparar la máquina virtual de consola para el desarrollo de las actividades del proyecto. También se verificaron las herramientas necesarias y se configuró la conexión SSH para facilitar la comunicación con la máquina gráfica.
 
-## Volver a las evidencias
+## Navegación
 
-[⬅️ Volver al índice de evidencias](../README.md)
+[⬅ Volver al índice de evidencias](../index.html)
 
-[🏠 Volver al proyecto principal](../../README.md)
+[⬅ Volver al Sprint 1](../../index.html)
