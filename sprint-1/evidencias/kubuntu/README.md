@@ -1,19 +1,22 @@
+---
+title: Evidencias de Kubuntu
+permalink: /sprint-1/evidencias/kubuntu/
+---
+
 # Evidencias de Kubuntu – Máquina virtual gráfica
+
+**Máquina virtual:** `g01-grafica`  
+**Sistema operativo:** Kubuntu
 
 En esta sección se documenta el proceso de descarga, instalación y configuración de Kubuntu para la máquina virtual gráfica del Grupo 1 de la Universidad del Valle, Sede Yumbo.
 
-**Nombre de la máquina virtual:** `g01-grafica`  
-**Sistema operativo:** Kubuntu
-
 ## 1. Proceso de instalación
 
-A continuación, se presentan las capturas que muestran los pasos realizados durante la instalación y configuración inicial de Kubuntu.
-
-### Paso 1. Descarga de Kubuntu
+### Descarga
 
 ![Descarga de Kubuntu](descarga%20kubuntu%201.png)
 
-### Pasos 2 al 18. Instalación y configuración
+### Instalación y configuración
 
 ![Kubuntu paso 2](kubuntu%202.png)
 
@@ -51,7 +54,7 @@ A continuación, se presentan las capturas que muestran los pasos realizados dur
 
 ## 2. Evidencias de comandos y configuración
 
-### Consulta de fecha, nombre del equipo y dispositivos de almacenamiento
+### Fecha, nombre del equipo y dispositivos de almacenamiento
 
 ![Fecha, hostname y lsblk](kubuntu%20date%20hostname%20lsblk.png)
 
@@ -65,25 +68,19 @@ A continuación, se presentan las capturas que muestran los pasos realizados dur
 
 ## 3. Programas instalados
 
-Se presentan las evidencias de los navegadores y editores instalados en la máquina virtual.
-
-### Navegadores
-
-**Mozilla Firefox**
+### Mozilla Firefox
 
 ![Firefox](kubuntu%20firefox.png)
 
-**Google Chrome**
+### Google Chrome
 
 ![Google Chrome](kubuntu%20google.png)
 
-### Editores de código
-
-**Kate**
+### Kate
 
 ![Kate](kubuntu%20kate.png)
 
-**Visual Studio Code**
+### Visual Studio Code
 
 ![Visual Studio Code](kubuntu%20code.png)
 
@@ -97,6 +94,8 @@ Se incluye la evidencia de consulta del archivo `codigo_sprint1.txt` desde la te
 
 Con estas evidencias se documenta el proceso de instalación y configuración de la máquina virtual gráfica `g01-grafica`, incluyendo las capturas del procedimiento, la verificación del sistema, los programas instalados y la consulta del código del Sprint 1.
 
-[⬅ Volver a las evidencias](../README.md)
+## Navegación
 
-[⬅ Volver al Sprint 1](../../README.md)
+[⬅ Volver al índice de evidencias](../index.html)
+
+[⬅ Volver al Sprint 1](../../index.html)
