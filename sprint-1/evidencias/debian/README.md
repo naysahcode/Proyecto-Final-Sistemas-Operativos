@@ -108,4 +108,9 @@ Se presenta la evidencia del código y los comandos utilizados durante la config
 ## Conclusión
 
 La instalación y configuración de Debian permitió preparar la máquina virtual de consola para el desarrollo de las actividades del proyecto. También se verificaron las herramientas necesarias y se configuró la conexión SSH para facilitar la comunicación con la máquina gráfica.
-[⬅ Volver a las evidencias](../README.md)
+
+## Volver a las evidencias
+
+[⬅️ Volver al índice de evidencias](../README.md)
+
+[🏠 Volver al proyecto principal](../../README.md)
