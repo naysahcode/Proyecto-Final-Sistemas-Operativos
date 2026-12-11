@@ -1,4 +1,13 @@
-# Sprint 2 – Servicios
+# Sprint 2 – Administración del sistema operativo
+
+## Proyecto Final · Sistemas Operativos 750001C
+
+**Universidad del Valle – Sede Yumbo**  
+**Tecnología en Desarrollo de Software**  
+**Semestre 2026-2**  
+**Grupo 1**
+
+---
 
 ## Objetivo
 
@@ -14,9 +23,21 @@ También se configuró el acceso remoto mediante SSH utilizando llaves públicas
 
 Finalmente, se llevaron a cabo actividades de monitoreo y administración de procesos, junto con la instalación y configuración de Docker Engine para comprobar su funcionamiento.
 
-## Evidencias
+## Actividades desarrolladas
 
-Las capturas de pantalla correspondientes a las actividades realizadas se encuentran organizadas en carpetas según cada uno de los puntos desarrollados.
+1. Creación de usuarios y grupos.
+2. Configuración de permisos y privilegios sudo.
+3. Configuración del firewall.
+4. Configuración de conexión SSH.
+5. Actualización del sistema operativo.
+6. Creación de scripts Bash.
+7. Administración y monitoreo de procesos.
+8. Instalación y configuración de Docker Engine.
+
+## Evidencias del Sprint 2
+
+Las evidencias se encuentran organizadas por integrante y contienen los archivos README e imágenes correspondientes a las actividades realizadas.
+
 
 **[Consultar evidencias del Sprint 2](evidencias/README.md)**
 
