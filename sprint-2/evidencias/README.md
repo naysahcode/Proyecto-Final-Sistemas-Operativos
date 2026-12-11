@@ -1,37 +1,65 @@
-# Evidencias – Sprint 2
-
-En esta sección se encuentran organizadas las capturas de pantalla correspondientes a las actividades desarrolladas durante el Sprint 2 del proyecto de Sistemas Operativos.
-
-Las evidencias están clasificadas en carpetas para facilitar su consulta y permitir la verificación de cada una de las actividades realizadas.
-
-## 1. Gestión de usuarios y grupos
-
-**[Ver evidencias de usuarios y grupos](./01%20usuarios%20y%20grupos/)**
-
-## 2. Administración de permisos y privilegios sudo
  
-**[Ver evidencias de permisos y sudo](./02%20permisos%20y%20privilegios%20sudo/)**
+# Sprint 2 – Administración del sistema operativo
 
-## 3. Configuración del firewall
+## Proyecto Final · Sistemas Operativos 750001C
 
-**[Ver evidencias del firewall](./03%20configuraci%C3%B3n%20del%20firewall/)**
+**Universidad del Valle – Sede Yumbo**  
+**Tecnología en Desarrollo de Software**  
+**Semestre 2026-2**  
+**Grupo 1**
 
-## 4. Configuración de conexión SSH y actualización del sistema
+---
 
-**[Ver evidencias de conexión SSH](./04%20configuraci%C3%B3n%20de%20conexi%C3%B3n%20SSH%20y%20actualizaci%C3%B3n%20del%20sistema/)**
+## Objetivo
 
-## 5. Creación de script Bash con acceso gráfico
+Configurar y administrar los servicios de la máquina virtual de consola Debian, aplicando los conocimientos relacionados con la gestión de usuarios y grupos, administración de permisos, seguridad del sistema, conexiones remotas, automatización mediante scripts, monitoreo de procesos e instalación de Docker Engine.
 
-**[Ver evidencias del script gráfico](./05%20creaci%C3%B3n%20de%20script%20Bash%20con%20acceso%20gr%C3%A1fico/)**
+## Descripción general
 
-## 6. Creación de script Bash para la consola
+Durante el desarrollo del Sprint 2 se realizaron diferentes actividades orientadas a la administración y configuración de sistemas operativos Linux.
 
-**[Ver evidencias del script de consola](./06%20creaci%C3%B3n%20de%20script%20Bash%20para%20la%20consola/)**
+Se trabajó en la creación y gestión de usuarios y grupos, la asignación de permisos y privilegios de administración, así como en la configuración del firewall para controlar las conexiones entrantes.
 
-## 7. Administración y monitoreo de procesos
+También se configuró el acceso remoto mediante SSH utilizando llaves públicas, se realizaron actualizaciones del sistema y se desarrollaron scripts en Bash para ejecutar tareas desde entornos gráficos y desde la consola.
 
-**[Ver evidencias de procesos](./07%20administraci%C3%B3n%20y%20monitoreo%20de%20procesos/)**
+Finalmente, se llevaron a cabo actividades de monitoreo y administración de procesos, junto con la instalación y configuración de Docker Engine para comprobar su funcionamiento.
 
-## 8. Instalación y configuración de Docker Engine
+## Actividades desarrolladas
 
-**[Ver evidencias de Docker](./08%20docker/)**
+1. Creación de usuarios y grupos.
+2. Configuración de permisos y privilegios sudo.
+3. Configuración del firewall.
+4. Configuración de conexión SSH.
+5. Actualización del sistema operativo.
+6. Creación de scripts Bash.
+7. Administración y monitoreo de procesos.
+8. Instalación y configuración de Docker Engine.
+
+## Evidencias del Sprint 2
+
+Las evidencias se encuentran organizadas por integrante y contienen los archivos README e imágenes correspondientes a las actividades realizadas.
+
+- [Evidencias de Sahara](evidencias/sahara/)
+- [Evidencias de Stephani](evidencias/stephani/)
+- [Evidencias de Jaime](evidencias/jaime/)
+
+## Resultados
+
+- Usuarios y grupos configurados.
+- Permisos y privilegios administrativos establecidos.
+- Firewall configurado.
+- Conexión remota mediante SSH.
+- Sistemas actualizados.
+- Scripts Bash desarrollados.
+- Procesos administrados y monitoreados.
+- Docker Engine instalado y configurado.
+
+## Conclusión
+
+El desarrollo del Sprint 2 permitió fortalecer los conocimientos prácticos sobre administración de sistemas operativos Linux, aplicando configuraciones de seguridad, gestión de usuarios, conexiones remotas, automatización de tareas y administración de servicios mediante herramientas de consola.
+
+---
+
+**Grupo 1 – Proyecto Final de Sistemas Operativos**  
+**Universidad del Valle – Sede Yumbo**  
+**Semestre 2026-2**
