@@ -1,1 +1,21 @@
-
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: app-deployment
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: app-lab
+  template:
+    metadata:
+      labels:
+        app: app-lab
+    spec:
+      securityContext:
+        runAsNonRoot: true
+        runAsUser: 1000
+      containers:
+        - name: cont-lab
+          image: jaimegonzalez1/lab-debian:1.0
+          command: ["sleep", "infinity"]
