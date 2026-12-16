@@ -7,37 +7,60 @@
 <title>Proyecto Final | Sistemas Operativos</title>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{font-family:Arial,Helvetica,sans-serif;line-height:1.6;color:#263445;background:#f4f7fb}
+html{scroll-behavior:smooth;scroll-padding-top:85px}
+body{font-family:Arial,Helvetica,sans-serif;line-height:1.65;color:#263445;background:#f4f7fb}
 header{background:linear-gradient(135deg,#123b70,#2478bd);color:white;text-align:center;padding:52px 20px}
-header h1{font-size:clamp(26px,4vw,36px);margin-bottom:10px}
+header h1{font-size:clamp(27px,4vw,36px);margin-bottom:10px}
 header p{margin:5px}
+.github-button{display:inline-block;margin-top:18px;padding:10px 20px;background:white;color:#123b70;border-radius:7px;text-decoration:none;font-weight:bold}
 nav{position:sticky;top:0;z-index:10;background:#102f55;padding:13px;text-align:center}
 nav a{display:inline-block;color:white;text-decoration:none;margin:4px 10px;font-weight:bold;font-size:14px}
 nav a:hover{color:#a9d9ff}
-main{max-width:1200px;margin:auto;padding:24px 18px}
-section{background:white;margin:24px 0;padding:26px;border-radius:12px;box-shadow:0 3px 12px #0000000d}
+main{max-width:1150px;margin:auto;padding:24px 18px}
+section{background:white;margin:24px 0;padding:27px;border-radius:12px;box-shadow:0 3px 12px rgba(0,0,0,.07)}
 h2{color:#164b82;margin-bottom:16px;border-bottom:2px solid #d8e8f7;padding-bottom:9px}
-h3{color:#2478bd;margin:18px 0 10px}
+h3{color:#2478bd;margin:19px 0 9px}
+h4{color:#164b82;margin:14px 0 7px}
 p{margin:8px 0}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
-.card{background:#f8fbff;border:1px solid #d5e2ef;border-radius:10px;padding:20px}
-.card a,.toplink{display:inline-block;margin-top:10px;background:#2478bd;color:white;padding:9px 14px;border-radius:6px;text-decoration:none;font-weight:bold}
+ul,ol{padding-left:23px;margin:8px 0}
+li{margin:5px 0}
+code{background:#eef3f8;padding:2px 5px;border-radius:4px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:17px;margin-top:20px}
+.card{border:1px solid #d5e2ef;border-radius:10px;padding:20px;background:#f8fbff}
+.card h3{margin-top:0}
+.actions{display:flex;flex-wrap:wrap;gap:9px;margin-top:15px}
+.btn{display:inline-block;background:#2478bd;color:white;padding:9px 14px;border-radius:6px;text-decoration:none;font-weight:bold}
+.btn.secondary{background:#eaf4fc;color:#164b82;border:1px solid #c9deef}
+.btn:hover{background:#164b82;color:white}
+.info-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin:14px 0}
+.info{background:#f5f9fd;border-left:4px solid #2478bd;padding:13px;border-radius:5px}
+.table-wrap{overflow-x:auto}
+table{width:100%;border-collapse:collapse;margin:14px 0}
+th,td{border:1px solid #d7e0e9;padding:10px;text-align:left;vertical-align:top}
+th{background:#164b82;color:white}
+tr:nth-child(even){background:#f5f8fb}
+.evidence-group{margin-top:25px;padding-top:13px;border-top:1px solid #e0e8f0}
 .gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:16px;margin-top:12px}
-.figure{border:1px solid #dce5ee;border-radius:9px;overflow:hidden;background:#fbfdff}
+.figure{border:1px solid #d5e2ef;border-radius:9px;overflow:hidden;background:#fbfdff}
 .figure img{display:block;width:100%;height:190px;object-fit:contain;background:#eef3f8;cursor:zoom-in}
-.figure figcaption{padding:9px 11px;font-size:13px;overflow-wrap:anywhere}
-.group{margin-top:22px;padding-top:8px;border-top:1px solid #e4ebf2}
-.muted{color:#65778a;font-size:14px}
-.back{display:inline-block;margin-top:18px;color:#164b82;font-weight:bold;text-decoration:none}
-footer{background:#102f55;color:white;text-align:center;padding:24px;margin-top:30px}
-.lightbox{display:none;position:fixed;inset:0;background:#07182bea;z-index:99;align-items:center;justify-content:center;padding:20px}
-.lightbox img{max-width:95vw;max-height:90vh;object-fit:contain}
+.figure figcaption{padding:10px;font-size:13px;overflow-wrap:anywhere;font-weight:600}
+.back{display:inline-block;margin-top:22px;color:#164b82;font-weight:bold;text-decoration:none}
+.note{background:#eaf4fc;border-left:4px solid #2478bd;padding:14px;border-radius:5px;margin:14px 0}
+.muted{color:#64778a;font-size:14px}
+footer{background:#102f55;color:white;text-align:center;padding:25px 15px;margin-top:35px}
+.lightbox{display:none;position:fixed;inset:0;background:rgba(3,14,28,.94);z-index:99;align-items:center;justify-content:center;padding:25px}
 .lightbox.show{display:flex}
-.lightbox button{position:absolute;right:20px;top:15px;background:white;border:0;border-radius:6px;padding:10px 14px;cursor:pointer}
-@media(max-width:600px){section{padding:18px}nav a{font-size:13px}}
+.lightbox img{max-width:95vw;max-height:88vh;object-fit:contain}
+.lightbox button{position:absolute;right:20px;top:18px;padding:10px 15px;border:0;border-radius:6px;cursor:pointer;font-weight:bold}
+@media(max-width:650px){
+section{padding:19px}
+nav a{font-size:12px;margin:4px 6px}
+.gallery{grid-template-columns:repeat(auto-fill,minmax(160px,1fr))}
+.figure img{height:155px}
+}
 </style>
 </head>
+
 <body>
 
 <header>
@@ -45,7 +68,7 @@ footer{background:#102f55;color:white;text-align:center;padding:24px;margin-top:
 <p><strong>Grupo 1</strong></p>
 <p>Universidad del Valle · Sede Yumbo</p>
 <p>Tecnología en Desarrollo de Software · Semestre 2026-2</p>
-<a class="toplink" href="https://github.com/naysahcode/Proyecto-Final-Sistemas-Operativos" target="_blank" rel="noopener">Ver repositorio en GitHub</a>
+<a class="github-button" href="https://github.com/naysahcode/Proyecto-Final-Sistemas-Operativos" target="_blank" rel="noopener">Ver repositorio en GitHub</a>
 </header>
 
 <nav>
@@ -53,6 +76,7 @@ footer{background:#102f55;color:white;text-align:center;padding:24px;margin-top:
 <a href="#integrantes">Integrantes</a>
 <a href="#sprints">Sprints</a>
 <a href="#documentacion">Documentación</a>
+<a href="#conclusion">Conclusión</a>
 </nav>
 
 <main>
@@ -61,32 +85,71 @@ footer{background:#102f55;color:white;text-align:center;padding:24px;margin-top:
 <h2>Descripción del proyecto</h2>
 <p>Este proyecto tiene como propósito aplicar los conocimientos adquiridos en la asignatura de Sistemas Operativos mediante la instalación, configuración y administración de máquinas virtuales Linux.</p>
 <p>Durante su desarrollo se trabajó con diferentes distribuciones de Linux, configuración de redes, administración del sistema, servicios, scripts y herramientas de contenedores.</p>
-<p>También se realizó la construcción y publicación de una imagen propia en Docker Hub y su despliegue en Kubernetes.</p>
+<p>También se realizaron actividades relacionadas con la construcción y publicación de imágenes en Docker Hub y su despliegue en Kubernetes.</p>
 </section>
 
 <section id="integrantes">
 <h2>Integrantes del grupo</h2>
-<div class="cards">
-<div class="card"><h3>Stephani Rodríguez</h3><p>Coordinación del proyecto y administración del repositorio.</p></div>
-<div class="card"><h3>Sahara Naylleth Velasco Quiguanas</h3><p>Instalación y configuración de máquinas virtuales y red.</p></div>
-<div class="card"><h3>Jaime Gonzalez</h3><p>Administración del sistema, servicios y scripts.</p></div>
+<div class="info-grid">
+<div class="info"><strong>Stephani Rodríguez</strong><br>Coordinación del proyecto y administración del repositorio.</div>
+<div class="info"><strong>Sahara Naylleth Velasco Quiguanas</strong><br>Instalación y configuración de máquinas virtuales y red.</div>
+<div class="info"><strong>Jaime Gonzalez</strong><br>Administración del sistema, servicios y scripts.</div>
 </div>
 </section>
 
 <section id="sprints">
 <h2>Desarrollo por Sprints</h2>
+<p>Selecciona <strong>Ver Sprint</strong> para consultar la información y el desarrollo de cada etapa, o <strong>Ver evidencias</strong> para revisar las capturas organizadas por actividad.</p>
+
 <div class="cards">
-<div class="card"><h3>Sprint 0 · Planificación del proyecto</h3><p>Organización del equipo, asignación de responsabilidades, planificación y verificación de las distribuciones Linux.</p><a href="#sprint-0">Ver Sprint 0</a></div>
-<div class="card"><h3>Sprint 1 · Máquinas virtuales Linux</h3><p>Instalación y configuración de Kubuntu y Debian, redes, conexión y herramientas del sistema.</p><a href="#sprint-1">Ver evidencias</a></div>
-<div class="card"><h3>Sprint 2 · Administración del sistema</h3><p>Usuarios, grupos, permisos, firewall, SSH, scripts Bash, procesos y Docker.</p><a href="#sprint-2">Ver evidencias</a></div>
-<div class="card"><h3>Sprint 3 · Docker, Docker Hub y Kubernetes</h3><p>Construcción de imágenes, gestión de contenedores, publicación en Docker Hub y despliegue en Kubernetes.</p><a href="#sprint-3">Ver evidencias</a></div>
+
+<div class="card">
+<h3>Sprint 0 · Planificación</h3>
+<p>Organización del equipo, responsabilidades, plan de trabajo y verificación de distribuciones.</p>
+<div class="actions">
+<a class="btn" href="#sprint-0">Ver Sprint 0</a>
+<a class="btn secondary" href="#evidencias-sprint-0">Ver evidencias</a>
 </div>
-<p class="muted">Selecciona un Sprint para consultar las capturas directamente en esta página.</p>
+</div>
+
+<div class="card">
+<h3>Sprint 1 · Instalación y configuración</h3>
+<p>Montaje de Kubuntu y Debian en VirtualBox, particionamiento, herramientas, red y conexión SSH.</p>
+<div class="actions">
+<a class="btn" href="#sprint-1">Ver Sprint 1</a>
+<a class="btn secondary" href="#evidencias-sprint-1">Ver evidencias</a>
+</div>
+</div>
+
+<div class="card">
+<h3>Sprint 2 · Administración del sistema</h3>
+<p>Usuarios, permisos, firewall, SSH, scripts Bash, procesos y Docker.</p>
+<div class="actions">
+<a class="btn" href="#sprint-2">Ver Sprint 2</a>
+<a class="btn secondary" href="#evidencias-sprint-2">Ver evidencias</a>
+</div>
+</div>
+
+<div class="card">
+<h3>Sprint 3 · Docker y Kubernetes</h3>
+<p>Dockerfile, contenedores, Docker Hub y despliegue de una aplicación en Kubernetes con Minikube.</p>
+<div class="actions">
+<a class="btn" href="#sprint-3">Ver Sprint 3</a>
+<a class="btn secondary" href="#evidencias-sprint-3">Ver evidencias</a>
+</div>
+</div>
+
+</div>
 </section>
+
+<!-- SPRINT 0 -->
 
 <section id="sprint-0">
 <h2>Sprint 0 · Planificación del proyecto</h2>
-<p><strong>Objetivo:</strong> Organizar el proyecto final de Sistemas Operativos y verificar las distribuciones Linux asignadas al Grupo 1.</p>
+
+<h3>Objetivo</h3>
+<p>Organizar el proyecto final de Sistemas Operativos y verificar las distribuciones Linux asignadas al Grupo 1.</p>
+
 <h3>Actividades realizadas</h3>
 <ul>
 <li>Organización del equipo de trabajo.</li>
@@ -96,227 +159,422 @@ footer{background:#102f55;color:white;text-align:center;padding:24px;margin-top:
 <li>Consulta de versiones, requisitos y soporte.</li>
 <li>Preparación del entorno de trabajo.</li>
 </ul>
+
 <h3>Distribuciones asignadas</h3>
-<div class="cards">
-<div class="card"><h3>Kubuntu</h3><p>Máquina virtual con entorno gráfico.</p></div>
-<div class="card"><h3>Debian</h3><p>Máquina virtual para administración mediante consola.</p></div>
-<div class="card"><h3>Ubuntu</h3><p>Imagen base seleccionada para la construcción del Dockerfile.</p></div>
+<div class="info-grid">
+<div class="info"><strong>Kubuntu</strong><br>Máquina virtual gráfica.</div>
+<div class="info"><strong>Debian</strong><br>Máquina virtual de consola.</div>
+<div class="info"><strong>Ubuntu</strong><br>Distribución considerada inicialmente como imagen base para Docker.</div>
 </div>
-<h3>Documentos del Sprint 0</h3>
+
+<h3>Documentación del Sprint 0</h3>
 <ul>
-<li><a href="plan/plan-de-trabajo.md">Consultar plan de trabajo</a></li>
-<li><a href="plan/ficha-version.md">Consultar ficha de verificación de versiones</a></li>
-<li><a href="sprint-0.html">Ver documentación completa del Sprint 0</a></li>
+<li><a href="plan/plan-de-trabajo.md">Plan de trabajo del Grupo 1</a></li>
+<li><a href="plan/ficha-version.md">Ficha de verificación de versiones</a></li>
 </ul>
+
+<p class="muted">El Sprint 0 contiene documentación de planificación y verificación; no tiene una galería de capturas independiente en la carpeta de evidencias del repositorio.</p>
+
 <a class="back" href="#sprints">↑ Volver a los Sprints</a>
 </section>
+
+<section id="evidencias-sprint-0">
+<h2>Evidencias · Sprint 0</h2>
+<p>La documentación de esta etapa se encuentra en los archivos de planificación y ficha de versiones.</p>
+<div class="note">
+<a href="plan/plan-de-trabajo.md">Consultar plan de trabajo</a> ·
+<a href="plan/ficha-version.md">Consultar ficha de versiones</a>
+</div>
+<a class="back" href="#sprints">↑ Volver a los Sprints</a>
+</section>
+
+<!-- SPRINT 1 -->
 
 <section id="sprint-1">
-<h2>Sprint 1 · Máquinas virtuales Linux</h2>
-<p>Instalación y configuración de Kubuntu y Debian, redes, conexión y herramientas del sistema.</p>
+<h2>Sprint 1 · Instalación y configuración de máquinas virtuales</h2>
 
-<div class="group"><h3>Debian</h3><div class="gallery">
-<figure class="figure"><img loading="lazy" src="sprint-1/evidencias/debian/codigo%20debian.png" alt="codigo debian" onclick="openImage(this.src)"><figcaption>codigo debian</figcaption></figure>
-<figure class="figure"><img loading="lazy" src="sprint-1/evidencias/debian/curl%20version.png" alt="curl version" onclick="openImage(this.src)"><figcaption>curl version</figcaption></figure>
-<figure class="figure"><img loading="lazy" src="sprint-1/evidencias/debian/debian%201.png" alt="debian 1" onclick="openImage(this.src)"><figcaption>debian 1</figcaption></figure>
-<figure class="figure"><img loading="lazy" src="sprint-1/evidencias/debian/debian%2010.png" alt="debian 10" onclick="openImage(this.src)"><figcaption>debian 10</figcaption></figure>
-<figure class="figure"><img loading="lazy" src="sprint-1/evidencias/debian/debian%2011.png" alt="debian 11" onclick="openImage(this.src)"><figcaption>debian 11</figcaption></figure>
-<figure class="figure"><img loading="lazy" src="sprint-1/evidencias/debian/debian%2012.png" alt="debian 12" onclick="openImage(this.src)"><figcaption>debian 12</figcaption></figure>
-<figure class="figure"><img loading="lazy" src="sprint-1/evidencias/debian/debian%2013.png" alt="debian 13" onclick="openImage(this.src)"><figcaption>debian 13</figcaption></figure>
-<figure class="figure"><img loading="lazy" src="sprint-1/evidencias/debian/debian%2014.png" alt="debian 14" onclick="openImage(this.src)"><figcaption>debian 14</figcaption></figure>
-<figure class="figure"><img loading="lazy" src="sprint-1/evidencias/debian/debian%2015.png" alt="debian 15" onclick="openImage(this.src)"><figcaption>debian 15</figcaption></figure>
-<figure class="figure"><img loading="lazy" src="sprint-1/evidencias/debian/debian%202.png" alt="debian 2" onclick="openImage(this.src)"><figcaption>debian 2</figcaption></figure>
-<figure class="figure"><img loading="lazy" src="sprint-1/evidencias/debian/debian%203.png" alt="debian 3" onclick="openImage(this.src)"><figcaption>debian 3</figcaption></figure>
-<figure class="figure"><img loading="lazy" src="sprint-1/evidencias/debian/debian%204.png" alt="debian 4" onclick="openImage(this.src)"><figcaption>debian 4</figcaption></figure>
-<figure class="figure"><img loading="lazy" src="sprint-1/evidencias/debian/debian%205.png" alt="debian 5" onclick="openImage(this.src)"><figcaption>debian 5</figcaption></figure>
-<figure class="figure"><img loading="lazy" src="sprint-1/evidencias/debian/debian%206.png" alt="debian 6" onclick="openImage(this.src)"><figcaption>debian 6</figcaption></figure>
-<figure class="figure"><img loading="lazy" src="sprint-1/evidencias/debian/debian%207.png" alt="debian 7" onclick="openImage(this.src)"><figcaption>debian 7</figcaption></figure>
-<figure class="figure"><img loading="lazy" src="sprint-1/evidencias/debian/debian%208.png" alt="debian 8" onclick="openImage(this.src)"><figcaption>debian 8</figcaption></figure>
-<figure class="figure"><img loading="lazy" src="sprint-1/evidencias/debian/debian%209.png" alt="debian 9" onclick="openImage(this.src)"><figcaption>debian 9</figcaption></figure>
-<figure class="figure"><img loading="lazy" src="sprint-1/evidencias/debian/debian%20ssh.png" alt="debian ssh" onclick="openImage(this.src)"><figcaption>debian ssh</figcaption></figure>
-<figure class="figure"><img loading="lazy" src="sprint-1/evidencias/debian/git%20version.png" alt="git version" onclick="openImage(this.src)"><figcaption>git version</figcaption></figure>
-<figure class="figure"><img loading="lazy" src="sprint-1/evidencias/debian/make%20version.png" alt="make version" onclick="openImage(this.src)"><figcaption>make version</figcaption></figure>
-<figure class="figure"><img loading="lazy" src="sprint-1/evidencias/debian/rsync%20version.png" alt="rsync version" onclick="openImage(this.src)"><figcaption>rsync version</figcaption></figure>
-<figure class="figure"><img loading="lazy" src="sprint-1/evidencias/debian/wget%20version.png" alt="wget version" onclick="openImage(this.src)"><figcaption>wget version</figcaption></figure>
-</div></div>
+<h3>Objetivo y descripción</h3>
+<p>Durante el Sprint 1 (Montaje) se realizó la instalación y configuración inicial en VirtualBox de las dos máquinas virtuales asignadas al grupo: Kubuntu como entorno gráfico (<code>g01-grafica</code>) y Debian en modo consola (<code>g01-consola</code>).</p>
+<p>También se configuró la red para permitir la comunicación entre ambas máquinas y se comprobó el acceso por SSH desde Kubuntu hacia Debian. Finalmente, se crearon las instantáneas correspondientes (<code>instalacion-limpia</code>) y se organizaron los comandos, capturas y evidencias.</p>
 
-<div class="group"><h3>Instantáneas</h3><div class="gallery">
-<figure class="figure"><img loading="lazy" src="sprint-1/evidencias/instantaneas/debian%20instantanea.png" alt="debian instantanea" onclick="openImage(this.src)"><figcaption>debian instantanea</figcaption></figure>
-<figure class="figure"><img loading="lazy" src="sprint-1/evidencias/instantaneas/kubuntu%20instantanea.png" alt="kubuntu instantanea" onclick="openImage(this.src)"><figcaption>kubuntu instantanea</figcaption></figure>
-</div></div>
+<h3>1. Configuración de Debian · Máquina virtual de consola</h3>
 
-<div class="group"><h3>Kubuntu</h3><div class="gallery">
-<figure class="figure"><img loading="lazy" src="sprint-1/evidencias/kubuntu/codigo%20kubuntu.png" alt="codigo kubuntu" onclick="openImage(this.src)"><figcaption>codigo kubuntu</figcaption></figure>
-<figure class="figure"><img loading="lazy" src="sprint-1/evidencias/kubuntu/descarga%20kubuntu%201.png" alt="descarga kubuntu 1" onclick="openImage(this.src)"><figcaption>descarga kubuntu 1</figcaption></figure>
-<figure class="figure"><img loading="lazy" src="sprint-1/evidencias/kubuntu/kubuntu%2010.png" alt="kubuntu 10" onclick="openImage(this.src)"><figcaption>kubuntu 10</figcaption></figure>
-<figure class="figure"><img loading="lazy" src="sprint-1/evidencias/kubuntu/kubuntu%2011.png" alt="kubuntu 11" onclick="openImage(this.src)"><figcaption>kubuntu 11</figcaption></figure>
-<figure class="figure"><img loading="lazy" src="sprint-1/evidencias/kubuntu/kubuntu%2012.png" alt="kubuntu 12" onclick="openImage(this.src)"><figcaption>kubuntu 12</figcaption></figure>
-<figure class="figure"><img loading="lazy" src="sprint-1/evidencias/kubuntu/kubuntu%2013.png" alt="kubuntu 13" onclick="openImage(this.src)"><figcaption>kubuntu 13</figcaption></figure>
-<figure class="figure"><img loading="lazy" src="sprint-1/evidencias/kubuntu/kubuntu%2014.png" alt="kubuntu 14" onclick="openImage(this.src)"><figcaption>kubuntu 14</figcaption></figure>
-<figure class="figure"><img loading="lazy" src="sprint-1/evidencias/kubuntu/kubuntu%2015.png" alt="kubuntu 15" onclick="openImage(this.src)"><figcaption>kubuntu 15</figcaption></figure>
-<figure class="figure"><img loading="lazy" src="sprint-1/evidencias/kubuntu/kubuntu%2016.png" alt="kubuntu 16" onclick="openImage(this.src)"><figcaption>kubuntu 16</figcaption></figure>
-<figure class="figure"><img loading="lazy" src="sprint-1/evidencias/kubuntu/kubuntu%2017.png" alt="kubuntu 17" onclick="openImage(this.src)"><figcaption>kubuntu 17</figcaption></figure>
-<figure class="figure"><img loading="lazy" src="sprint-1/evidencias/kubuntu/kubuntu%2018.png" alt="kubuntu 18" onclick="openImage(this.src)"><figcaption>kubuntu 18</figcaption></figure>
-<figure class="figure"><img loading="lazy" src="sprint-1/evidencias/kubuntu/kubuntu%202.png" alt="kubuntu 2" onclick="openImage(this.src)"><figcaption>kubuntu 2</figcaption></figure>
-<figure class="figure"><img loading="lazy" src="sprint-1/evidencias/kubuntu/kubuntu%203.png" alt="kubuntu 3" onclick="openImage(this.src)"><figcaption>kubuntu 3</figcaption></figure>
-<figure class="figure"><img loading="lazy" src="sprint-1/evidencias/kubuntu/kubuntu%204.png" alt="kubuntu 4" onclick="openImage(this.src)"><figcaption>kubuntu 4</figcaption></figure>
-<figure class="figure"><img loading="lazy" src="sprint-1/evidencias/kubuntu/kubuntu%205.png" alt="kubuntu 5" onclick="openImage(this.src)"><figcaption>kubuntu 5</figcaption></figure>
-<figure class="figure"><img loading="lazy" src="sprint-1/evidencias/kubuntu/kubuntu%206.png" alt="kubuntu 6" onclick="openImage(this.src)"><figcaption>kubuntu 6</figcaption></figure>
-<figure class="figure"><img loading="lazy" src="sprint-1/evidencias/kubuntu/kubuntu%207.png" alt="kubuntu 7" onclick="openImage(this.src)"><figcaption>kubuntu 7</figcaption></figure>
-<figure class="figure"><img loading="lazy" src="sprint-1/evidencias/kubuntu/kubuntu%208.png" alt="kubuntu 8" onclick="openImage(this.src)"><figcaption>kubuntu 8</figcaption></figure>
-<figure class="figure"><img loading="lazy" src="sprint-1/evidencias/kubuntu/kubuntu%209.png" alt="kubuntu 9" onclick="openImage(this.src)"><figcaption>kubuntu 9</figcaption></figure>
-<figure class="figure"><img loading="lazy" src="sprint-1/evidencias/kubuntu/kubuntu%20cate%20etc%20fstab.png" alt="kubuntu cate etc fstab" onclick="openImage(this.src)"><figcaption>kubuntu cate etc fstab</figcaption></figure>
-<figure class="figure"><img loading="lazy" src="sprint-1/evidencias/kubuntu/kubuntu%20code.png" alt="kubuntu code" onclick="openImage(this.src)"><figcaption>kubuntu code</figcaption></figure>
-<figure class="figure"><img loading="lazy" src="sprint-1/evidencias/kubuntu/kubuntu%20date%20hostname%20lsblk.png" alt="kubuntu date hostname lsblk" onclick="openImage(this.src)"><figcaption>kubuntu date hostname lsblk</figcaption></figure>
-<figure class="figure"><img loading="lazy" src="sprint-1/evidencias/kubuntu/kubuntu%20df%20-h.png" alt="kubuntu df -h" onclick="openImage(this.src)"><figcaption>kubuntu df -h</figcaption></figure>
-<figure class="figure"><img loading="lazy" src="sprint-1/evidencias/kubuntu/kubuntu%20firefox.png" alt="kubuntu firefox" onclick="openImage(this.src)"><figcaption>kubuntu firefox</figcaption></figure>
-<figure class="figure"><img loading="lazy" src="sprint-1/evidencias/kubuntu/kubuntu%20google.png" alt="kubuntu google" onclick="openImage(this.src)"><figcaption>kubuntu google</figcaption></figure>
-<figure class="figure"><img loading="lazy" src="sprint-1/evidencias/kubuntu/kubuntu%20kate.png" alt="kubuntu kate" onclick="openImage(this.src)"><figcaption>kubuntu kate</figcaption></figure>
-</div></div>
+<div class="info-grid">
+<div class="info"><strong>Sistema operativo</strong><br>Debian 13.8 en modo consola.</div>
+<div class="info"><strong>Recursos</strong><br>2 GB de RAM, 2 vCPU y disco virtual de 25 GB.</div>
+<div class="info"><strong>Red</strong><br>Adaptador 1 NAT y Adaptador 2 Host-only.</div>
+</div>
 
-<div class="group"><h3>Red</h3><div class="gallery">
-<figure class="figure"><img loading="lazy" src="sprint-1/evidencias/red/debian%20ping.png" alt="debian ping" onclick="openImage(this.src)"><figcaption>debian ping</figcaption></figure>
-<figure class="figure"><img loading="lazy" src="sprint-1/evidencias/red/ip%20a%20deebian.png" alt="ip a debian" onclick="openImage(this.src)"><figcaption>ip a debian</figcaption></figure>
-<figure class="figure"><img loading="lazy" src="sprint-1/evidencias/red/ip%20a%20kubuntu.png" alt="ip a kubuntu" onclick="openImage(this.src)"><figcaption>ip a kubuntu</figcaption></figure>
-<figure class="figure"><img loading="lazy" src="sprint-1/evidencias/red/kubuntu%20ping.png" alt="kubuntu ping" onclick="openImage(this.src)"><figcaption>kubuntu ping</figcaption></figure>
-</div></div>
+<h4>Particionamiento manual</h4>
+<div class="table-wrap">
+<table>
+<tr><th>Partición</th><th>Tamaño aproximado</th><th>Uso</th></tr>
+<tr><td>/</td><td>5 GB</td><td>Sistema operativo y archivos esenciales.</td></tr>
+<tr><td>/var</td><td>10 GB</td><td>Archivos variables, registros y datos de servicios.</td></tr>
+<tr><td>swap</td><td>1 GB</td><td>Espacio de intercambio.</td></tr>
+<tr><td>/home</td><td>10.8 GB</td><td>Directorios y archivos de usuarios.</td></tr>
+</table>
+</div>
 
-<div class="group"><h3>General</h3><div class="gallery">
-<figure class="figure"><img loading="lazy" src="sprint-1/General/logo.png" alt="logo" onclick="openImage(this.src)"><figcaption>logo</figcaption></figure>
-</div></div>
+<h4>Herramientas instaladas y verificadas</h4>
+<p><code>make</code>, <code>rsync</code>, <code>curl</code>, <code>git</code> y <code>wget</code>.</p>
+
+<h4>Verificación del sistema</h4>
+<p>Se utilizaron <code>date</code>, <code>hostname</code>, <code>whoami</code>, <code>ip a</code>, <code>lsblk</code>, <code>df -h</code> y <code>cat /etc/fstab</code> para consultar fecha, equipo, usuario, interfaces, discos, espacio y puntos de montaje.</p>
+
+<h4>Red y SSH</h4>
+<p>Debian utilizó NAT para acceder a Internet y Host-only para comunicarse con Kubuntu. Su dirección IP Host-only fue <code>192.168.56.102</code>. Se instaló y habilitó OpenSSH Server y se verificó el servicio con <code>systemctl status ssh</code>.</p>
+
+<h3>2. Configuración de Kubuntu · Máquina virtual gráfica</h3>
+
+<div class="info-grid">
+<div class="info"><strong>Sistema operativo</strong><br>Kubuntu con entorno gráfico.</div>
+<div class="info"><strong>Recursos</strong><br>4 GB de RAM, 2 vCPU y disco virtual de 25 GB.</div>
+<div class="info"><strong>Red</strong><br>NAT y Host-only. IP Host-only: <code>192.168.56.101</code>.</div>
+</div>
+
+<h4>Particionamiento manual</h4>
+<div class="table-wrap">
+<table>
+<tr><th>Partición</th><th>Tamaño aproximado</th><th>Uso</th></tr>
+<tr><td>/</td><td>15 GB</td><td>Sistema operativo, KDE Plasma y aplicaciones.</td></tr>
+<tr><td>swap</td><td>2 GB</td><td>Espacio de intercambio.</td></tr>
+<tr><td>/home</td><td>8 GB</td><td>Archivos y configuraciones del usuario.</td></tr>
+</table>
+</div>
+
+<h4>Programas instalados</h4>
+<p>Mozilla Firefox y Google Chrome como navegadores; Visual Studio Code y Kate como editores de texto.</p>
+
+<h4>Verificación y comunicación</h4>
+<p>Se utilizaron <code>date</code>, <code>hostname</code>, <code>whoami</code>, <code>lsblk</code>, <code>df -h</code> y <code>cat /etc/fstab</code>. Se comprobó la comunicación hacia Debian mediante <code>ping -c 4 192.168.56.102</code> y se realizó una conexión SSH.</p>
+
+<h3>3. Configuración de red y conexión SSH</h3>
+<ul>
+<li>Adaptador 1 en NAT para acceso a Internet.</li>
+<li>Adaptador 2 en Host-only para comunicación directa entre máquinas.</li>
+<li>Kubuntu: <code>192.168.56.101</code>.</li>
+<li>Debian: <code>192.168.56.102</code>.</li>
+<li>Se realizaron pruebas <code>ping -c 4</code> en ambos sentidos.</li>
+<li>Desde Kubuntu se estableció conexión SSH hacia Debian y se verificó el equipo remoto con <code>hostname</code>.</li>
+</ul>
+
+<h3>4. Instantáneas</h3>
+<p>Se creó en VirtualBox una instantánea denominada <code>instalacion-limpia</code> para conservar el estado de las máquinas virtuales después de la instalación y configuración inicial.</p>
+
+<h3>Resultado</h3>
+<p>Quedaron instaladas y configuradas las máquinas virtuales Kubuntu y Debian, con sus particiones, herramientas y recursos. También se comprobó la conectividad entre ambas mediante la red Host-only y el acceso remoto por SSH.</p>
+
+<div class="note">
+<strong>Documentación adicional:</strong>
+<a href="sprint-1/index.md">Resumen del Sprint 1</a> ·
+<a href="sprint-1/debian.md">Configuración de Debian</a> ·
+<a href="sprint-1/kubuntu.md">Configuración de Kubuntu</a> ·
+<a href="sprint-1/red-ssh.md">Red y SSH</a>
+</div>
+
 <a class="back" href="#sprints">↑ Volver a los Sprints</a>
 </section>
+
+<!-- EVIDENCIAS SPRINT 1 -->
+
+<section id="evidencias-sprint-1">
+<h2>Evidencias · Sprint 1</h2>
+<p>Capturas de las instalaciones, configuración de las máquinas, herramientas, particiones, conectividad, SSH e instantáneas.</p>
+
+<div class="evidence-group"><h3>Debian</h3><div class="gallery">
+<figure class="figure"><img loading="lazy" src="sprint-1/evidencias/debian/codigo%20debian.png" alt="Codigo Debian" onclick="openImage(this.src,this.alt)"><figcaption>Código Debian</figcaption></figure>
+<figure class="figure"><img loading="lazy" src="sprint-1/evidencias/debian/curl%20version.png" alt="Curl version" onclick="openImage(this.src,this.alt)"><figcaption>Curl version</figcaption></figure>
+<figure class="figure"><img loading="lazy" src="sprint-1/evidencias/debian/debian%201.png" alt="Debian 1" onclick="openImage(this.src,this.alt)"><figcaption>Debian 1</figcaption></figure>
+<figure class="figure"><img loading="lazy" src="sprint-1/evidencias/debian/debian%2010.png" alt="Debian 10" onclick="openImage(this.src,this.alt)"><figcaption>Debian 10</figcaption></figure>
+<figure class="figure"><img loading="lazy" src="sprint-1/evidencias/debian/debian%2011.png" alt="Debian 11" onclick="openImage(this.src,this.alt)"><figcaption>Debian 11</figcaption></figure>
+<figure class="figure"><img loading="lazy" src="sprint-1/evidencias/debian/debian%2012.png" alt="Debian 12" onclick="openImage(this.src,this.alt)"><figcaption>Debian 12</figcaption></figure>
+<figure class="figure"><img loading="lazy" src="sprint-1/evidencias/debian/debian%2013.png" alt="Debian 13" onclick="openImage(this.src,this.alt)"><figcaption>Debian 13</figcaption></figure>
+<figure class="figure"><img loading="lazy" src="sprint-1/evidencias/debian/debian%2014.png" alt="Debian 14" onclick="openImage(this.src,this.alt)"><figcaption>Debian 14</figcaption></figure>
+<figure class="figure"><img loading="lazy" src="sprint-1/evidencias/debian/debian%2015.png" alt="Debian 15" onclick="openImage(this.src,this.alt)"><figcaption>Debian 15</figcaption></figure>
+<figure class="figure"><img loading="lazy" src="sprint-1/evidencias/debian/debian%202.png" alt="Debian 2" onclick="openImage(this.src,this.alt)"><figcaption>Debian 2</figcaption></figure>
+<figure class="figure"><img loading="lazy" src="sprint-1/evidencias/debian/debian%203.png" alt="Debian 3" onclick="openImage(this.src,this.alt)"><figcaption>Debian 3</figcaption></figure>
+<figure class="figure"><img loading="lazy" src="sprint-1/evidencias/debian/debian%204.png" alt="Debian 4" onclick="openImage(this.src,this.alt)"><figcaption>Debian 4</figcaption></figure>
+<figure class="figure"><img loading="lazy" src="sprint-1/evidencias/debian/debian%205.png" alt="Debian 5" onclick="openImage(this.src,this.alt)"><figcaption>Debian 5</figcaption></figure>
+<figure class="figure"><img loading="lazy" src="sprint-1/evidencias/debian/debian%206.png" alt="Debian 6" onclick="openImage(this.src,this.alt)"><figcaption>Debian 6</figcaption></figure>
+<figure class="figure"><img loading="lazy" src="sprint-1/evidencias/debian/debian%207.png" alt="Debian 7" onclick="openImage(this.src,this.alt)"><figcaption>Debian 7</figcaption></figure>
+<figure class="figure"><img loading="lazy" src="sprint-1/evidencias/debian/debian%208.png" alt="Debian 8" onclick="openImage(this.src,this.alt)"><figcaption>Debian 8</figcaption></figure>
+<figure class="figure"><img loading="lazy" src="sprint-1/evidencias/debian/debian%209.png" alt="Debian 9" onclick="openImage(this.src,this.alt)"><figcaption>Debian 9</figcaption></figure>
+<figure class="figure"><img loading="lazy" src="sprint-1/evidencias/debian/debian%20ssh.png" alt="Debian SSH" onclick="openImage(this.src,this.alt)"><figcaption>Debian SSH</figcaption></figure>
+<figure class="figure"><img loading="lazy" src="sprint-1/evidencias/debian/git%20version.png" alt="Git version" onclick="openImage(this.src,this.alt)"><figcaption>Git version</figcaption></figure>
+<figure class="figure"><img loading="lazy" src="sprint-1/evidencias/debian/make%20version.png" alt="Make version" onclick="openImage(this.src,this.alt)"><figcaption>Make version</figcaption></figure>
+<figure class="figure"><img loading="lazy" src="sprint-1/evidencias/debian/rsync%20version.png" alt="Rsync version" onclick="openImage(this.src,this.alt)"><figcaption>Rsync version</figcaption></figure>
+<figure class="figure"><img loading="lazy" src="sprint-1/evidencias/debian/wget%20version.png" alt="Wget version" onclick="openImage(this.src,this.alt)"><figcaption>Wget version</figcaption></figure>
+</div></div>
+
+<div class="evidence-group"><h3>Instantáneas</h3><div class="gallery">
+<figure class="figure"><img loading="lazy" src="sprint-1/evidencias/instantaneas/debian%20instantanea.png" alt="Debian instantanea" onclick="openImage(this.src,this.alt)"><figcaption>Debian instantánea</figcaption></figure>
+<figure class="figure"><img loading="lazy" src="sprint-1/evidencias/instantaneas/kubuntu%20instantanea.png" alt="Kubuntu instantanea" onclick="openImage(this.src,this.alt)"><figcaption>Kubuntu instantánea</figcaption></figure>
+</div></div>
+
+<div class="evidence-group"><h3>Kubuntu</h3><div class="gallery">
+<figure class="figure"><img loading="lazy" src="sprint-1/evidencias/kubuntu/codigo%20kubuntu.png" alt="Codigo kubuntu" onclick="openImage(this.src,this.alt)"><figcaption>Código Kubuntu</figcaption></figure>
+<figure class="figure"><img loading="lazy" src="sprint-1/evidencias/kubuntu/descarga%20kubuntu%201.png" alt="Descarga kubuntu 1" onclick="openImage(this.src,this.alt)"><figcaption>Descarga Kubuntu 1</figcaption></figure>
+<figure class="figure"><img loading="lazy" src="sprint-1/evidencias/kubuntu/kubuntu%2010.png" alt="Kubuntu 10" onclick="openImage(this.src,this.alt)"><figcaption>Kubuntu 10</figcaption></figure>
+<figure class="figure"><img loading="lazy" src="sprint-1/evidencias/kubuntu/kubuntu%2011.png" alt="Kubuntu 11" onclick="openImage(this.src,this.alt)"><figcaption>Kubuntu 11</figcaption></figure>
+<figure class="figure"><img loading="lazy" src="sprint-1/evidencias/kubuntu/kubuntu%2012.png" alt="Kubuntu 12" onclick="openImage(this.src,this.alt)"><figcaption>Kubuntu 12</figcaption></figure>
+<figure class="figure"><img loading="lazy" src="sprint-1/evidencias/kubuntu/kubuntu%2013.png" alt="Kubuntu 13" onclick="openImage(this.src,this.alt)"><figcaption>Kubuntu 13</figcaption></figure>
+<figure class="figure"><img loading="lazy" src="sprint-1/evidencias/kubuntu/kubuntu%2014.png" alt="Kubuntu 14" onclick="openImage(this.src,this.alt)"><figcaption>Kubuntu 14</figcaption></figure>
+<figure class="figure"><img loading="lazy" src="sprint-1/evidencias/kubuntu/kubuntu%2015.png" alt="Kubuntu 15" onclick="openImage(this.src,this.alt)"><figcaption>Kubuntu 15</figcaption></figure>
+<figure class="figure"><img loading="lazy" src="sprint-1/evidencias/kubuntu/kubuntu%2016.png" alt="Kubuntu 16" onclick="openImage(this.src,this.alt)"><figcaption>Kubuntu 16</figcaption></figure>
+<figure class="figure"><img loading="lazy" src="sprint-1/evidencias/kubuntu/kubuntu%2017.png" alt="Kubuntu 17" onclick="openImage(this.src,this.alt)"><figcaption>Kubuntu 17</figcaption></figure>
+<figure class="figure"><img loading="lazy" src="sprint-1/evidencias/kubuntu/kubuntu%2018.png" alt="Kubuntu 18" onclick="openImage(this.src,this.alt)"><figcaption>Kubuntu 18</figcaption></figure>
+<figure class="figure"><img loading="lazy" src="sprint-1/evidencias/kubuntu/kubuntu%202.png" alt="Kubuntu 2" onclick="openImage(this.src,this.alt)"><figcaption>Kubuntu 2</figcaption></figure>
+<figure class="figure"><img loading="lazy" src="sprint-1/evidencias/kubuntu/kubuntu%203.png" alt="Kubuntu 3" onclick="openImage(this.src,this.alt)"><figcaption>Kubuntu 3</figcaption></figure>
+<figure class="figure"><img loading="lazy" src="sprint-1/evidencias/kubuntu/kubuntu%204.png" alt="Kubuntu 4" onclick="openImage(this.src,this.alt)"><figcaption>Kubuntu 4</figcaption></figure>
+<figure class="figure"><img loading="lazy" src="sprint-1/evidencias/kubuntu/kubuntu%205.png" alt="Kubuntu 5" onclick="openImage(this.src,this.alt)"><figcaption>Kubuntu 5</figcaption></figure>
+<figure class="figure"><img loading="lazy" src="sprint-1/evidencias/kubuntu/kubuntu%206.png" alt="Kubuntu 6" onclick="openImage(this.src,this.alt)"><figcaption>Kubuntu 6</figcaption></figure>
+<figure class="figure"><img loading="lazy" src="sprint-1/evidencias/kubuntu/kubuntu%207.png" alt="Kubuntu 7" onclick="openImage(this.src,this.alt)"><figcaption>Kubuntu 7</figcaption></figure>
+<figure class="figure"><img loading="lazy" src="sprint-1/evidencias/kubuntu/kubuntu%208.png" alt="Kubuntu 8" onclick="openImage(this.src,this.alt)"><figcaption>Kubuntu 8</figcaption></figure>
+<figure class="figure"><img loading="lazy" src="sprint-1/evidencias/kubuntu/kubuntu%209.png" alt="Kubuntu 9" onclick="openImage(this.src,this.alt)"><figcaption>Kubuntu 9</figcaption></figure>
+<figure class="figure"><img loading="lazy" src="sprint-1/evidencias/kubuntu/kubuntu%20cate%20etc%20fstab.png" alt="Kubuntu cate etc fstab" onclick="openImage(this.src,this.alt)"><figcaption>Kubuntu cate etc fstab</figcaption></figure>
+<figure class="figure"><img loading="lazy" src="sprint-1/evidencias/kubuntu/kubuntu%20code.png" alt="Kubuntu code" onclick="openImage(this.src,this.alt)"><figcaption>Kubuntu code</figcaption></figure>
+<figure class="figure"><img loading="lazy" src="sprint-1/evidencias/kubuntu/kubuntu%20date%20hostname%20lsblk.png" alt="Kubuntu date hostname lsblk" onclick="openImage(this.src,this.alt)"><figcaption>Kubuntu date hostname lsblk</figcaption></figure>
+<figure class="figure"><img loading="lazy" src="sprint-1/evidencias/kubuntu/kubuntu%20df%20-h.png" alt="Kubuntu df -h" onclick="openImage(this.src,this.alt)"><figcaption>Kubuntu df -h</figcaption></figure>
+<figure class="figure"><img loading="lazy" src="sprint-1/evidencias/kubuntu/kubuntu%20firefox.png" alt="Kubuntu firefox" onclick="openImage(this.src,this.alt)"><figcaption>Kubuntu Firefox</figcaption></figure>
+<figure class="figure"><img loading="lazy" src="sprint-1/evidencias/kubuntu/kubuntu%20google.png" alt="Kubuntu google" onclick="openImage(this.src,this.alt)"><figcaption>Kubuntu Google</figcaption></figure>
+<figure class="figure"><img loading="lazy" src="sprint-1/evidencias/kubuntu/kubuntu%20kate.png" alt="Kubuntu kate" onclick="openImage(this.src,this.alt)"><figcaption>Kubuntu Kate</figcaption></figure>
+</div></div>
+
+<div class="evidence-group"><h3>Red</h3><div class="gallery">
+<figure class="figure"><img loading="lazy" src="sprint-1/evidencias/red/debian%20ping.png" alt="Debian ping" onclick="openImage(this.src,this.alt)"><figcaption>Debian ping</figcaption></figure>
+<figure class="figure"><img loading="lazy" src="sprint-1/evidencias/red/ip%20a%20deebian.png" alt="IP a Debian" onclick="openImage(this.src,this.alt)"><figcaption>IP a Debian</figcaption></figure>
+<figure class="figure"><img loading="lazy" src="sprint-1/evidencias/red/ip%20a%20kubuntu.png" alt="IP a Kubuntu" onclick="openImage(this.src,this.alt)"><figcaption>IP a Kubuntu</figcaption></figure>
+<figure class="figure"><img loading="lazy" src="sprint-1/evidencias/red/kubuntu%20ping.png" alt="Kubuntu ping" onclick="openImage(this.src,this.alt)"><figcaption>Kubuntu ping</figcaption></figure>
+</div></div>
+
+<div class="evidence-group"><h3>General</h3><div class="gallery">
+<figure class="figure"><img loading="lazy" src="sprint-1/General/logo.png" alt="Logo" onclick="openImage(this.src,this.alt)"><figcaption>Logo</figcaption></figure>
+</div></div>
+
+<a class="back" href="#sprints">↑ Volver a los Sprints</a>
+</section>
+
+<!-- SPRINT 2 -->
 
 <section id="sprint-2">
-<h2>Sprint 2 · Administración del sistema</h2>
-<p>Usuarios, grupos, permisos, firewall, SSH, scripts Bash, procesos y Docker.</p>
+<h2>Sprint 2 · Administración del sistema y configuración de servicios</h2>
 
-<div class="group"><h3>01 Usuarios y grupos</h3><div class="gallery">
-<figure class="figure"><img loading="lazy" src="sprint-2/evidencias/01%20usuarios%20y%20grupos/01-usuarios.png" alt="01 usuarios" onclick="openImage(this.src)"><figcaption>01 usuarios</figcaption></figure>
+<h3>Objetivo</h3>
+<p>Configurar y administrar los servicios de la máquina virtual de consola Debian, aplicando conocimientos relacionados con la gestión de usuarios y grupos, administración de permisos, seguridad del sistema, conexiones remotas, automatización mediante scripts, monitoreo de procesos e instalación de Docker Engine.</p>
+
+<h3>Descripción</h3>
+<p>Durante este sprint se realizaron actividades prácticas de administración del sistema operativo Debian y de mantenimiento de la máquina virtual gráfica Kubuntu. Se configuraron usuarios y grupos, permisos y privilegios, reglas del firewall, conexión SSH y actualización de los sistemas. También se desarrollaron scripts Bash para automatizar tareas de mantenimiento y se trabajó con la administración de procesos y Docker.</p>
+
+<h3>Actividades desarrolladas</h3>
+
+<div class="info-grid">
+<div class="info"><strong>01. Gestión de usuarios y grupos</strong><br>Creación y administración de usuarios y grupos en Debian.</div>
+<div class="info"><strong>02. Permisos y privilegios sudo</strong><br>Configuración de permisos de archivos y directorios y administración de privilegios mediante sudo.</div>
+<div class="info"><strong>03. Firewall</strong><br>Instalación, activación y configuración de reglas; pruebas de acceso al puerto 8080.</div>
+<div class="info"><strong>04. SSH y actualizaciones</strong><br>Conexión remota entre Kubuntu y Debian mediante SSH y actualización de ambos sistemas.</div>
+<div class="info"><strong>05. Script Bash gráfico</strong><br>Script de mantenimiento en Kubuntu mediante un menú gráfico, consultas del sistema y copias de seguridad.</div>
+<div class="info"><strong>06. Script Bash para consola</strong><br>Automatización de tareas administrativas mediante un script Bash en Debian.</div>
+<div class="info"><strong>07. Procesos</strong><br>Consulta, administración y monitoreo de procesos del sistema operativo.</div>
+<div class="info"><strong>08. Docker</strong><br>Instalación y verificación de Docker como herramienta de administración y ejecución de contenedores.</div>
+</div>
+
+<h3>Resultado</h3>
+<p>Se desarrollaron actividades de administración y mantenimiento de los sistemas Debian y Kubuntu, abordando la gestión de usuarios, permisos, seguridad, acceso remoto, automatización con scripts, monitoreo de procesos e instalación de Docker.</p>
+
+<div class="note">
+<strong>Documentación adicional:</strong>
+<a href="sprint-2/index.md">Consultar documentación del Sprint 2</a>.
+</div>
+
+<a class="back" href="#sprints">↑ Volver a los Sprints</a>
+</section>
+
+<!-- EVIDENCIAS SPRINT 2 -->
+
+<section id="evidencias-sprint-2">
+<h2>Evidencias · Sprint 2</h2>
+<p>Las capturas se encuentran agrupadas según las ocho actividades realizadas.</p>
+
+<div class="evidence-group"><h3>01 Usuarios y grupos</h3><div class="gallery">
+<figure class="figure"><img loading="lazy" src="sprint-2/evidencias/01%20usuarios%20y%20grupos/01-usuarios.png" alt="01 usuarios" onclick="openImage(this.src,this.alt)"><figcaption>01 Usuarios</figcaption></figure>
 </div></div>
 
-<div class="group"><h3>02 Permisos y privilegios sudo</h3><div class="gallery">
-<figure class="figure"><img loading="lazy" src="sprint-2/evidencias/02%20permisos%20y%20privilegios%20sudo/02-directorio%20proyecto.png" alt="02 directorio proyecto" onclick="openImage(this.src)"><figcaption>02 directorio proyecto</figcaption></figure>
-<figure class="figure"><img loading="lazy" src="sprint-2/evidencias/02%20permisos%20y%20privilegios%20sudo/03-configurar%20sudo.png" alt="03 configurar sudo" onclick="openImage(this.src)"><figcaption>03 configurar sudo</figcaption></figure>
-<figure class="figure"><img loading="lazy" src="sprint-2/evidencias/02%20permisos%20y%20privilegios%20sudo/04-sesion-sudo-stephani.png" alt="04 sesion sudo stephani" onclick="openImage(this.src)"><figcaption>04 sesion sudo stephani</figcaption></figure>
-<figure class="figure"><img loading="lazy" src="sprint-2/evidencias/02%20permisos%20y%20privilegios%20sudo/05-permisos.png" alt="05 permisos" onclick="openImage(this.src)"><figcaption>05 permisos</figcaption></figure>
+<div class="evidence-group"><h3>02 Permisos y privilegios sudo</h3><div class="gallery">
+<figure class="figure"><img loading="lazy" src="sprint-2/evidencias/02%20permisos%20y%20privilegios%20sudo/02-directorio%20proyecto.png" alt="Directorio proyecto" onclick="openImage(this.src,this.alt)"><figcaption>Directorio proyecto</figcaption></figure>
+<figure class="figure"><img loading="lazy" src="sprint-2/evidencias/02%20permisos%20y%20privilegios%20sudo/03-configurar%20sudo.png" alt="Configurar sudo" onclick="openImage(this.src,this.alt)"><figcaption>Configurar sudo</figcaption></figure>
+<figure class="figure"><img loading="lazy" src="sprint-2/evidencias/02%20permisos%20y%20privilegios%20sudo/04-sesion-sudo-stephani.png" alt="Sesion sudo Stephani" onclick="openImage(this.src,this.alt)"><figcaption>Sesión sudo Stephani</figcaption></figure>
+<figure class="figure"><img loading="lazy" src="sprint-2/evidencias/02%20permisos%20y%20privilegios%20sudo/05-permisos.png" alt="Permisos" onclick="openImage(this.src,this.alt)"><figcaption>Permisos</figcaption></figure>
 </div></div>
 
-<div class="group"><h3>03 Configuración del firewall</h3><div class="gallery">
-<figure class="figure"><img loading="lazy" src="sprint-2/evidencias/03%20configuración%20del%20firewall/curl%20-puerto-permitido-8080%203.1.png" alt="curl puerto permitido 8080" onclick="openImage(this.src)"><figcaption>curl puerto permitido 8080</figcaption></figure>
-<figure class="figure"><img loading="lazy" src="sprint-2/evidencias/03%20configuración%20del%20firewall/curl-puerto-8080-bloqueado%20firewall%203.png" alt="curl puerto 8080 bloqueado firewall" onclick="openImage(this.src)"><figcaption>curl puerto 8080 bloqueado firewall</figcaption></figure>
-<figure class="figure"><img loading="lazy" src="sprint-2/evidencias/03%20configuración%20del%20firewall/firewall-instalacion%201.png" alt="firewall instalacion" onclick="openImage(this.src)"><figcaption>firewall instalacion</figcaption></figure>
-<figure class="figure"><img loading="lazy" src="sprint-2/evidencias/03%20configuración%20del%20firewall/firewall-reglas%202.png" alt="firewall reglas" onclick="openImage(this.src)"><figcaption>firewall reglas</figcaption></figure>
+<div class="evidence-group"><h3>03 Configuración del firewall</h3><div class="gallery">
+<figure class="figure"><img loading="lazy" src="sprint-2/evidencias/03%20configuraci%C3%B3n%20del%20firewall/curl%20-puerto-permitido-8080%203.1.png" alt="Puerto permitido 8080" onclick="openImage(this.src,this.alt)"><figcaption>Puerto permitido 8080</figcaption></figure>
+<figure class="figure"><img loading="lazy" src="sprint-2/evidencias/03%20configuraci%C3%B3n%20del%20firewall/curl-puerto-8080-bloqueado%20firewall%203.png" alt="Puerto 8080 bloqueado" onclick="openImage(this.src,this.alt)"><figcaption>Puerto 8080 bloqueado</figcaption></figure>
+<figure class="figure"><img loading="lazy" src="sprint-2/evidencias/03%20configuraci%C3%B3n%20del%20firewall/firewall-instalacion%201.png" alt="Instalacion firewall" onclick="openImage(this.src,this.alt)"><figcaption>Instalación firewall</figcaption></figure>
+<figure class="figure"><img loading="lazy" src="sprint-2/evidencias/03%20configuraci%C3%B3n%20del%20firewall/firewall-reglas%202.png" alt="Reglas firewall" onclick="openImage(this.src,this.alt)"><figcaption>Reglas firewall</figcaption></figure>
 </div></div>
 
-<div class="group"><h3>04 Configuración de conexión SSH y actualización del sistema</h3><div class="gallery">
-<figure class="figure"><img loading="lazy" src="sprint-2/evidencias/04%20configuración%20de%20conexión%20SSH%20y%20actualización%20del%20sistema/actualizacion-debian-ssh%205.1.png" alt="actualizacion debian ssh 5.1" onclick="openImage(this.src)"><figcaption>actualizacion debian ssh 5.1</figcaption></figure>
-<figure class="figure"><img loading="lazy" src="sprint-2/evidencias/04%20configuración%20de%20conexión%20SSH%20y%20actualización%20del%20sistema/actualizacion-debian-ssh%205.png" alt="actualizacion debian ssh 5" onclick="openImage(this.src)"><figcaption>actualizacion debian ssh 5</figcaption></figure>
-<figure class="figure"><img loading="lazy" src="sprint-2/evidencias/04%20configuración%20de%20conexión%20SSH%20y%20actualización%20del%20sistema/actualizacion-kubuntu%20ssh%206.png" alt="actualizacion kubuntu ssh 6" onclick="openImage(this.src)"><figcaption>actualizacion kubuntu ssh 6</figcaption></figure>
-<figure class="figure"><img loading="lazy" src="sprint-2/evidencias/04%20configuración%20de%20conexión%20SSH%20y%20actualización%20del%20sistema/actualizacion-kubuntu%20ssh6.1.png" alt="actualizacion kubuntu ssh6.1" onclick="openImage(this.src)"><figcaption>actualizacion kubuntu ssh6.1</figcaption></figure>
-<figure class="figure"><img loading="lazy" src="sprint-2/evidencias/04%20configuración%20de%20conexión%20SSH%20y%20actualización%20del%20sistema/conexion-ssh-kubuntu-debian%204.png" alt="conexion ssh kubuntu debian" onclick="openImage(this.src)"><figcaption>conexion ssh kubuntu debian</figcaption></figure>
-<figure class="figure"><img loading="lazy" src="sprint-2/evidencias/04%20configuración%20de%20conexión%20SSH%20y%20actualización%20del%20sistema/conexion-ssh-llave-publica%204.1.png" alt="conexion ssh llave publica" onclick="openImage(this.src)"><figcaption>conexion ssh llave publica</figcaption></figure>
-<figure class="figure"><img loading="lazy" src="sprint-2/evidencias/04%20configuración%20de%20conexión%20SSH%20y%20actualización%20del%20sistema/verificacion-actualizaciones-kubuntu%207.png" alt="verificacion actualizaciones kubuntu" onclick="openImage(this.src)"><figcaption>verificacion actualizaciones kubuntu</figcaption></figure>
+<div class="evidence-group"><h3>04 Conexión SSH y actualización del sistema</h3><div class="gallery">
+<figure class="figure"><img loading="lazy" src="sprint-2/evidencias/04%20configuraci%C3%B3n%20de%20conexi%C3%B3n%20SSH%20y%20actualizaci%C3%B3n%20del%20sistema/actualizacion-debian-ssh%205.1.png" alt="Actualizacion Debian SSH" onclick="openImage(this.src,this.alt)"><figcaption>Actualización Debian SSH</figcaption></figure>
+<figure class="figure"><img loading="lazy" src="sprint-2/evidencias/04%20configuraci%C3%B3n%20de%20conexi%C3%B3n%20SSH%20y%20actualizaci%C3%B3n%20del%20sistema/actualizacion-debian-ssh%205.png" alt="Actualizacion Debian SSH 2" onclick="openImage(this.src,this.alt)"><figcaption>Actualización Debian SSH 2</figcaption></figure>
+<figure class="figure"><img loading="lazy" src="sprint-2/evidencias/04%20configuraci%C3%B3n%20de%20conexi%C3%B3n%20SSH%20y%20actualizaci%C3%B3n%20del%20sistema/actualizacion-kubuntu%20ssh%206.png" alt="Actualizacion Kubuntu SSH" onclick="openImage(this.src,this.alt)"><figcaption>Actualización Kubuntu SSH</figcaption></figure>
+<figure class="figure"><img loading="lazy" src="sprint-2/evidencias/04%20configuraci%C3%B3n%20de%20conexi%C3%B3n%20SSH%20y%20actualizaci%C3%B3n%20del%20sistema/actualizacion-kubuntu%20ssh6.1.png" alt="Actualizacion Kubuntu SSH 2" onclick="openImage(this.src,this.alt)"><figcaption>Actualización Kubuntu SSH 2</figcaption></figure>
+<figure class="figure"><img loading="lazy" src="sprint-2/evidencias/04%20configuraci%C3%B3n%20de%20conexi%C3%B3n%20SSH%20y%20actualizaci%C3%B3n%20del%20sistema/conexion-ssh-kubuntu-debian%204.png" alt="Conexion SSH Kubuntu Debian" onclick="openImage(this.src,this.alt)"><figcaption>Conexión SSH Kubuntu Debian</figcaption></figure>
+<figure class="figure"><img loading="lazy" src="sprint-2/evidencias/04%20configuraci%C3%B3n%20de%20conexi%C3%B3n%20SSH%20y%20actualizaci%C3%B3n%20del%20sistema/conexion-ssh-llave-publica%204.1.png" alt="Conexion SSH llave publica" onclick="openImage(this.src,this.alt)"><figcaption>Conexión SSH llave pública</figcaption></figure>
+<figure class="figure"><img loading="lazy" src="sprint-2/evidencias/04%20configuraci%C3%B3n%20de%20conexi%C3%B3n%20SSH%20y%20actualizaci%C3%B3n%20del%20sistema/verificacion-actualizaciones-kubuntu%207.png" alt="Verificacion actualizaciones Kubuntu" onclick="openImage(this.src,this.alt)"><figcaption>Verificación actualizaciones Kubuntu</figcaption></figure>
 </div></div>
 
-<div class="group"><h3>05 Creación de script Bash con acceso gráfico</h3><div class="gallery">
-<figure class="figure"><img loading="lazy" src="sprint-2/evidencias/05%20creación%20de%20script%20Bash%20con%20acceso%20gráfico/codigo%20script%2014.1.png" alt="codigo script 14.1" onclick="openImage(this.src)"><figcaption>codigo script 14.1</figcaption></figure>
-<figure class="figure"><img loading="lazy" src="sprint-2/evidencias/05%20creación%20de%20script%20Bash%20con%20acceso%20gráfico/codigo%20script%2014.png" alt="codigo script 14" onclick="openImage(this.src)"><figcaption>codigo script 14</figcaption></figure>
-<figure class="figure"><img loading="lazy" src="sprint-2/evidencias/05%20creación%20de%20script%20Bash%20con%20acceso%20gráfico/copia%20de%20seguridad%20script%2012.1.png" alt="copia de seguridad script 12.1" onclick="openImage(this.src)"><figcaption>copia de seguridad script 12.1</figcaption></figure>
-<figure class="figure"><img loading="lazy" src="sprint-2/evidencias/05%20creación%20de%20script%20Bash%20con%20acceso%20gráfico/copia%20de%20seguridad%20script%2012.png" alt="copia de seguridad script 12" onclick="openImage(this.src)"><figcaption>copia de seguridad script 12</figcaption></figure>
-<figure class="figure"><img loading="lazy" src="sprint-2/evidencias/05%20creación%20de%20script%20Bash%20con%20acceso%20gráfico/espacio-disco-kubuntu%20script%209.png" alt="espacio disco kubuntu" onclick="openImage(this.src)"><figcaption>espacio disco kubuntu</figcaption></figure>
-<figure class="figure"><img loading="lazy" src="sprint-2/evidencias/05%20creación%20de%20script%20Bash%20con%20acceso%20gráfico/fecha%20y%20hora%20script%208.png" alt="fecha y hora script" onclick="openImage(this.src)"><figcaption>fecha y hora script</figcaption></figure>
-<figure class="figure"><img loading="lazy" src="sprint-2/evidencias/05%20creación%20de%20script%20Bash%20con%20acceso%20gráfico/lanzador-funcionando-kubuntu%20script%2013.png" alt="lanzador funcionando kubuntu" onclick="openImage(this.src)"><figcaption>lanzador funcionando kubuntu</figcaption></figure>
-<figure class="figure"><img loading="lazy" src="sprint-2/evidencias/05%20creación%20de%20script%20Bash%20con%20acceso%20gráfico/memoria-ram-kubuntu%20script%2010.png" alt="memoria ram kubuntu" onclick="openImage(this.src)"><figcaption>memoria ram kubuntu</figcaption></figure>
-<figure class="figure"><img loading="lazy" src="sprint-2/evidencias/05%20creación%20de%20script%20Bash%20con%20acceso%20gráfico/menu-grafico-kubuntu%20script%207.png" alt="menu grafico kubuntu" onclick="openImage(this.src)"><figcaption>menu grafico kubuntu</figcaption></figure>
-<figure class="figure"><img loading="lazy" src="sprint-2/evidencias/05%20creación%20de%20script%20Bash%20con%20acceso%20gráfico/usuario-equipo-kubuntu%20script%2011.png" alt="usuario equipo kubuntu" onclick="openImage(this.src)"><figcaption>usuario equipo kubuntu</figcaption></figure>
+<div class="evidence-group"><h3>05 Script Bash con acceso gráfico</h3><div class="gallery">
+<figure class="figure"><img loading="lazy" src="sprint-2/evidencias/05%20creaci%C3%B3n%20de%20script%20Bash%20con%20acceso%20gr%C3%A1fico/codigo%20script%2014.1.png" alt="Codigo script 14.1" onclick="openImage(this.src,this.alt)"><figcaption>Código script 14.1</figcaption></figure>
+<figure class="figure"><img loading="lazy" src="sprint-2/evidencias/05%20creaci%C3%B3n%20de%20script%20Bash%20con%20acceso%20gr%C3%A1fico/codigo%20script%2014.png" alt="Codigo script 14" onclick="openImage(this.src,this.alt)"><figcaption>Código script 14</figcaption></figure>
+<figure class="figure"><img loading="lazy" src="sprint-2/evidencias/05%20creaci%C3%B3n%20de%20script%20Bash%20con%20acceso%20gr%C3%A1fico/copia%20de%20seguridad%20script%2012.1.png" alt="Copia de seguridad 12.1" onclick="openImage(this.src,this.alt)"><figcaption>Copia de seguridad 12.1</figcaption></figure>
+<figure class="figure"><img loading="lazy" src="sprint-2/evidencias/05%20creaci%C3%B3n%20de%20script%20Bash%20con%20acceso%20gr%C3%A1fico/copia%20de%20seguridad%20script%2012.png" alt="Copia de seguridad 12" onclick="openImage(this.src,this.alt)"><figcaption>Copia de seguridad 12</figcaption></figure>
+<figure class="figure"><img loading="lazy" src="sprint-2/evidencias/05%20creaci%C3%B3n%20de%20script%20Bash%20con%20acceso%20gr%C3%A1fico/espacio-disco-kubuntu%20script%209.png" alt="Espacio disco Kubuntu" onclick="openImage(this.src,this.alt)"><figcaption>Espacio disco Kubuntu</figcaption></figure>
+<figure class="figure"><img loading="lazy" src="sprint-2/evidencias/05%20creaci%C3%B3n%20de%20script%20Bash%20con%20acceso%20gr%C3%A1fico/fecha%20y%20hora%20script%208.png" alt="Fecha y hora script" onclick="openImage(this.src,this.alt)"><figcaption>Fecha y hora script</figcaption></figure>
+<figure class="figure"><img loading="lazy" src="sprint-2/evidencias/05%20creaci%C3%B3n%20de%20script%20Bash%20con%20acceso%20gr%C3%A1fico/lanzador-funcionando-kubuntu%20script%2013.png" alt="Lanzador funcionando Kubuntu" onclick="openImage(this.src,this.alt)"><figcaption>Lanzador funcionando Kubuntu</figcaption></figure>
+<figure class="figure"><img loading="lazy" src="sprint-2/evidencias/05%20creaci%C3%B3n%20de%20script%20Bash%20con%20acceso%20gr%C3%A1fico/memoria-ram-kubuntu%20script%2010.png" alt="Memoria RAM Kubuntu" onclick="openImage(this.src,this.alt)"><figcaption>Memoria RAM Kubuntu</figcaption></figure>
+<figure class="figure"><img loading="lazy" src="sprint-2/evidencias/05%20creaci%C3%B3n%20de%20script%20Bash%20con%20acceso%20gr%C3%A1fico/menu-grafico-kubuntu%20script%207.png" alt="Menu grafico Kubuntu" onclick="openImage(this.src,this.alt)"><figcaption>Menú gráfico Kubuntu</figcaption></figure>
+<figure class="figure"><img loading="lazy" src="sprint-2/evidencias/05%20creaci%C3%B3n%20de%20script%20Bash%20con%20acceso%20gr%C3%A1fico/usuario-equipo-kubuntu%20script%2011.png" alt="Usuario equipo Kubuntu" onclick="openImage(this.src,this.alt)"><figcaption>Usuario y equipo Kubuntu</figcaption></figure>
 </div></div>
 
-<div class="group"><h3>06 Creación de script Bash para la consola</h3><div class="gallery">
-<figure class="figure"><img loading="lazy" src="sprint-2/evidencias/06%20creación%20de%20script%20Bash%20para%20la%20consola/creación%20de%20script%20Bash%20par%202.jpeg" alt="creacion de script Bash par 2" onclick="openImage(this.src)"><figcaption>creacion de script Bash par 2</figcaption></figure>
-<figure class="figure"><img loading="lazy" src="sprint-2/evidencias/06%20creación%20de%20script%20Bash%20para%20la%20consola/creación%20de%20script%20Bash%20par1.jpeg" alt="creacion de script Bash par1" onclick="openImage(this.src)"><figcaption>creacion de script Bash par1</figcaption></figure>
+<div class="evidence-group"><h3>06 Script Bash para la consola</h3><div class="gallery">
+<figure class="figure"><img loading="lazy" src="sprint-2/evidencias/06%20creaci%C3%B3n%20de%20script%20Bash%20para%20la%20consola/creacio%CC%81n%20de%20script%20Bash%20par%202.jpeg" alt="Script consola 2" onclick="openImage(this.src,this.alt)"><figcaption>Script consola 2</figcaption></figure>
+<figure class="figure"><img loading="lazy" src="sprint-2/evidencias/06%20creaci%C3%B3n%20de%20script%20Bash%20para%20la%20consola/creacio%CC%81n%20de%20script%20Bash%20par1.jpeg" alt="Script consola 1" onclick="openImage(this.src,this.alt)"><figcaption>Script consola 1</figcaption></figure>
 </div></div>
 
-<div class="group"><h3>07 Administración y monitoreo de procesos</h3><div class="gallery">
-<figure class="figure"><img loading="lazy" src="sprint-2/evidencias/07%20administración%20y%20monitoreo%20de%20procesos/administración%20y%20monitoreo.jpeg" alt="administracion y monitoreo" onclick="openImage(this.src)"><figcaption>administracion y monitoreo</figcaption></figure>
-<figure class="figure"><img loading="lazy" src="sprint-2/evidencias/07%20administración%20y%20monitoreo%20de%20procesos/administración%20y%20monitoreo2.jpeg" alt="administracion y monitoreo 2" onclick="openImage(this.src)"><figcaption>administracion y monitoreo 2</figcaption></figure>
+<div class="evidence-group"><h3>07 Administración y monitoreo de procesos</h3><div class="gallery">
+<figure class="figure"><img loading="lazy" src="sprint-2/evidencias/07%20administraci%C3%B3n%20y%20monitoreo%20de%20procesos/administracio%CC%81n%20y%20monitoreo.jpeg" alt="Administracion y monitoreo" onclick="openImage(this.src,this.alt)"><figcaption>Administración y monitoreo</figcaption></figure>
+<figure class="figure"><img loading="lazy" src="sprint-2/evidencias/07%20administraci%C3%B3n%20y%20monitoreo%20de%20procesos/administracio%CC%81n%20y%20monitoreo2.jpeg" alt="Administracion y monitoreo 2" onclick="openImage(this.src,this.alt)"><figcaption>Administración y monitoreo 2</figcaption></figure>
 </div></div>
 
-<div class="group"><h3>08 Docker</h3><div class="gallery">
-<figure class="figure"><img loading="lazy" src="sprint-2/evidencias/08%20docker/docker.jpeg" alt="docker" onclick="openImage(this.src)"><figcaption>docker</figcaption></figure>
-<figure class="figure"><img loading="lazy" src="sprint-2/evidencias/08%20docker/docker2.jpeg" alt="docker2" onclick="openImage(this.src)"><figcaption>docker2</figcaption></figure>
-<figure class="figure"><img loading="lazy" src="sprint-2/evidencias/08%20docker/docker3.jpeg" alt="docker3" onclick="openImage(this.src)"><figcaption>docker3</figcaption></figure>
-<figure class="figure"><img loading="lazy" src="sprint-2/evidencias/08%20docker/docker4.jpeg" alt="docker4" onclick="openImage(this.src)"><figcaption>docker4</figcaption></figure>
+<div class="evidence-group"><h3>08 Docker</h3><div class="gallery">
+<figure class="figure"><img loading="lazy" src="sprint-2/evidencias/08%20docker/docker.jpeg" alt="Docker" onclick="openImage(this.src,this.alt)"><figcaption>Docker</figcaption></figure>
+<figure class="figure"><img loading="lazy" src="sprint-2/evidencias/08%20docker/docker2.jpeg" alt="Docker 2" onclick="openImage(this.src,this.alt)"><figcaption>Docker 2</figcaption></figure>
+<figure class="figure"><img loading="lazy" src="sprint-2/evidencias/08%20docker/docker3.jpeg" alt="Docker 3" onclick="openImage(this.src,this.alt)"><figcaption>Docker 3</figcaption></figure>
+<figure class="figure"><img loading="lazy" src="sprint-2/evidencias/08%20docker/docker4.jpeg" alt="Docker 4" onclick="openImage(this.src,this.alt)"><figcaption>Docker 4</figcaption></figure>
 </div></div>
 
 <a class="back" href="#sprints">↑ Volver a los Sprints</a>
 </section>
+
+<!-- SPRINT 3 -->
 
 <section id="sprint-3">
 <h2>Sprint 3 · Docker, Docker Hub y Kubernetes</h2>
-<p>Construcción de imágenes, gestión de contenedores, publicación en Docker Hub y despliegue en Kubernetes.</p>
 
-<div class="group"><h3>Contenedores</h3><div class="gallery">
-<figure class="figure"><img loading="lazy" src="sprint-3/evidencias/Contenedores/docker-interactivo-exec-whoami.png" alt="docker interactivo exec whoami" onclick="openImage(this.src)"><figcaption>docker interactivo exec whoami</figcaption></figure>
-<figure class="figure"><img loading="lazy" src="sprint-3/evidencias/Contenedores/docker-interactivo-logs-inspect-stop-rm.png" alt="docker interactivo logs inspect stop rm" onclick="openImage(this.src)"><figcaption>docker interactivo logs inspect stop rm</figcaption></figure>
-<figure class="figure"><img loading="lazy" src="sprint-3/evidencias/Contenedores/docker-interactivo-run-ps.png" alt="docker interactivo run ps" onclick="openImage(this.src)"><figcaption>docker interactivo run ps</figcaption></figure>
+<h3>Objetivo</h3>
+<p>Desarrollar actividades prácticas relacionadas con la creación de imágenes personalizadas mediante Docker, la administración de contenedores, la publicación de imágenes en Docker Hub y el despliegue de aplicaciones utilizando Kubernetes, integrando los conocimientos adquiridos durante los sprints anteriores.</p>
+
+<h3>Descripción</h3>
+<p>Durante este sprint se realizaron actividades enfocadas en la creación y configuración de imágenes Docker a partir de una distribución base, la instalación de herramientas y la creación de un usuario sin privilegios administrativos. También se trabajó en la ejecución y administración de contenedores, la publicación de imágenes en Docker Hub y la implementación de un Deployment en Kubernetes mediante Minikube, realizando pruebas de escalamiento y recuperación automática de Pods.</p>
+
+<h3>Actividades desarrolladas</h3>
+
+<div class="info-grid">
+<div class="info"><strong>01. Creación y configuración del Dockerfile</strong><br>Uso de la imagen base <code>debian:trixie-slim</code>, instalación de Git, Curl, Nano y GCC, y creación del usuario sin privilegios <code>devuser</code>.</div>
+<div class="info"><strong>02. Creación y administración de contenedores</strong><br>Ejecución de contenedores interactivos y uso de comandos para consultar, administrar, supervisar y verificar su funcionamiento.</div>
+<div class="info"><strong>03. Publicación en Docker Hub</strong><br>Etiquetado y publicación de la imagen mediante Docker Push; eliminación de la imagen local y posterior descarga mediante Docker Pull.</div>
+<div class="info"><strong>04. Instalación y configuración de Kubernetes</strong><br>Instalación de Minikube, Deployment con dos réplicas, verificación de Pods y herramientas, escalamiento a cuatro réplicas y comprobación de recuperación automática.</div>
+</div>
+
+<h3>Datos técnicos documentados</h3>
+<ul>
+<li>Imagen base: <code>debian:trixie-slim</code>.</li>
+<li>Herramientas instaladas: Git, Curl, Nano y GCC.</li>
+<li>Usuario sin privilegios: <code>devuser</code>.</li>
+<li>Clúster local: Minikube sobre Debian 13.</li>
+<li>Deployment: <code>app-deployment</code>, imagen <code>jaimegonzalez1/lab-debian:1.0</code>.</li>
+<li>Escalamiento: de dos a cuatro réplicas.</li>
+</ul>
+
+<h3>Resultado</h3>
+<p>Se construyó y publicó una imagen personalizada, se ejecutaron y administraron contenedores y se desplegó una aplicación en Kubernetes. Se verificó el funcionamiento de los Pods, el escalado de réplicas y la recuperación automática después de eliminar un Pod.</p>
+
+<div class="note">
+<strong>Documentación adicional:</strong>
+<a href="sprint-3/index.md">Consultar documentación del Sprint 3</a> ·
+<a href="sprint-3/evidencias/Kubernetes/deployment.yaml">Consultar deployment.yaml</a>.
+</div>
+
+<a class="back" href="#sprints">↑ Volver a los Sprints</a>
+</section>
+
+<!-- EVIDENCIAS SPRINT 3 -->
+
+<section id="evidencias-sprint-3">
+<h2>Evidencias · Sprint 3</h2>
+<p>Capturas organizadas en las actividades de contenedores, Docker Hub, Dockerfile y Kubernetes.</p>
+
+<div class="evidence-group"><h3>Contenedores</h3><div class="gallery">
+<figure class="figure"><img loading="lazy" src="sprint-3/evidencias/Contenedores/docker-interactivo-exec-whoami.png" alt="Docker exec whoami" onclick="openImage(this.src,this.alt)"><figcaption>Docker interactivo: exec whoami</figcaption></figure>
+<figure class="figure"><img loading="lazy" src="sprint-3/evidencias/Contenedores/docker-interactivo-logs-inspect-stop-rm.png" alt="Docker logs inspect stop rm" onclick="openImage(this.src,this.alt)"><figcaption>Docker: logs, inspect, stop y rm</figcaption></figure>
+<figure class="figure"><img loading="lazy" src="sprint-3/evidencias/Contenedores/docker-interactivo-run-ps.png" alt="Docker run ps" onclick="openImage(this.src,this.alt)"><figcaption>Docker: run y ps</figcaption></figure>
 </div></div>
 
-<div class="group"><h3>Docker Hub</h3><div class="gallery">
-<figure class="figure"><img loading="lazy" src="sprint-3/evidencias/DockerHub/jaimegonzalez1:lab-debian.png" alt="jaimegonzalez1 lab debian" onclick="openImage(this.src)"><figcaption>jaimegonzalez1:lab-debian</figcaption></figure>
-<figure class="figure"><img loading="lazy" src="sprint-3/evidencias/DockerHub/Readme.png" alt="Readme" onclick="openImage(this.src)"><figcaption>Readme</figcaption></figure>
+<div class="evidence-group"><h3>Docker Hub</h3><div class="gallery">
+<figure class="figure"><img loading="lazy" src="sprint-3/evidencias/DockerHub/Readme.png" alt="Readme Docker Hub" onclick="openImage(this.src,this.alt)"><figcaption>README de Docker Hub</figcaption></figure>
+<figure class="figure"><img loading="lazy" src="sprint-3/evidencias/DockerHub/jaimegonzalez1%3Alab-debian.png" alt="Imagen publicada Docker Hub" onclick="openImage(this.src,this.alt)"><figcaption>Imagen jaimegonzalez1:lab-debian</figcaption></figure>
 </div></div>
 
-<div class="group"><h3>Dockerfile</h3><div class="gallery">
-<figure class="figure"><img loading="lazy" src="sprint-3/evidencias/Dockerfile/docker-build-y-images.png" alt="docker build y images" onclick="openImage(this.src)"><figcaption>docker build y images</figcaption></figure>
-<figure class="figure"><img loading="lazy" src="sprint-3/evidencias/Dockerfile/Dockerfile%20de%20entorno%20de%20laboratorio.png" alt="Dockerfile de entorno de laboratorio" onclick="openImage(this.src)"><figcaption>Dockerfile de entorno de laboratorio</figcaption></figure>
-<figure class="figure"><img loading="lazy" src="sprint-3/evidencias/Dockerfile/dockerfile.png" alt="dockerfile" onclick="openImage(this.src)"><figcaption>dockerfile</figcaption></figure>
+<div class="evidence-group"><h3>Dockerfile</h3><div class="gallery">
+<figure class="figure"><img loading="lazy" src="sprint-3/evidencias/Dockerfile/Dockerfile%20de%20entorno%20de%20laboratorio.png" alt="Dockerfile entorno laboratorio" onclick="openImage(this.src,this.alt)"><figcaption>Dockerfile de entorno de laboratorio</figcaption></figure>
+<figure class="figure"><img loading="lazy" src="sprint-3/evidencias/Dockerfile/docker-build-y-images.png" alt="Docker build e images" onclick="openImage(this.src,this.alt)"><figcaption>Docker build e images</figcaption></figure>
+<figure class="figure"><img loading="lazy" src="sprint-3/evidencias/Dockerfile/dockerfile.png" alt="Dockerfile" onclick="openImage(this.src,this.alt)"><figcaption>Dockerfile</figcaption></figure>
 </div></div>
 
-<div class="group"><h3>Kubernetes</h3><div class="gallery">
-<figure class="figure"><img loading="lazy" src="sprint-3/evidencias/Kubernetes/k8s-deployment-creado-inicial.png" alt="k8s deployment creado inicial" onclick="openImage(this.src)"><figcaption>k8s deployment creado inicial</figcaption></figure>
-<figure class="figure"><img loading="lazy" src="sprint-3/evidencias/Kubernetes/k8s-escalado-y-borrado-pod.png" alt="k8s escalado y borrado pod" onclick="openImage(this.src)"><figcaption>k8s escalado y borrado pod</figcaption></figure>
-<figure class="figure"><img loading="lazy" src="sprint-3/evidencias/Kubernetes/k8s-instalacion-minikube.png" alt="k8s instalacion minikube" onclick="openImage(this.src)"><figcaption>k8s instalacion minikube</figcaption></figure>
-<figure class="figure"><img loading="lazy" src="sprint-3/evidencias/Kubernetes/k8s-minikube-start-nodos.png" alt="k8s minikube start nodos" onclick="openImage(this.src)"><figcaption>k8s minikube start nodos</figcaption></figure>
-<figure class="figure"><img loading="lazy" src="sprint-3/evidencias/Kubernetes/k8s-pods-running..png" alt="k8s pods running" onclick="openImage(this.src)"><figcaption>k8s pods running</figcaption></figure>
-<figure class="figure"><img loading="lazy" src="sprint-3/evidencias/Kubernetes/k8s-verificacion-pod-git-devuser..png" alt="k8s verificacion pod git devuser" onclick="openImage(this.src)"><figcaption>k8s verificacion pod git devuser</figcaption></figure>
+<div class="evidence-group"><h3>Kubernetes</h3><div class="gallery">
+<figure class="figure"><img loading="lazy" src="sprint-3/evidencias/Kubernetes/k8s-deployment-creado-inicial.png" alt="Deployment creado" onclick="openImage(this.src,this.alt)"><figcaption>Deployment creado inicialmente</figcaption></figure>
+<figure class="figure"><img loading="lazy" src="sprint-3/evidencias/Kubernetes/k8s-escalado-y-borrado-pod.png" alt="Escalado y borrado Pod" onclick="openImage(this.src,this.alt)"><figcaption>Escalado y eliminación de Pod</figcaption></figure>
+<figure class="figure"><img loading="lazy" src="sprint-3/evidencias/Kubernetes/k8s-instalacion-minikube.png" alt="Instalacion Minikube" onclick="openImage(this.src,this.alt)"><figcaption>Instalación de Minikube</figcaption></figure>
+<figure class="figure"><img loading="lazy" src="sprint-3/evidencias/Kubernetes/k8s-minikube-start-nodos.png" alt="Minikube nodos" onclick="openImage(this.src,this.alt)"><figcaption>Inicio de Minikube y nodos</figcaption></figure>
+<figure class="figure"><img loading="lazy" src="sprint-3/evidencias/Kubernetes/k8s-pods-running..png" alt="Pods running" onclick="openImage(this.src,this.alt)"><figcaption>Verificación de Pods en ejecución</figcaption></figure>
+<figure class="figure"><img loading="lazy" src="sprint-3/evidencias/Kubernetes/k8s-verificacion-pod-git-devuser..png" alt="Verificacion Pod Git devuser" onclick="openImage(this.src,this.alt)"><figcaption>Verificación de Git y usuario devuser</figcaption></figure>
 </div></div>
 
 <a class="back" href="#sprints">↑ Volver a los Sprints</a>
 </section>
 
 <section id="documentacion">
-<h2>Documentación del proyecto</h2>
+<h2>Documentación general del proyecto</h2>
 <ul>
 <li><a href="plan/plan-de-trabajo.md">Plan de trabajo</a></li>
-<li><a href="plan/ficha-version.md">Ficha de versión</a></li>
+<li><a href="plan/ficha-version.md">Ficha de verificación de versiones</a></li>
 <li><a href="glosario.md">Glosario</a></li>
 <li><a href="README.md">README del repositorio</a></li>
 </ul>
+</section>
+
+<section id="conclusion">
+<h2>Conclusión</h2>
+<p>El desarrollo del proyecto permitió fortalecer los conocimientos sobre sistemas operativos Linux, instalación y configuración de máquinas virtuales, administración de usuarios y servicios, comunicación entre equipos y automatización de tareas.</p>
+<p>Además, se aplicaron herramientas como Docker, Docker Hub y Kubernetes, integrando los conocimientos de forma práctica y colaborativa.</p>
 </section>
 
 </main>
 
 <footer>
 <p><strong>Proyecto Final · Sistemas Operativos</strong></p>
-<p>Universidad del Valle · Sede Yumbo · Grupo 1</p>
-<p>Tecnología en Desarrollo de Software · 2026-2</p>
+<p>Universidad del Valle · Sede Yumbo</p>
+<p>Tecnología en Desarrollo de Software · 2026-2 · Grupo 1</p>
 </footer>
 
 <div class="lightbox" id="lightbox" onclick="closeImage()">
 <button type="button" onclick="closeImage()">Cerrar ✕</button>
-<img id="largeImage" alt="Evidencia ampliada">
+<img id="largeImage" alt="">
 </div>
 
 <script>
-function openImage(src){
+function openImage(src,alt){
+const box=document.getElementById('lightbox');
 document.getElementById('largeImage').src=src;
-document.getElementById('lightbox').classList.add('show');
+document.getElementById('largeImage').alt=alt||'Evidencia ampliada';
+box.classList.add('show');
 }
 function closeImage(){
 document.getElementById('lightbox').classList.remove('show');
 }
 </script>
+
 </body>
 </html>
 
