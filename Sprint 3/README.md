@@ -1,50 +1,31 @@
-# Sprint 3 – Cierre
+| title | Evidencias del Sprint 3 |
+|---|---|
+| permalink | /sprint-3/evidencias/ |
 
-## Descripción
+# Evidencias del Sprint 3
 
-En este sprint se desarrolla la etapa final del proyecto de Sistemas Operativos, enfocada en la creación de imágenes personalizadas con Docker, la administración de contenedores, la publicación de imágenes en Docker Hub y el despliegue de aplicaciones mediante Kubernetes.
+**Grupo 1 | Universidad del Valle · Sede Yumbo**
 
-## Objetivo
+En esta sección se presentan las evidencias de las actividades desarrolladas durante el Sprint 3, relacionadas con la creación de imágenes personalizadas mediante Docker, la administración de contenedores, la publicación en Docker Hub y el despliegue de aplicaciones con Kubernetes.
 
-Integrar los conocimientos adquiridos durante los sprints anteriores mediante la creación y publicación de una imagen propia, su ejecución en contenedores y su implementación en un entorno de Kubernetes.
-
-## Actividades desarrolladas
+## Actividades
 
 ### 1. Creación del Dockerfile
-- Selección de la imagen base asignada al grupo.
-- Instalación de herramientas como Git, Curl, un editor de texto y un compilador.
-- Creación de un usuario sin privilegios administrativos.
-- Construcción y verificación de la imagen Docker.
+
+Creación de una imagen personalizada a partir de la distribución base asignada, instalación de herramientas y configuración de un usuario sin privilegios administrativos.
 
 ### 2. Administración de contenedores
-- Creación y ejecución de contenedores interactivos.
-- Uso de comandos para consultar, administrar y supervisar contenedores.
-- Verificación de su funcionamiento mediante las herramientas de Docker.
 
-### 3. Publicación en Docker Hub
-- Etiquetado de la imagen personalizada.
-- Publicación de la imagen en Docker Hub.
-- Eliminación de la imagen local y descarga nuevamente desde el repositorio público.
+Creación, ejecución y administración de contenedores mediante comandos Docker, verificando su funcionamiento y estado.
+
+### 3. Publicación de imágenes en Docker Hub
+
+Etiquetado y publicación de la imagen personalizada en Docker Hub, así como su posterior descarga para comprobar su disponibilidad.
 
 ### 4. Despliegue con Kubernetes
-- Instalación y configuración de Minikube.
-- Creación de un Deployment con dos réplicas.
-- Acceso a los Pods y verificación de las herramientas instaladas.
-- Escalamiento de dos a cuatro réplicas.
-- Comprobación de la recuperación automática de los Pods.
 
-## Evidencias
+Instalación y configuración de Minikube, creación de un Deployment, administración de Pods y escalamiento de réplicas.
 
-En esta sección se presentan las capturas de pantalla, los comandos ejecutados y los resultados obtenidos durante el desarrollo de las actividades del Sprint 3.
+### 5. Evidencias y sustentación
 
-## Entregables
-
-- Archivo Dockerfile.
-- Archivo YAML del Deployment.
-- Imagen publicada en Docker Hub.
-- Evidencias de ejecución y configuración.
-- Video de sustentación de máximo 5 minutos.
-
-## Conclusión
-
-El desarrollo de este sprint permite integrar los conocimientos sobre administración de sistemas operativos, virtualización y herramientas de
+Registro de los procedimientos realizados mediante capturas de pantalla, comandos ejecutados y video explicativo del desarrollo del Sprint 3.
