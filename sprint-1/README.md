@@ -16,4 +16,4 @@ En esta sección se agrupan las capturas y registros de las dos máquinas virtua
 
 ## Navegación
 
-[⬅ Volver al Sprint 1](../index.html)
+[⬅ Volver al inicio del proyecto](../index.html)
