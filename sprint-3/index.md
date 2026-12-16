@@ -43,12 +43,6 @@ Instalación y configuración de Minikube, creación de un Deployment con dos r�
 
 [Ver actividad 04](https://github.com/naysahcode/Proyecto-Final-Sistemas-Operativos/tree/main/sprint-3/evidencias/Kubernetes)
 
-## Evidencias del Sprint 3
-
-En el siguiente apartado se agrupan las capturas de pantalla, los comandos ejecutados y los registros de las actividades desarrolladas durante el Sprint 3.
-
-[📁 Consultar todas las evidencias del Sprint 3](https://github.com/naysahcode/Proyecto-Final-Sistemas-Operativos/tree/main/sprint-3/evidencias)
-
 ---
 
 ## Navegación
