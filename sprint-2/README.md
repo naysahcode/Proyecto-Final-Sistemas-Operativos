@@ -63,6 +63,4 @@ Instalación y verificación de Docker en el entorno del proyecto.
 
 ## Navegación
 
-[⬅ Volver al Sprint 2](../index.html)
-
-[🏠 Volver al inicio del proyecto](../../index.html)
+[Volver al inicio del proyecto](../../index.html)
