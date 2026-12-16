@@ -27,3 +27,8 @@ Organizar el proyecto final de Sistemas Operativos y verificar las distribucione
 
 - [Plan de trabajo](../plan/plan-de-trabajo.md)
 - [Ficha de versiones](../plan/ficha-version.md)
+
+
+## Navegación
+
+[⬅ Volver al inicio del proyecto](../index.html)
