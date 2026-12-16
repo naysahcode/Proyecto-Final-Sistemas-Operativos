@@ -26,3 +26,9 @@ Etiquetado y publicación de la imagen personalizada en Docker Hub, así como su
 
 Instalación y configuración de Minikube, creación de un Deployment, administración de Pods y escalamiento de réplicas.
 
+
+## Navegación
+
+
+[Volver al inicio del proyecto](../../index.html)
+
