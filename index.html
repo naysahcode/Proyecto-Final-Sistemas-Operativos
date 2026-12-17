@@ -6,80 +6,86 @@
 <title>Proyecto Final | Sistemas Operativos</title>
 
 <style>
+
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;scroll-padding-top:85px}
-body{font-family:Arial,Helvetica,sans-serif;line-height:1.65;color:#263445;background:#f4f7fb}
-
-header{background:linear-gradient(135deg,#123b70,#2478bd);color:white;padding:45px 20px}
-.header-inner{max-width:1100px;margin:auto;display:flex;align-items:center;justify-content:center;gap:35px}
-.univalle-logo{width:120px;height:120px;object-fit:contain;background:white;padding:8px;border-radius:10px}
-.header-text{text-align:center}
-header h1{font-size:clamp(27px,4vw,36px);margin-bottom:10px}
-header p{margin:5px}
-
-.github-button{display:inline-block;margin-top:18px;padding:10px 20px;background:white;color:#123b70;border-radius:7px;text-decoration:none;font-weight:bold}
-
-nav{position:sticky;top:0;z-index:10;background:#102f55;padding:13px;text-align:center}
-nav a{display:inline-block;color:white;text-decoration:none;margin:4px 10px;font-weight:bold;font-size:14px}
-nav a:hover{color:#a9d9ff}
-
-main{max-width:1150px;margin:auto;padding:24px 18px}
-
-section{background:white;margin:24px 0;padding:27px;border-radius:12px;box-shadow:0 3px 12px rgba(0,0,0,.07)}
-h2{color:#164b82;margin-bottom:16px;border-bottom:2px solid #d8e8f7;padding-bottom:9px}
-h3{color:#2478bd;margin:19px 0 9px}
-h4{color:#164b82;margin:14px 0 7px}
-p{margin:8px 0}
-ul,ol{padding-left:23px;margin:8px 0}
+:root{--navy:#10243d;--blue:#174f78;--cyan:#2aa6a1;--gold:#f0b84b;--ink:#263648;--muted:#637487;--paper:#f3f6f9;--line:#dce5ec}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{font-family:Inter,Arial,Helvetica,sans-serif;line-height:1.68;color:var(--ink);background:var(--paper)}
+header{position:relative;overflow:hidden;background:linear-gradient(120deg,#0c2037 0%,#174f78 58%,#168b91 100%);color:white;padding:62px 22px 58px}
+header:before,header:after{content:"";position:absolute;border:1px solid rgba(255,255,255,.14);border-radius:50%;pointer-events:none}
+header:before{width:440px;height:440px;right:-120px;top:-230px}
+header:after{width:300px;height:300px;right:70px;bottom:-235px}
+.header-inner{position:relative;z-index:1;max-width:1180px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:35px}
+.univalle-logo{width:112px;height:112px;object-fit:contain;background:white;padding:9px;border-radius:16px}
+.header-text{flex:1}
+.eyebrow{text-transform:uppercase;letter-spacing:2px;font-size:12px;font-weight:700;color:#9fe3dc;margin-bottom:10px}
+header h1{font-size:clamp(30px,5vw,52px);line-height:1.12;max-width:760px;margin-bottom:14px}
+header p{margin:4px 0;color:#e2edf5}
+.header-actions{display:flex;flex-wrap:wrap;gap:11px;margin-top:24px}
+.github-button,.hero-link{display:inline-block;padding:11px 18px;border-radius:8px;text-decoration:none;font-weight:700}
+.github-button{background:white;color:var(--navy)}
+.hero-link{border:1px solid rgba(255,255,255,.55);color:white}
+nav{position:sticky;top:0;z-index:10;background:#0b1d31;padding:11px 15px;text-align:center;box-shadow:0 4px 14px rgba(5,20,35,.15)}
+nav a{display:inline-block;color:#eaf3f8;text-decoration:none;margin:4px 11px;font-weight:650;font-size:13px}
+nav a:hover{color:#75d4ca}
+main{max-width:1180px;margin:auto;padding:25px 18px 45px}
+section{background:white;margin:23px 0;padding:clamp(20px,3vw,34px);border-radius:15px;box-shadow:0 7px 24px rgba(16,36,61,.06);border:1px solid #e9eef2}
+h2{color:var(--navy);font-size:clamp(23px,3vw,30px);margin-bottom:17px;padding-bottom:12px;border-bottom:2px solid #e7eef3}
+h3{color:var(--blue);margin:20px 0 9px}
+h4{color:var(--navy);margin:15px 0 7px}
+p{margin:9px 0}
+ul,ol{padding-left:23px;margin:9px 0}
 li{margin:5px 0}
-code{background:#eef3f8;padding:2px 5px;border-radius:4px}
-
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:17px;margin-top:20px}
-.card{border:1px solid #d5e2ef;border-radius:10px;padding:20px;background:#f8fbff}
+a{color:#176a91}
+code{background:#eef3f7;padding:2px 5px;border-radius:4px}
+.hero-intro{display:grid;grid-template-columns:1.45fr .8fr;gap:24px;align-items:stretch}
+.intro-panel{background:linear-gradient(145deg,#f1f7fa,#e8f3f4);padding:25px;border-radius:13px;border:1px solid #dcebed}
+.intro-panel h2{border:0;padding:0;margin-bottom:10px}
+.project-facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.fact{background:var(--navy);color:white;padding:17px;border-radius:11px;min-height:105px}
+.fact strong{display:block;font-size:24px;color:#8fe0d5;line-height:1.2}
+.fact span{font-size:13px;color:#e1edf3}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:17px;margin-top:20px}
+.card{border:1px solid var(--line);border-radius:12px;padding:20px;background:#fff;transition:transform .2s,box-shadow .2s}
+.card:hover{transform:translateY(-3px);box-shadow:0 10px 22px rgba(16,36,61,.09)}
 .card h3{margin-top:0}
 .actions{display:flex;flex-wrap:wrap;gap:9px;margin-top:15px}
-.btn{display:inline-block;background:#2478bd;color:white;padding:9px 14px;border-radius:6px;text-decoration:none;font-weight:bold}
-.btn.secondary{background:#eaf4fc;color:#164b82;border:1px solid #c9deef}
-.btn:hover{background:#164b82;color:white}
-
+.btn{display:inline-block;background:var(--blue);color:white;padding:9px 14px;border-radius:7px;text-decoration:none;font-weight:700;font-size:14px}
+.btn.secondary{background:#edf5f7;color:var(--blue);border:1px solid #d5e5e9}
+.btn:hover{background:var(--cyan);color:white}
 .info-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin:14px 0}
-.info{background:#f5f9fd;border-left:4px solid #2478bd;padding:13px;border-radius:5px}
-
+.info{background:#f4f8fa;border-left:4px solid var(--cyan);padding:14px;border-radius:7px}
+.dist-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:17px;margin-top:20px}
+.dist-card{border:1px solid var(--line);border-radius:13px;padding:18px;text-align:center;background:#fff}
+.image-credit{font-size:.78rem;color:#64748b;margin-top:8px}.image-credit a{color:#2563eb;text-decoration:underline}
+.dist-card img{width:100%;height:112px;object-fit:contain;margin:4px auto 12px}
+.dist-card h3{margin:4px 0}
+.dist-card p{font-size:14px;color:var(--muted)}
+.pill{display:inline-block;background:#e7f4f2;color:#176b67;padding:4px 9px;border-radius:30px;font-size:12px;font-weight:700;margin-top:8px}
 .table-wrap{overflow-x:auto}
 table{width:100%;border-collapse:collapse;margin:14px 0}
 th,td{border:1px solid #d7e0e9;padding:10px;text-align:left;vertical-align:top}
-th{background:#164b82;color:white}
-tr:nth-child(even){background:#f5f8fb}
-
+th{background:var(--navy);color:white}
+tr:nth-child(even){background:#f5f8fa}
 .evidence-group{margin-top:25px;padding-top:13px;border-top:1px solid #e0e8f0}
 .gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:16px;margin-top:12px}
-.figure{border:1px solid #d5e2ef;border-radius:9px;overflow:hidden;background:#fbfdff}
+.figure{border:1px solid var(--line);border-radius:9px;overflow:hidden;background:#fbfdff}
 .figure img{display:block;width:100%;height:190px;object-fit:contain;background:#eef3f8;cursor:zoom-in}
 .figure figcaption{padding:10px;font-size:13px;overflow-wrap:anywhere;font-weight:600}
-.back{display:inline-block;margin-top:22px;color:#164b82;font-weight:bold;text-decoration:none}
-.note{background:#eaf4fc;border-left:4px solid #2478bd;padding:14px;border-radius:5px;margin:14px 0}
-.muted{color:#64778a;font-size:14px}
-
-footer{background:#102f55;color:white;text-align:center;padding:25px 15px;margin-top:35px}
-
+.back{display:inline-block;margin-top:22px;color:var(--blue);font-weight:bold;text-decoration:none}
+.note{background:#edf6f7;border-left:4px solid var(--cyan);padding:14px;border-radius:5px;margin:14px 0}
+.muted{color:var(--muted);font-size:14px}
+footer{background:#0b1d31;color:white;text-align:center;padding:30px 15px;margin-top:35px}
+footer p{color:#d7e5ed}
 .lightbox{display:none;position:fixed;inset:0;background:rgba(3,14,28,.94);z-index:99;align-items:center;justify-content:center;padding:25px}
 .lightbox.show{display:flex}
 .lightbox img{max-width:95vw;max-height:88vh;object-fit:contain}
 .lightbox button{position:absolute;right:20px;top:18px;padding:10px 15px;border:0;border-radius:6px;cursor:pointer;font-weight:bold}
-
-@media(max-width:650px){
-header{padding:30px 15px}
-.header-inner{flex-direction:column;gap:15px}
-.univalle-logo{width:85px;height:85px}
-section{padding:19px}
-nav a{font-size:12px;margin:4px 6px}
-.gallery{grid-template-columns:repeat(auto-fill,minmax(160px,1fr))}
-.figure img{height:155px}
-}
-
+@media(max-width:700px){header{padding:38px 17px}.header-inner{flex-direction:column;text-align:center}.univalle-logo{width:82px;height:82px}.header-actions{justify-content:center}nav a{font-size:12px;margin:4px 6px}.hero-intro{grid-template-columns:1fr}.project-facts{grid-template-columns:repeat(2,minmax(0,1fr))}.gallery{grid-template-columns:repeat(auto-fill,minmax(160px,1fr))}.figure img{height:155px}}
 /* Navegación por apartados: solo se muestra la sección seleccionada */
 main > section{display:none}
 main > section.vista-activa{display:block}
+
 </style>
 </head>
 
@@ -87,13 +93,16 @@ main > section.vista-activa{display:block}
 
 <header>
 <div class="header-inner">
-<img src="logo.jpg" alt="Logo Universidad del Valle" class="univalle-logo">
+<img src="logo.jpg" alt="Logo de la Universidad del Valle" class="univalle-logo">
 <div class="header-text">
-<h1>Proyecto Final · Sistemas Operativos</h1>
-<p><strong>Grupo 1</strong></p>
-<p>Universidad del Valle · Sede Yumbo</p>
+<p class="eyebrow">Universidad del Valle · Sede Yumbo · Grupo 1</p>
+<h1>Proyecto Final<br>Sistemas Operativos</h1>
 <p>Tecnología en Desarrollo de Software · Semestre 2026-2</p>
-<a class="github-button" href="https://github.com/naysahcode/Proyecto-Final-Sistemas-Operativos" target="_blank" rel="noopener">Ver repositorio en GitHub</a>
+<p>De las máquinas virtuales Linux a los contenedores y Kubernetes.</p>
+<div class="header-actions">
+<a class="github-button" href="https://github.com/saharavelascoQ/Proyecto-Final-Sistemas-Operativos" target="_blank" rel="noopener">Consultar repositorio</a>
+<a class="hero-link" href="#sprints">Explorar el proyecto ↓</a>
+</div>
 </div>
 </div>
 </header>
@@ -101,18 +110,38 @@ main > section.vista-activa{display:block}
 <nav>
 <a href="#inicio">Inicio</a>
 <a href="#integrantes">Integrantes</a>
+<a href="#distribuciones">Distribuciones</a>
 <a href="#sprints">Sprints</a>
+<a href="#creditos-imagenes">Créditos</a>
 <a href="#documentacion">Documentación</a>
-<a href="#conclusion">Conclusión</a>
+<a href="#conclusion">Conclusiones</a>
 </nav>
 
 <main>
 
 <section id="inicio">
-<h2>Descripción del proyecto</h2>
-<p>Este proyecto tiene como propósito aplicar los conocimientos adquiridos en la asignatura de Sistemas Operativos mediante la instalación, configuración y administración de máquinas virtuales Linux.</p>
-<p>Durante su desarrollo se trabajó con diferentes distribuciones de Linux, configuración de redes, administración del sistema, servicios, scripts y herramientas de contenedores.</p>
-<p>También se realizaron actividades relacionadas con la construcción y publicación de imágenes en Docker Hub y su despliegue en Kubernetes.</p>
+<div class="hero-intro">
+<div class="intro-panel">
+<p class="eyebrow">Proyecto académico · 2026</p>
+<h2>¿De qué trata este proyecto?</h2>
+<p>El proyecto consiste en montar y administrar dos máquinas virtuales Linux en VirtualBox, configurar sus servicios, construir una imagen propia con Docker, publicarla en Docker Hub y desplegarla en Kubernetes.</p>
+<p>El trabajo integra los conocimientos de Sistemas Operativos mediante actividades prácticas de instalación, particionamiento, redes, administración de usuarios, automatización y gestión de contenedores.</p>
+<p><strong>Objetivo general:</strong> implementar un entorno de trabajo basado en Linux, utilizando máquinas virtuales y contenedores, mediante la instalación, configuración, administración y aseguramiento del sistema para desplegar servicios de forma controlada y reproducible.</p>
+</div>
+<div class="project-facts">
+<div class="fact"><strong>1</strong><span>Imagen propia en Docker Hub y despliegue en Kubernetes</span></div>
+<div class="fact"><strong>2</strong><span>Máquinas virtuales Linux</span></div>
+<div class="fact"><strong>3</strong><span>Distribuciones asignadas</span></div>
+<div class="fact"><strong>4</strong><span>Sprints de desarrollo</span></div>
+</div>
+</div>
+<h3>¿Qué integra el proyecto?</h3>
+<div class="cards">
+<div class="card"><h3>Virtualización</h3><p>Instalación y configuración de Kubuntu y Debian en VirtualBox, con particionamiento y recursos definidos.</p></div>
+<div class="card"><h3>Administración Linux</h3><p>Usuarios, grupos, permisos, firewall, conexiones SSH, scripts y monitoreo de procesos.</p></div>
+<div class="card"><h3>Contenedores</h3><p>Creación de una imagen personalizada, ejecución de contenedores y publicación en Docker Hub.</p></div>
+<div class="card"><h3>Orquestación</h3><p>Despliegue de la imagen en Kubernetes mediante Minikube y comprobación de réplicas y Pods.</p></div>
+</div>
 </section>
 
 <section id="integrantes">
@@ -120,7 +149,22 @@ main > section.vista-activa{display:block}
 <div class="info-grid">
 <div class="info"><strong>Stephani Rodríguez</strong><br>Coordinación del proyecto y administración del repositorio.</div>
 <div class="info"><strong>Sahara Naylleth Velasco Quiguanas</strong><br>Instalación y configuración de máquinas virtuales y red.</div>
-<div class="info"><strong>Jaime Gonzalez</strong><br>Administración del sistema, servicios y scripts.</div>
+<div class="info"><strong>Jaime Andrés González</strong><br>Administración del sistema, servicios y scripts.</div>
+</div>
+</section>
+
+<section id="distribuciones">
+<h2>Distribuciones y tecnologías asignadas</h2>
+<p>De acuerdo con la distribución asignada al Grupo 1, el entorno se compone de Kubuntu para la máquina gráfica, Debian para la máquina de consola y Ubuntu como imagen base del Dockerfile.</p>
+<div class="dist-grid">
+<div class="dist-card"><img src="Kubuntu.jpeg" alt="Logotipo de Kubuntu"><h3>Kubuntu</h3><p>Máquina virtual con entorno gráfico. Se utiliza para las actividades de escritorio y como punto de origen para la conexión remota.</p><span class="pill">VM gráfica</span><p class="image-credit">Logotipo: <a href="https://github.com/kubuntu-team/kubuntu-branding" target="_blank" rel="noopener">Kubuntu Brand Guides and Assets</a>.</p></div>
+<div class="dist-card"><img src="Debian.jpeg" alt="Logotipo de Debian"><h3>Debian</h3><p>Máquina virtual de consola. En ella se realizan tareas de administración, configuración de servicios y preparación del entorno.</p><span class="pill">VM de consola</span><p class="image-credit">Logotipo: <a href="https://www.debian.org/logos/" target="_blank" rel="noopener">Debian Project – Logos</a>.</p></div>
+<div class="dist-card"><img src="Ubuntu.jpeg" alt="Logotipo de Ubuntu"><h3>Ubuntu</h3><p>Distribución utilizada como base para construir la imagen personalizada del proyecto mediante Dockerfile.</p><span class="pill">Imagen base</span><p class="image-credit">Logotipo: <a href="https://design.ubuntu.com/brand" target="_blank" rel="noopener">Ubuntu Brand Guidelines</a>.</p></div>
+</div>
+<h3>Herramientas del proyecto</h3>
+<div class="dist-grid">
+<div class="dist-card"><img src="Docker.jpeg" alt="Logotipo de Docker"><h3>Docker</h3><p>Construcción y ejecución de imágenes y contenedores.</p><p class="image-credit">Logotipo: <a href="https://www.docker.com/company/newsroom/media-resources/" target="_blank" rel="noopener">Docker Media Resources</a>.</p></div>
+<div class="dist-card"><img src="Kubernetes.jpeg" alt="Logotipo de Kubernetes"><h3>Kubernetes</h3><p>Despliegue y administración de la aplicación mediante Pods y réplicas.</p><p class="image-credit">Logotipo: <a href="https://kubernetes.io/brand/" target="_blank" rel="noopener">Kubernetes Brand Guidelines</a>.</p></div>
 </div>
 </section>
 
@@ -180,7 +224,6 @@ main > section.vista-activa{display:block}
 <ul>
 <li>Organización del equipo de trabajo.</li>
 <li>Asignación de responsabilidades.</li>
-<li>Elaboración del plan de trabajo.</li>
 <li>Verificación de las distribuciones Linux.</li>
 <li>Consulta de versiones, requisitos y soporte.</li>
 <li>Preparación del entorno de trabajo.</li>
@@ -193,22 +236,13 @@ main > section.vista-activa{display:block}
 <div class="info"><strong>Ubuntu</strong><br>Distribución considerada inicialmente como imagen base para Docker.</div>
 </div>
 
-<h3>Documentación del Sprint 0</h3>
-<ul>
-<li><a href="plan/plan-de-trabajo.md">Plan de trabajo del Grupo 1</a></li>
-<li><a href="plan/ficha-version.md">Ficha de verificación de versiones</a></li>
-</ul>
-<p class="muted">El Sprint 0 contiene documentación de planificación y verificación; no tiene una galería de capturas independiente en la carpeta de evidencias del repositorio.</p>
+<p class="muted">Esta etapa reúne la organización inicial del equipo y la preparación del entorno para comenzar el desarrollo del proyecto.</p>
 <a class="back" href="#sprints">↑ Volver a los Sprints</a>
 </section>
 
 <section id="evidencias-sprint-0">
 <h2>Evidencias · Sprint 0</h2>
-<p>La documentación de esta etapa se encuentra en los archivos de planificación y ficha de versiones.</p>
-<div class="note">
-<a href="plan/plan-de-trabajo.md">Consultar plan de trabajo</a> ·
-<a href="plan/ficha-version.md">Consultar ficha de versiones</a>
-</div>
+<p>En esta etapa se definió la organización inicial del grupo y se preparó el entorno de trabajo.</p>
 <a class="back" href="#sprints">↑ Volver a los Sprints</a>
 </section>
 
@@ -577,14 +611,34 @@ main > section.vista-activa{display:block}
 <a class="back" href="#sprints">↑ Volver a los Sprints</a>
 </section>
 
+<section id="creditos-imagenes">
+<h2>Créditos de imágenes y marcas</h2>
+<p>Los logotipos de las distribuciones y herramientas se identifican con sus páginas oficiales de marca o recursos gráficos. Se recomienda consultar las condiciones de uso de cada marca antes de reutilizarlos fuera de este proyecto académico.</p>
+<ul>
+<li>Kubuntu: <a href="https://github.com/kubuntu-team/kubuntu-branding" target="_blank" rel="noopener">Kubuntu Brand Guides and Assets</a>.</li>
+<li>Debian: <a href="https://www.debian.org/logos/" target="_blank" rel="noopener">Debian Project – Logos</a>.</li>
+<li>Ubuntu: <a href="https://design.ubuntu.com/brand" target="_blank" rel="noopener">Ubuntu Brand Guidelines</a>.</li>
+<li>Docker: <a href="https://www.docker.com/company/newsroom/media-resources/" target="_blank" rel="noopener">Docker Media Resources</a>.</li>
+<li>Kubernetes: <a href="https://kubernetes.io/brand/" target="_blank" rel="noopener">Kubernetes Brand Guidelines</a>.</li>
+</ul>
+<p class="muted">Nota: estas páginas se incluyen como fuentes oficiales de referencia; no se afirma que los archivos de imagen locales se hayan descargado directamente de ellas.</p>
+</section>
+
 <section id="documentacion">
 <h2>Documentación general del proyecto</h2>
+<h3>Fuentes oficiales y uso de logotipos</h3>
+<p>Los siguientes enlaces permiten consultar los recursos de marca y las condiciones de uso de los logotipos:</p>
 <ul>
-<li><a href="plan/plan-de-trabajo.md">Plan de trabajo</a></li>
-<li><a href="plan/ficha-version.md">Ficha de verificación de versiones</a></li>
-<li><a href="glosario/">Glosario</a></li>
-<li><a href="README.md">README del repositorio</a></li>
+<li><a href="https://github.com/kubuntu-team/kubuntu-branding" target="_blank" rel="noopener">Kubuntu: repositorio oficial de marca y recursos gráficos</a>.</li>
+<li><a href="https://www.debian.org/logos/index.html" target="_blank" rel="noopener">Debian: logotipos oficiales y licencias del logotipo de uso abierto</a>.</li>
+<li><a href="https://design.ubuntu.com/brand" target="_blank" rel="noopener">Ubuntu: guía oficial de marca y logotipos</a>.</li>
+<li><a href="https://www.docker.com/company/newsroom/media-resources/" target="_blank" rel="noopener">Docker: recursos de medios y guía de marca</a>.</li>
+<li><a href="https://github.com/kubernetes/kubernetes/blob/master/logo/usage_guidelines.md" target="_blank" rel="noopener">Kubernetes: guía de uso del logotipo</a>.</li>
 </ul>
+<p class="muted">Los archivos de imagen ya estaban incluidos en el ZIP recibido y no se pudo comprobar su autor o fuente original. Por eso, estos enlaces se presentan como fuentes oficiales para verificar las marcas y sus condiciones de uso, no como una atribución confirmada de cada archivo gráfico. Si no se puede confirmar el origen de un logotipo, es preferible reemplazarlo por una captura propia de la máquina virtual o una imagen descargada directamente del repositorio oficial, conservando la atribución o licencia que corresponda.</p>
+
+<h3>Declaración de uso de inteligencia artificial</h3>
+<p>Durante el desarrollo del proyecto se utilizó ChatGPT como herramienta de apoyo para comprender comandos, resolver dudas técnicas y organizar/mejorar la estructura del sitio web. Las instalaciones, configuraciones, pruebas y evidencias corresponden al trabajo realizado por los integrantes del grupo, quienes revisan y verifican la información presentada.</p>
 </section>
 
 <section id="conclusion">
@@ -599,6 +653,7 @@ main > section.vista-activa{display:block}
 <p><strong>Proyecto Final · Sistemas Operativos</strong></p>
 <p>Universidad del Valle · Sede Yumbo</p>
 <p>Tecnología en Desarrollo de Software · 2026-2 · Grupo 1</p>
+<p><a href="https://github.com/saharavelascoQ/Proyecto-Final-Sistemas-Operativos" style="color:#9fe3dc">Repositorio del proyecto</a></p>
 </footer>
 
 <div class="lightbox" id="lightbox" onclick="closeImage()">
