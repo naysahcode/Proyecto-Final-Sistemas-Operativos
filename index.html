@@ -111,8 +111,8 @@ main > section.vista-activa{display:block}
 <a href="#inicio">Inicio</a>
 <a href="#integrantes">Integrantes</a>
 <a href="#distribuciones">Distribuciones</a>
+<a href="#comparativo">Comparativo</a>
 <a href="#sprints">Sprints</a>
-<a href="#creditos-imagenes">Créditos</a>
 <a href="#documentacion">Documentación</a>
 <a href="#conclusion">Conclusiones</a>
 </nav>
@@ -166,6 +166,28 @@ main > section.vista-activa{display:block}
 <div class="dist-card"><img src="Docker.jpeg" alt="Logotipo de Docker"><h3>Docker</h3><p>Construcción y ejecución de imágenes y contenedores.</p><p class="image-credit">Logotipo: <a href="https://www.docker.com/company/newsroom/media-resources/" target="_blank" rel="noopener">Docker Media Resources</a>.</p></div>
 <div class="dist-card"><img src="Kubernetes.jpeg" alt="Logotipo de Kubernetes"><h3>Kubernetes</h3><p>Despliegue y administración de la aplicación mediante Pods y réplicas.</p><p class="image-credit">Logotipo: <a href="https://kubernetes.io/brand/" target="_blank" rel="noopener">Kubernetes Brand Guidelines</a>.</p></div>
 </div>
+</section>
+
+
+<section id="comparativo">
+<h2>Cuadro comparativo de los instaladores</h2>
+<p>Comparación de las dos distribuciones instaladas en las máquinas virtuales del proyecto: Kubuntu 26.04 LTS (gráfica) y Debian 13.8 (consola).</p>
+<div class="table-wrap">
+<table>
+<thead>
+<tr><th>Criterio</th><th>Kubuntu 26.04 LTS</th><th>Debian 13.8</th></tr>
+</thead>
+<tbody>
+<tr><td><strong>Instalador</strong></td><td>Calamares, con asistente gráfico.</td><td>Debian Installer (Debian Installer / d-i), con interfaz de instalación en modo texto o gráfico.</td></tr>
+<tr><td><strong>Herramienta de particionado</strong></td><td>Herramienta de particionado integrada en Calamares; permite configuración manual de particiones y puntos de montaje.</td><td>partman, integrado en Debian Installer; permite particionado guiado o manual.</td></tr>
+<tr><td><strong>Comando para instalar y actualizar paquetes</strong></td><td><code>sudo apt install paquete</code> para instalar; <code>sudo apt update && sudo apt upgrade</code> para actualizar.</td><td><code>sudo apt install paquete</code> para instalar; <code>sudo apt update && sudo apt upgrade</code> para actualizar.</td></tr>
+<tr><td><strong>Firewall</strong></td><td>UFW (Uncomplicated Firewall), interfaz sencilla para administrar reglas del cortafuegos.</td><td>nftables, marco de filtrado de red predeterminado de Debian; las reglas se administran con <code>nft</code>.</td></tr>
+<tr><td><strong>Grupo de administradores</strong></td><td><code>sudo</code>; permite a los usuarios autorizados ejecutar comandos con privilegios administrativos.</td><td><code>sudo</code>; permite a los usuarios autorizados ejecutar comandos con privilegios administrativos.</td></tr>
+<tr><td><strong>Comando para iniciar y detener servicios</strong></td><td><code>sudo systemctl start nombre.service</code> y <code>sudo systemctl stop nombre.service</code>.</td><td><code>sudo systemctl start nombre.service</code> y <code>sudo systemctl stop nombre.service</code>.</td></tr>
+</tbody>
+</table>
+</div>
+<p><strong>Nota:</strong> Ubuntu 26.04 se utiliza como imagen base del Dockerfile y no como una tercera máquina virtual instalada; por eso el cuadro compara los instaladores de Kubuntu y Debian, que son los sistemas instalados en el proyecto.</p>
 </section>
 
 <section id="sprints">
@@ -407,6 +429,11 @@ main > section.vista-activa{display:block}
 </div>
 </div>
 
+<div class="evidence-group">
+<h3>Video de exposición · Sprint 1</h3>
+<p><a class="btn" href="https://drive.google.com/file/d/1X9r661TjF3YHYaJ_M_2_AW5X7AoyVr4a/view?usp=sharing" target="_blank" rel="noopener noreferrer">Ver video del Sprint 1</a></p>
+</div>
+
 <a class="back" href="#sprints">↑ Volver a los Sprints</a>
 </section>
 
@@ -527,6 +554,11 @@ main > section.vista-activa{display:block}
 </div>
 </div>
 
+<div class="evidence-group">
+<h3>Video de exposición · Sprint 2</h3>
+<p><a class="btn" href="https://drive.google.com/file/d/1uFnHIoDYj8ZdYgwBl9wUHd3BIjFTQ8uu/view?usp=sharing" target="_blank" rel="noopener noreferrer">Ver video del Sprint 2</a></p>
+</div>
+
 <a class="back" href="#sprints">↑ Volver a los Sprints</a>
 </section>
 
@@ -608,24 +640,23 @@ main > section.vista-activa{display:block}
 </div>
 </div>
 
+<div class="evidence-group">
+<h3>Video de exposición · Sprint 3</h3>
+<p class="muted">Espacio reservado. El enlace del video se agregará cuando esté disponible.</p>
+</div>
+
 <a class="back" href="#sprints">↑ Volver a los Sprints</a>
 </section>
 
-<section id="creditos-imagenes">
-<h2>Créditos de imágenes y marcas</h2>
-<p>Los logotipos de las distribuciones y herramientas se identifican con sus páginas oficiales de marca o recursos gráficos. Se recomienda consultar las condiciones de uso de cada marca antes de reutilizarlos fuera de este proyecto académico.</p>
-<ul>
-<li>Kubuntu: <a href="https://github.com/kubuntu-team/kubuntu-branding" target="_blank" rel="noopener">Kubuntu Brand Guides and Assets</a>.</li>
-<li>Debian: <a href="https://www.debian.org/logos/" target="_blank" rel="noopener">Debian Project – Logos</a>.</li>
-<li>Ubuntu: <a href="https://design.ubuntu.com/brand" target="_blank" rel="noopener">Ubuntu Brand Guidelines</a>.</li>
-<li>Docker: <a href="https://www.docker.com/company/newsroom/media-resources/" target="_blank" rel="noopener">Docker Media Resources</a>.</li>
-<li>Kubernetes: <a href="https://kubernetes.io/brand/" target="_blank" rel="noopener">Kubernetes Brand Guidelines</a>.</li>
-</ul>
-<p class="muted">Nota: estas páginas se incluyen como fuentes oficiales de referencia; no se afirma que los archivos de imagen locales se hayan descargado directamente de ellas.</p>
-</section>
+
 
 <section id="documentacion">
 <h2>Documentación general del proyecto</h2>
+<h3>Plan de trabajo y ficha de verificación</h3>
+<ul>
+<li><a href="https://naysahcode.github.io/Proyecto-Final-Sistemas-Operativos/sprint-0.html#plan-plan-de-trabajo-md" target="_blank" rel="noopener">Consultar plan de trabajo</a>.</li>
+<li><a href="https://naysahcode.github.io/Proyecto-Final-Sistemas-Operativos/sprint-0.html#plan-ficha-version-md" target="_blank" rel="noopener">Consultar ficha de verificación de versiones</a>.</li>
+</ul>
 <h3>Fuentes oficiales y uso de logotipos</h3>
 <p>Los siguientes enlaces permiten consultar los recursos de marca y las condiciones de uso de los logotipos:</p>
 <ul>
@@ -635,16 +666,20 @@ main > section.vista-activa{display:block}
 <li><a href="https://www.docker.com/company/newsroom/media-resources/" target="_blank" rel="noopener">Docker: recursos de medios y guía de marca</a>.</li>
 <li><a href="https://github.com/kubernetes/kubernetes/blob/master/logo/usage_guidelines.md" target="_blank" rel="noopener">Kubernetes: guía de uso del logotipo</a>.</li>
 </ul>
-<p class="muted">Los archivos de imagen ya estaban incluidos en el ZIP recibido y no se pudo comprobar su autor o fuente original. Por eso, estos enlaces se presentan como fuentes oficiales para verificar las marcas y sus condiciones de uso, no como una atribución confirmada de cada archivo gráfico. Si no se puede confirmar el origen de un logotipo, es preferible reemplazarlo por una captura propia de la máquina virtual o una imagen descargada directamente del repositorio oficial, conservando la atribución o licencia que corresponda.</p>
+
 
 <h3>Declaración de uso de inteligencia artificial</h3>
 <p>Durante el desarrollo del proyecto se utilizó ChatGPT como herramienta de apoyo para comprender comandos, resolver dudas técnicas y organizar/mejorar la estructura del sitio web. Las instalaciones, configuraciones, pruebas y evidencias corresponden al trabajo realizado por los integrantes del grupo, quienes revisan y verifican la información presentada.</p>
 </section>
 
 <section id="conclusion">
-<h2>Conclusión</h2>
-<p>El desarrollo del proyecto permitió fortalecer los conocimientos sobre sistemas operativos Linux, instalación y configuración de máquinas virtuales, administración de usuarios y servicios, comunicación entre equipos y automatización de tareas.</p>
-<p>Además, se aplicaron herramientas como Docker, Docker Hub y Kubernetes, integrando los conocimientos de forma práctica y colaborativa.</p>
+<h2>Conclusiones</h2>
+<h3>Stephani Rodríguez</h3>
+<p>Este proyecto me permitió fortalecer mis conocimientos sobre la administración de Linux y comprender cómo se relacionan las máquinas virtuales, los servicios y los contenedores. Participé en la organización del repositorio y en la construcción del sitio web, además de trabajar en actividades de usuarios, permisos y configuración del sistema. Una de las dificultades fue organizar y enlazar correctamente las evidencias de cada sprint; la fui resolviendo revisando la estructura de carpetas y verificando las rutas. Si volviera a realizar el proyecto, organizaría desde el inicio los archivos y las evidencias para facilitar su documentación.</p>
+<h3>Sahara Naylleth Velasco Quiguanas</h3>
+<p>Con el desarrollo del proyecto aprendí a instalar y configurar una máquina virtual con entorno gráfico y a comprender mejor la comunicación entre dos sistemas Linux. Trabajé en la configuración de Kubuntu, la red y las conexiones SSH, además de realizar verificaciones de particiones, herramientas y actualizaciones. Una dificultad fue conseguir que las dos máquinas se comunicaran correctamente; la solución fue revisar los adaptadores de red y comprobar las direcciones IP mediante comandos de diagnóstico. En un próximo proyecto dedicaría más tiempo a planificar y comprobar la configuración de red desde el comienzo.</p>
+<h3>Jaime Andrés González</h3>
+<p>Este trabajo me permitió profundizar en la administración de Debian, la configuración de servicios y la automatización de tareas mediante scripts Bash. También comprendí de manera práctica cómo construir una imagen con Docker, administrar contenedores, publicarla en Docker Hub y desplegarla en Kubernetes utilizando Minikube. Una de las dificultades fue configurar y verificar el entorno de contenedores y el despliegue; se abordó mediante pruebas sucesivas de construcción, ejecución y consulta de Pods. Si realizara nuevamente el proyecto, documentaría cada comando y resultado a medida que avanzo para hacer más sencillo el seguimiento y la solución de errores.</p>
 </section>
 
 </main>
